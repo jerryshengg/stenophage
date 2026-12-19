@@ -1,0 +1,39 @@
+Genomes: 103
+Predicted CDS: 11665
+Informative proteins: 810
+Informative assignments: 853
+Categories: 19
+
+COG  count                                                         label  proportion_of_cds  proportion_of_informative_assignments
+  L    145                         Replication, recombination and repair           0.012430                               0.169988
+  X    120                                                      Mobilome           0.010287                               0.140680
+  M    107                        Cell wall/membrane/envelope biogenesis           0.009173                               0.125440
+  F     89                                         Nucleotide metabolism           0.007630                               0.104338
+  H     70                                           Coenzyme metabolism           0.006001                               0.082063
+  O     58 Post-translational modification, protein turnover, chaperones           0.004972                               0.067995
+  K     49                                                 Transcription           0.004201                               0.057444
+  G     42                                       Carbohydrate metabolism           0.003601                               0.049238
+  T     34                                           Signal transduction           0.002915                               0.039859
+  N     32                                                 Cell motility           0.002743                               0.037515
+  D     20                                            Cell cycle control           0.001715                               0.023447
+  I     15                                              Lipid metabolism           0.001286                               0.017585
+  P     13                                      Inorganic ion metabolism           0.001114                               0.015240
+  V     12                                            Defense mechanisms           0.001029                               0.014068
+  U     11                                     Intracellular trafficking           0.000943                               0.012896
+  E     11                                         Amino acid metabolism           0.000943                               0.012896
+  J      9                                                   Translation           0.000772                               0.010551
+  C      9                                             Energy production           0.000772                               0.010551
+  Q      7                                          Secondary metabolism           0.000600                               0.008206
+
+Panel B per-phage summary:
+cds_class   Ambiguous   Accessory        Core  COG S or COG Unassigned
+count      103.000000  103.000000  103.000000               103.000000
+mean         0.013719    0.014884    0.032451                 0.938947
+std          0.032370    0.025445    0.037889                 0.076525
+min          0.000000    0.000000    0.000000                 0.594828
+25%          0.000000    0.000000    0.005435                 0.928082
+50%          0.000000    0.000000    0.020619                 0.959184
+75%          0.011387    0.019987    0.045308                 0.984127
+max          0.178571    0.198276    0.230769                 1.000000
+
+Panel B uses provisional functional bins, not pangenome core/accessory status. Core takes precedence over accessory for mixed codes; X-only is ambiguous.

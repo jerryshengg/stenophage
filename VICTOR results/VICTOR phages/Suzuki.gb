@@ -1,0 +1,2288 @@
+LOCUS       MZ326855               56042 bp    DNA     linear   PHG 03-FEB-2022
+DEFINITION  Stenotrophomonas phage Suzuki, complete genome.
+ACCESSION   MZ326855
+VERSION     MZ326855.1
+KEYWORDS    .
+SOURCE      Stenotrophomonas phage Suzuki
+  ORGANISM  Stenotrophomonas phage Suzuki
+            Viruses; Duplodnaviria; Heunggongvirae; Uroviricota;
+            Caudoviricetes; Casjensviridae; Sanovirus.
+REFERENCE   1  (bases 1 to 56042)
+  AUTHORS   Sullivan,T., Manuel,N., Clark,J., Le,T., Liu,M. and Burrowes,B.
+  TITLE     Complete genome sequence of Stenotrophomonas maltophilia phage
+            Suzuki
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 56042)
+  AUTHORS   Sullivan,T., Manuel,N., Clark,J., Le,T., Liu,M. and Burrowes,B.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2021) Department of Biochemistry and Biophysics,
+            Center for Phage Technology, TAMU, 2128 TAMU, College Station, TX
+            77843, USA
+COMMENT     ##Assembly-Data-START##
+            Assembly Method       :: SPAdes v. 3.5.0
+            Coverage              :: 57x
+            Sequencing Technology :: Illumina
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..56042
+                     /organism="Stenotrophomonas phage Suzuki"
+                     /mol_type="genomic DNA"
+                     /isolation_source="water sample collected"
+                     /host="Stenotrophomonas maltophilia"
+                     /db_xref="taxon:2859663"
+                     /geo_loc_name="USA: Bastrop Bayou, FM 2004, Richwood, TX"
+                     /collection_date="Sep-2019"
+                     /collected_by="Nikhil Manuel"
+                     /PCR_primers="fwd_seq: cagtgaacacgcctgcatc, rev_seq:
+                     actcgcagtagcaaatcgca"
+     gene            60..295
+                     /locus_tag="CPT_Suzuki_001"
+     regulatory      60..62
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_001"
+     CDS             68..295
+                     /locus_tag="CPT_Suzuki_001"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85574.1"
+                     /translation="MQCAHAHAHALTSPCNKLNACNSCNAQVQAMRPHAQGAARAIGH
+                     APRAHQGIACTRAAMRKCANARMQACSLHRP"
+     gene            264..369
+                     /locus_tag="CPT_Suzuki_002"
+     regulatory      264..266
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_002"
+     CDS             274..369
+                     /locus_tag="CPT_Suzuki_002"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85575.1"
+                     /translation="MFTAPAIALPGKGAPKGSAARACARAPGRRA"
+     regulatory      complement(366..393)
+                     /regulatory_class="terminator"
+     gene            complement(431..724)
+                     /locus_tag="CPT_Suzuki_003"
+     CDS             complement(431..712)
+                     /locus_tag="CPT_Suzuki_003"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="putative membrane protein"
+                     /protein_id="QZI85576.1"
+                     /translation="MTLEPLTETEKRKIIRANILADSLLRLVQWVAFLAILGALIVPL
+                     AVQAWRQAGAIAAAVVLALGVACAWHVKPHGRSYAAQVRDIEARHKPHE"
+     gene            complement(709..1111)
+                     /locus_tag="CPT_Suzuki_004"
+     CDS             complement(709..1098)
+                     /locus_tag="CPT_Suzuki_004"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85577.1"
+                     /translation="MSAADGLRQLLENDAKRAKLTRAERAAVRAALAALERKHATFRP
+                     SELPVFGPCGLGPMIVHHTGEPDTLINRCPRCADSRQSNAVLAARHYEDICAEFLGMP
+                     DPTARDEYDVRCNACGHVYTVDTGARP"
+     regulatory      complement(720..724)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_003"
+     gene            complement(1095..1464)
+                     /locus_tag="CPT_Suzuki_005"
+     CDS             complement(1095..1451)
+                     /locus_tag="CPT_Suzuki_005"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85578.1"
+                     /translation="MADTLERLALAMRAQALIHRERGRHNRAKELESFAFAVETAAAL
+                     DSATFAPMPFAVMCHTLADRCADILRNDDAQVRAGLYERLREADRVAVSRLRAYAHGV
+                     GDEAEAAPELFKETRP"
+     regulatory      complement(1107..1111)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_004"
+     gene            complement(1457..1612)
+                     /locus_tag="CPT_Suzuki_006"
+     CDS             complement(1457..1600)
+                     /locus_tag="CPT_Suzuki_006"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85579.1"
+                     /translation="MITFSLVLVLILGGERHTFVMDTGLTAGDCVQALADNPHAPLRC
+                     EKE"
+     regulatory      complement(1460..1464)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_005"
+     gene            complement(1597..2195)
+                     /locus_tag="CPT_Suzuki_007"
+     CDS             complement(1597..2184)
+                     /locus_tag="CPT_Suzuki_007"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85580.1"
+                     /translation="MSNANNTRRISLAAAKAQYPHRYTAEHVPAWAKEPLSLGRFYAP
+                     QYASDAEWYENTAFPGEANCYAADHCVSNWQTWPHGKWLGAVFVPGQPVTSWRDPREM
+                     SDDELLAELQPGPKVGDVLNLGADYLQRESLHFFDDSQEVAAVCDALGMDDADVTGVV
+                     VEVGEGDYREVWTTDSSRPWAVVASYTCRRVEAKP"
+     regulatory      complement(1608..1612)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_006"
+     regulatory      complement(2192..2195)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_007"
+     gene            complement(2196..2570)
+                     /locus_tag="CPT_Suzuki_008"
+     CDS             complement(2196..2558)
+                     /locus_tag="CPT_Suzuki_008"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85581.1"
+                     /translation="MRKIEQAITAAIVTRSDAIIGNTATCRVEREDGKPLLRVLLHGN
+                     HIATVGYDDSGKPCNASGTLAGWDTRITRSRLSLVARALGDAAQSFGPCHRDGVPHVA
+                     RRDGSYSPILSDTEFFAL"
+     gene            complement(2562..3246)
+                     /locus_tag="CPT_Suzuki_009"
+     CDS             complement(2562..3233)
+                     /locus_tag="CPT_Suzuki_009"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85582.1"
+                     /translation="MSYIETKELHGLKIETRDFAPHVVRTGWTVEREPDCIGPRPLRV
+                     SLVVKFGLHHIRGNSAPHFSITADGYENGRESFGGCCHDIIAERFPELRDVIALHLSD
+                     MDGAPMHAASNGFYWLAGIVDMGQQYHGGSGDYGKSPMECARILAEHARISEADAIKL
+                     AGQINKTRKASGIESARHEFNAWTDAQRPRWKKEASAVIQKYQLGIYGDVRKTPAETL
+                     ALIGA"
+     regulatory      complement(2567..2570)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_008"
+     regulatory      complement(3242..3246)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_009"
+     gene            complement(3246..3400)
+                     /locus_tag="CPT_Suzuki_010"
+     CDS             complement(3246..3389)
+                     /locus_tag="CPT_Suzuki_010"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85583.1"
+                     /translation="MRAFLISLPGVPVFTVHATDRLTARNYALGLHGYTVRPPRFITV
+                     TPV"
+     regulatory      complement(3397..3400)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_010"
+     gene            complement(3399..3606)
+                     /locus_tag="CPT_Suzuki_011"
+     CDS             complement(3399..3596)
+                     /locus_tag="CPT_Suzuki_011"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85584.1"
+                     /translation="MSRRAPRSEWAANAALSAARTDQHARQQRTARNVQTLGDIVRRL
+                     PRLFVIAASIAAVIVIAVTHM"
+     gene            complement(3593..4109)
+                     /locus_tag="CPT_Suzuki_012"
+     CDS             complement(3593..4096)
+                     /locus_tag="CPT_Suzuki_012"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85585.1"
+                     /translation="MNNTARNAAIREVAALADSIIDQRERLAKGWDQGGKRDDEPNRT
+                     ARTRSPYQRMADDSAAAFKLAAQFHAINNTATPVTDTELRAAGDRAMEMARETLAGRA
+                     PFLGVFAAAEKSGIADGAMARICGWAYLAIIQQNTTSITTNIETEMLVSACLNDAGRI
+                     LAAQVKA"
+     regulatory      complement(3603..3606)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_011"
+     regulatory      complement(4106..4109)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_012"
+     gene            complement(4192..4491)
+                     /locus_tag="CPT_Suzuki_013"
+     CDS             complement(4192..4482)
+                     /locus_tag="CPT_Suzuki_013"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85586.1"
+                     /translation="MGPAGLPKRKRAGFRGRKRTAVKIWNGLGFRSGGFFCTDGIRVR
+                     GRAHAPARTHARAPARVTRLTWGRVSMNARRARFVPLAAPVILGSAERRSEK"
+     regulatory      complement(4488..4491)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_013"
+     gene            4630..5054
+                     /locus_tag="CPT_Suzuki_014"
+     regulatory      4630..4634
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_014"
+     CDS             4644..5054
+                     /locus_tag="CPT_Suzuki_014"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85587.1"
+                     /translation="MASASTTSSTTAPKKPRKMPTAVKKELAAKRKRATKPKVAKPRV
+                     LFLPGSLNDQISKLDIGESMAHVRRFAVENGPTLSAKAQSFFKAKNSVLSGGIAKVRS
+                     APEHKDKRFTMERGSYMTASNDAMFAFLTITRTE"
+     regulatory      5049..5051
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_014"
+     gene            5060..5554
+                     /locus_tag="CPT_Suzuki_015"
+     CDS             5060..5554
+                     /locus_tag="CPT_Suzuki_015"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85588.1"
+                     /translation="MRKYTVMELEKGRMLAQRVSAFQKARIPPLSRARTGTTLLFAAI
+                     RMAAWQRMRLLSRWLRDKQVCPTCQGATQLRDGYIRICMLCHGKGEVGWREVEAQKWG
+                     AALNRYIEQNKLDPSYFWPRLLHNDIHWHVNGWTPLDDWDEELRHMAGLQLDREAAGH
+                     VSTT"
+     gene            5563..7372
+                     /locus_tag="CPT_Suzuki_016"
+     regulatory      5563..5566
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_016"
+     CDS             5576..7372
+                     /locus_tag="CPT_Suzuki_016"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85589.1"
+                     /translation="MFSKKFTNNAAQPMEIEVIAAVNHEGIITRILASGGIAGSTDDQ
+                     RAEAMRMFSWAKATFVGQDIVMLQSHNGVVPSPIHVPHLMPGSPRLEDLAFGSDAYAR
+                     MAEFFNVPFKSIRETAMPEILGAAFRPSRANFYHASGDADFRIDGVRFVVLDDINPEA
+                     IAEALLTTPGALDAIMSGLKEEELTGKPQEVNIELRVDTDGATETLDALVKALRSPPK
+                     WAEGIQPKGVNSLVYSKNYDVPKIDTYWQSRIEPTKFYRVHDVHPCIGHHHLELHCLQ
+                     DGSYDSQTWASASQWADLFTQVDRDTAHAPLSPQSSVGPHARPVGRLTFPNLLKPEYE
+                     AEAKFVAEADLHPHQADAVQRVLDGVEFTGKELPPKEGEQYQRVDRDDVFTVRSVVLE
+                     DFGLHKVLMENEDGSMRVKVAYRNHAQWLTHWRPVDSNGEVKPVTFVDIENDDKEVLA
+                     EVREGMIEENAERWIRVIGRELDRRVPGWRDYDPPGVLYDDCALILRAIRTLNRHMLN
+                     YQTLGKELSERTNGLVADAQRDQKRLTELTTWINEMTRDASVAFKNTFGIEKTKELLK
+                     EFGYANVMSIPLSDRVSWVRKLREYAGRAGVL"
+     gene            7351..7599
+                     /locus_tag="CPT_Suzuki_017"
+     regulatory      7351..7354
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_017"
+     CDS             7369..7599
+                     /locus_tag="CPT_Suzuki_017"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85590.1"
+                     /translation="MKLQYEEIGDPTETGVYAVRVDHPKVDTLTVDAFLLWHEGKWFY
+                     LNSDQQHRGEVHGWIGPLPRIRPLRTNVEAPK"
+     gene            7584..8075
+                     /locus_tag="CPT_Suzuki_018"
+     regulatory      7584..7586
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_018"
+     CDS             7596..8075
+                     /locus_tag="CPT_Suzuki_018"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85591.1"
+                     /translation="MIELESLEDVSVEGFYFVQVCDYPTIAPKARANHVFRFNPGLGE
+                     QFGQTEGWFEKLHGSRAHTQVYGWYGPLRLRDMEVLDDPSEMGYYAVLLQPWPNQSPK
+                     FKEFRVCVWRRGAWFDQYGWAKQYGNVLGWIGPFPMLPEAPPWLKQHEKEEAEDIGL"
+     gene            8057..8248
+                     /locus_tag="CPT_Suzuki_019"
+     regulatory      8057..8061
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_019"
+     CDS             8072..8248
+                     /locus_tag="CPT_Suzuki_019"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85592.1"
+                     /translation="MSFETDQLRKIVAEIRFNAERDYAEGEEAFVYWIGTELDLAKRI
+                     ERLVDLLEAREIGL"
+     gene            8233..8574
+                     /locus_tag="CPT_Suzuki_020"
+     regulatory      8233..8236
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_020"
+     CDS             8245..8574
+                     /locus_tag="CPT_Suzuki_020"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85593.1"
+                     /translation="MIVDPEIKKARRRYAAGRRIVLPVIVRTVRDMIRHHLYAEGKTQ
+                     GSLAGPWNCKPETVKTIMSRRSGRPMSSQYIDAVVEYLKLDDFDATKLHKQAAREAGY
+                     KIDGPEL"
+     gene            8560..8861
+                     /locus_tag="CPT_Suzuki_021"
+     regulatory      8560..8562
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_021"
+     CDS             8571..8861
+                     /locus_tag="CPT_Suzuki_021"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85594.1"
+                     /translation="MKYKRIQPYRDVFIAELHSEQVRSDGGPLIVIDGVGVHVAYYIV
+                     DEFGEVLHPIQGYFVSPQVAIGAADILLDTPKKFGPKVSALIRAEKDFHKEY"
+     gene            8851..9036
+                     /locus_tag="CPT_Suzuki_022"
+     regulatory      8851..8855
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_022"
+     CDS             8863..9036
+                     /locus_tag="CPT_Suzuki_022"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85595.1"
+                     /translation="MQTCIIWFRDGTTLTFNHYKHCARSEGWVAVTDEYDKTHSYPAD
+                     TIKSVEETPARRW"
+     gene            9037..9246
+                     /locus_tag="CPT_Suzuki_023"
+     regulatory      9037..9041
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_023"
+     CDS             9049..9246
+                     /locus_tag="CPT_Suzuki_023"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85596.1"
+                     /translation="MDTLALANKITKALYPDTYGKPGITLQQGVVLIGTRDIIESVLK
+                     EELCPDAEAEPVTLVQDGGGA"
+     gene            9227..9824
+                     /locus_tag="CPT_Suzuki_024"
+     regulatory      9227..9230
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_024"
+     CDS             9243..9824
+                     /locus_tag="CPT_Suzuki_024"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85597.1"
+                     /translation="MSDRSYIAMRAAARDPPQACMHAAATSDPYFNESFPMPLPPPEK
+                     RRYAHMASYRGYTIATYKDMLDEPVYHVDGVPIFVVYFALDDLGDSITPVDTCFWSPF
+                     LARAMIDIYVGMTEGERKAWWKRQGTWPMIHQNYSSQHHLPMLLDVMRGIAAECDDPD
+                     LDLLFGDASEFGQHIQKRIKRGLDTLHISPKPE"
+     gene            9818..9987
+                     /locus_tag="CPT_Suzuki_025"
+     regulatory      9818..9821
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_025"
+     CDS             9829..9987
+                     /locus_tag="CPT_Suzuki_025"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85598.1"
+                     /translation="MAKYRIMKDGRHMGDITADDARQAGPKAVEQWGEGMYDISLVRE
+                     IEDDEEAE"
+     gene            9976..10301
+                     /locus_tag="CPT_Suzuki_026"
+     regulatory      9976..9979
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_026"
+     CDS             9987..10301
+                     /locus_tag="CPT_Suzuki_026"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85599.1"
+                     /translation="MDVSTALWILSNLTLFAALVAEKRRNRKYREDVHALLADEGYVE
+                     DEPQAYIDETLRMTAHIGNPEPSARDFAHALVKQRGFRKAIAHEELHQTYVDAYGKGQ
+                     HG"
+     gene            10282..10500
+                     /locus_tag="CPT_Suzuki_027"
+     regulatory      10282..10284
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_027"
+     CDS             10294..10500
+                     /locus_tag="CPT_Suzuki_027"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85600.1"
+                     /translation="MGELPRVGTVRLYRIDGVEMTFERIQQNCPHVTEKMLRDRLFRG
+                     ERKMARLSRPPDKRRGVDKPRSWR"
+     gene            10671..11004
+                     /locus_tag="CPT_Suzuki_028"
+     regulatory      10671..10673
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_028"
+     CDS             10681..11004
+                     /locus_tag="CPT_Suzuki_028"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85601.1"
+                     /translation="MKIELSELPTLRDLFEELQRNDWMCEQLNATHPTAEFRVEDREK
+                     NETYTVSREELLSIFQARVEATTKHLRQRYQIDFVPSTTLAAVRADAKPAVTLAEVDE
+                     DDLTQ"
+     gene            11021..11711
+                     /locus_tag="CPT_Suzuki_029"
+     regulatory      11021..11024
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_029"
+     CDS             11034..11711
+                     /locus_tag="CPT_Suzuki_029"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85602.1"
+                     /translation="MSAPKVSRRFYGVLRQLGLWFLFVAAFKQYARFIKPSRVITLDG
+                     IDGGERRPYLTRWHLIPRNRWFNLYLHKFVHGDDERALHDHPWPSASLILEGRYIEHT
+                     SEWFPVIENKQMGAYVMAISDLFSPQDGRKYVDGSVTVNSSLREGMNRFDYTQEFHAG
+                     DFRKLPATHMHMIELFGNNTEPCWTLFMTGSIVRRWGFDCKSGWRDFREYLQDNPSRP
+                     GTTLGCE"
+     gene            11715..11987
+                     /locus_tag="CPT_Suzuki_030"
+     regulatory      11715..11719
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_030"
+     CDS             11727..11987
+                     /locus_tag="CPT_Suzuki_030"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85603.1"
+                     /translation="MHRIMIAAALVVSLAACTDTTRAKLGAYGEEATIKCYSGGQLIY
+                     EGRSTGRVQKEESGADGYAFKDAATGKLKEVSGDCNVTYGAD"
+     gene            12002..12121
+                     /locus_tag="CPT_Suzuki_031"
+     regulatory      12002..12004
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_031"
+     CDS             12020..12121
+                     /locus_tag="CPT_Suzuki_031"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85604.1"
+                     /translation="MNVWHPAAPHLIPQGNPARIPRVVDNNATGDTR"
+     gene            12106..12591
+                     /locus_tag="CPT_Suzuki_032"
+     regulatory      12106..12110
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_032"
+     CDS             12118..12591
+                     /locus_tag="CPT_Suzuki_032"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85605.1"
+                     /translation="MSATAEAVTEATKKAAKKAVKKTPAKKAAPKKVAAKKATKTAPK
+                     KVAKKSAASTTARSAAAGAKATRAPGKRGRPAGKKTGVRRGKKGAKQYAYLLLTAQED
+                     GTQKASAMNGPFASENDALDDASLMSDEKADITVVVFRESKRGRVQRQTKFVAGR"
+     regulatory      complement(12619..12652)
+                     /regulatory_class="terminator"
+     gene            12666..13175
+                     /locus_tag="CPT_Suzuki_033"
+     regulatory      12666..12669
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_033"
+     CDS             12675..13175
+                     /locus_tag="CPT_Suzuki_033"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85606.1"
+                     /translation="MKAETNLNRSLRRVFRTYDKEKQLEAAGKELSPWRKKQLAMDER
+                     RLFELQQRDNETDNRADKRAAPGKPGTGIFATRDKGSVEEKLRKSFGGKVAKRILQRE
+                     RLAARERPDHVRIFVLKDGERSELTRGVDFAVVPPPHGEPTLVLHDDAKTFEVEYATD
+                     FPHTLA"
+     gene            13174..13859
+                     /locus_tag="CPT_Suzuki_034"
+     regulatory      13174..13176
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_034"
+     CDS             13185..13859
+                     /locus_tag="CPT_Suzuki_034"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85607.1"
+                     /translation="MTLSLKRENKLAFVNAAHAAAAGYAEFTETTAKYPTTLSTVAVT
+                     AGVLYVALGIGNEVGELSELFDEEAVKPDYRSERYAKAWKELGDVQWYIARMCEEQKG
+                     LPPFAIMVRNAATRLADAHYREARISGFDLQSALCTHAGIVQGVVKKAMRDGMQWDEA
+                     KAAAKLEEMRQALQSMVNVSFEFAERTAPLVDCDGGYVALLKGNRDKLADRKERGVLH
+                     GDGGER"
+     gene            13845..14131
+                     /locus_tag="CPT_Suzuki_035"
+     regulatory      13845..13849
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_035"
+     CDS             13856..14131
+                     /locus_tag="CPT_Suzuki_035"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85608.1"
+                     /translation="MSARAYFIGGPLDGQRLLFPTSPPNLYSHEVKQEELPVGEPTPT
+                     HRFEYEKHFFMDAMDSTTVHFYVPLGKSASAMRALLEARWKESADGV"
+     gene            14109..14699
+                     /locus_tag="CPT_Suzuki_036"
+     regulatory      14109..14113
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_036"
+     CDS             14121..14699
+                     /locus_tag="CPT_Suzuki_036"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85609.1"
+                     /translation="MAYEHLTIMLSLPRSRSAWMAEFLRVPGVVDTLHNPLQQCGSID
+                     ELGGKIDALTAGRVFVSDVAALFFFDQLVVRFPGAKFLIVHRPAREVAHSMEKLGIVP
+                     PLDLRKAEKQLVDIASGIRHNDWVLAGSYFELHNPTLLSAIFKFVSGQVVSPRHLHTM
+                     MARNVQVPLQEQIARTDIQKQRLLFGKAKIIH"
+     gene            14699..15151
+                     /locus_tag="CPT_Suzuki_037"
+     regulatory      14699..14702
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_037"
+     CDS             14708..15151
+                     /locus_tag="CPT_Suzuki_037"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85610.1"
+                     /translation="MKTIGSFAGPYRFLSNFWSCAVVFDGHSYRTVEHAFQAAKTDDM
+                     DERRRIRNEPDAAGAKRRGKRVVLRDGWEENKINVMRKLLRQKFGTEPLKSKLLKTGN
+                     ATLIEGNWWGDRYWGVCDGKGENHLGKLLMEIREELRIEKEQHNG"
+     gene            15132..15881
+                     /locus_tag="CPT_Suzuki_038"
+     regulatory      15132..15136
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_038"
+     CDS             15144..15881
+                     /locus_tag="CPT_Suzuki_038"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85611.1"
+                     /translation="MAKRILVCGLPGSGKTKFAIELAARLNAAHVNGDAVREAANNWD
+                     FTLEGRIEQAHRMRAVADTNTGLVVSDFVAPTPEVRAIFDADLTVFMNTRAESQYADT
+                     NEMFVPPENADYVTERWVENEEMDHVAEAIRFMIPQGLMIGRFQPWHAGHEALFDKIL
+                     EKEGYVGIGVRFMPNGPDNPLDGTAVTRRIEEALQNRRGTYHVFPMPNVSGVYYGRDV
+                     GYNVEQIRLTEEIESISATAIRKRGGV"
+     gene            15868..16183
+                     /locus_tag="CPT_Suzuki_039"
+     regulatory      15868..15871
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_039"
+     CDS             15878..16183
+                     /locus_tag="CPT_Suzuki_039"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85612.1"
+                     /translation="MKYVILKATFADMDVSKAFPFIFSEHLTHSEIAKAMKRHVTIEL
+                     RPANVEVEVHSAGFCNVTKDGFVCVRGSETLNIKKEEKRCADDERTITFNDSMSIML"
+     gene            16168..16299
+                     /locus_tag="CPT_Suzuki_040"
+     regulatory      16168..16170
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_040"
+     CDS             16180..16299
+                     /locus_tag="CPT_Suzuki_040"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85613.1"
+                     /translation="MMRWRCLEEACKWPEWSWYVFVVLAVVIAYLLQPKPPKK"
+     gene            16298..17190
+                     /locus_tag="CPT_Suzuki_041"
+     regulatory      16298..16302
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_041"
+     CDS             16312..17190
+                     /locus_tag="CPT_Suzuki_041"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85614.1"
+                     /translation="MREMYKEITFKKKSLEMIDRINAIIEVYQDEGYTLTVRQLYYQL
+                     VARDIIPNNEKSYKQITSLVNDARIGGLIDWDAIEDRTRSFEARGRWNDPKDILTASA
+                     KQFHTDPWETQDRRIFLVVEKEALVGVFQNVCWQFDVPLLAARGYPSASVVRDFAKRE
+                     IEEGDDKSVLILHFGDHDPSGIDMTRDLIDRFDMFGLGGDFELRRMALNYDQIEELKP
+                     PPNPAKMTDSRFVNYRKRFGASSWELDALPPTVLSNMARDEIRSHIDLAAWNVWEKEL
+                     RETRERMLKHVEKFKG"
+     gene            17185..17445
+                     /locus_tag="CPT_Suzuki_042"
+     regulatory      17185..17188
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_042"
+     CDS             17194..17445
+                     /locus_tag="CPT_Suzuki_042"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85615.1"
+                     /translation="MIYIIAGDDQQAERCAAIKGAERGEWKRVASLGDIRGRRWDGIT
+                     VYAFGTFRTRHMFEWREMVEALQHLGGRMEQVIDGRLTG"
+     regulatory      complement(17574..17610)
+                     /regulatory_class="terminator"
+     gene            complement(17639..17816)
+                     /locus_tag="CPT_Suzuki_043"
+     CDS             complement(17639..17797)
+                     /locus_tag="CPT_Suzuki_043"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85616.1"
+                     /translation="MTAPAAGDSLGSLVALRVASALGSTAGTRIGAQPATENPGLNTR
+                     GFLLPSRP"
+     gene            complement(17798..18126)
+                     /locus_tag="CPT_Suzuki_044"
+     CDS             complement(17798..18115)
+                     /locus_tag="CPT_Suzuki_044"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="o-spanin"
+                     /protein_id="QZI85617.1"
+                     /translation="MTARALVLAVALVALTGCTQAVRPAPPTVDCRQAASGPLDPLPA
+                     ADEWVEWLPPTAERPNGLARLSARAAEWVSGTLVAVERERSLAAVQERCLDGYEKAGT
+                     IRR"
+     regulatory      complement(17814..17816)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_043"
+     gene            complement(18112..18498)
+                     /locus_tag="CPT_Suzuki_045"
+     CDS             complement(18112..18486)
+                     /locus_tag="CPT_Suzuki_045"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="i-spanin"
+                     /protein_id="QZI85618.1"
+                     /translation="MSWLLNTRLGQGLILAVVVLLCWWGFASHYEQKGRDACKAAGNT
+                     QYIKAEAKGREVAQQADKEVQAVEQKAGQTKVETVEVIRTVYRDRIVTKPVAPGSCVH
+                     PVDPAVQAELEARWKAANGGAP"
+     regulatory      complement(18121..18126)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_044"
+     gene            complement(18483..18988)
+                     /locus_tag="CPT_Suzuki_046"
+     CDS             complement(18483..18977)
+                     /locus_tag="CPT_Suzuki_046"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85619.1"
+                     /translation="MDVELEAAVDNNMTGEFTVDEANAWKWVAALLGTLVTGGLGVLI
+                     KRQRSGNILDDTENATKTDLIERLQKRNRELEEQLGEMLAKSVAGYSEINEAQRAAGQ
+                     ARIEADRANDAARRASEAADHAQRLAETADNISAKRLAYIHVLRAKLAEHNIPLPEWP
+                     EGVL"
+     regulatory      complement(18494..18498)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_045"
+     gene            complement(18977..19412)
+                     /locus_tag="CPT_Suzuki_047"
+     CDS             complement(18977..19399)
+                     /locus_tag="CPT_Suzuki_047"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="holin class IV"
+                     /protein_id="QZI85620.1"
+                     /translation="MEIKPRIGADLWHAITRGTTLKVRFILALQSLIFGASLLVRPMP
+                     APTRWALFATLPVYAWTAMLWLSGAVMLWRVLSVKPLPWLAWVSNVFTLFTWFIICLS
+                     YTAFEGWRGLVGTHILALLMAVFCVLRTEATRSDLETA"
+     regulatory      complement(18986..18988)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_046"
+     gene            complement(19401..19990)
+                     /locus_tag="CPT_Suzuki_048"
+     CDS             complement(19401..19979)
+                     /locus_tag="CPT_Suzuki_048"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="endolysin N-acetylmuramidase"
+                     /protein_id="QZI85621.1"
+                     /translation="MTDSKKLTDADIARAAKALVVSQAKVRAILDVEAPRGGFQDDGQ
+                     VTILFEPHKFSEYTNGRFDRSHPHLSNPVWGAVPYGSYASQHGKLQQAVALDRDAALR
+                     ATSWGIPQVLGNNWKKVGAASLQDFINRMHRSEGAQLDLMVAFIQSDAELWNALKRGD
+                     WATVARKYNGSQYRKNQYDVKLAAAHRKFGGN"
+     regulatory      complement(19408..19412)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_047"
+     regulatory      complement(19987..19990)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_048"
+     gene            complement(19997..21026)
+                     /locus_tag="CPT_Suzuki_049"
+     CDS             complement(19997..21013)
+                     /locus_tag="CPT_Suzuki_049"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail fiber"
+                     /protein_id="QZI85622.1"
+                     /translation="MAILVDLPMSGPDGSNVFTDNTGRTWTAQGNARISGNALLLQAS
+                     GDNIRTPGGGLENLYSGFTSIEFEVRTTNTTASEQILVDYYSSGTGLRWQLSIYGGKF
+                     HNYNSSNGRYLTGTTNILDGNWHKLRMEVAGTSKKLYVDDVLEASGTSTQGDASAPYL
+                     TLGTEGSASTQFVGSMRNLKITQPDPASPLTHSPWIRRSYVGWDNTKKVPTVKEWELY
+                     RHPEARIMVPRQFRLTRGVPPWWGAAGSTTQLPTYKIRGRVMIRDEVTGEDTPLPNIR
+                     VALFFRRLHTLIDIQLSDANGYVQFDNLMPGVQAYYGIAFDKDGTPLHNSVLWDRLSS
+                     EPGP"
+     gene            complement(21017..21991)
+                     /locus_tag="CPT_Suzuki_050"
+     CDS             complement(21017..21979)
+                     /locus_tag="CPT_Suzuki_050"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85623.1"
+                     /translation="MTVRFYSSSDAGAPALRGNTPGDVINLLTKCLVDGYGSKPGAGW
+                     TKPFTGTNVAAFKQGAGSNGMYLRVDDTSTATQYRRAVVVGYETMTDVNTGSPQPFPT
+                     TGQKPTGGTWYTHYSSGSVATPRPWMIIADEKFFWFMLNTYPENGTLSTSYNECYAFG
+                     DIIPFKPGDTTHTCLLSCDQDNNPNSTESYPWYGSDVNSSLSRYRLSFARDYTNLGGP
+                     TTHGWHADHQKGNANWGIGSLQYPHGPDGGLYLSPVWVHNPQVSPFSVRGIMPGLWVP
+                     CHAIGILGQHQTVAGQGELAGKTFMYRRHYNQAVMLEISDTWDR"
+     regulatory      complement(21024..21026)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_049"
+     regulatory      complement(21988..21991)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_050"
+     gene            complement(21990..22171)
+                     /locus_tag="CPT_Suzuki_051"
+     CDS             complement(21990..22160)
+                     /locus_tag="CPT_Suzuki_051"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85624.1"
+                     /translation="MADDYTPPLSPNIVWVFKPNDYTPPLSPNIEWIFGADDDTDGNQ
+                     FRKSSYMLILTM"
+     gene            complement(22163..22941)
+                     /locus_tag="CPT_Suzuki_052"
+     CDS             complement(22163..22927)
+                     /locus_tag="CPT_Suzuki_052"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85625.1"
+                     /translation="MAQVVVAQRMWQRRDTAANWQSKNPVLAAGEIGVQLGANSDETK
+                     FKIGDGVTPWNSVKFFEGRLIELGTGGGYIRWRYVGDATWTNLVSLESLRGPAGSTGA
+                     TGANGLSAYQVAVANGFAGTQAEWLASLKGAKGDQGVQGPPGIPSQRRIQRIADTTSG
+                     SVTCDWNAYDEIRVTLTTNTQINMTGALPGQGCVLLLKQDAVGSHAVTFSNNVRFNNL
+                     IKTYAATPTPGKADRIGFVYDDDDDFYDVQAVVDGI"
+     regulatory      complement(22169..22171)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_051"
+     gene            complement(22927..25467)
+                     /locus_tag="CPT_Suzuki_053"
+     CDS             complement(22927..25455)
+                     /locus_tag="CPT_Suzuki_053"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85626.1"
+                     /translation="MAWVAIIVAIVVAIVGELLRPKPKFNDPKPSAVGDFKFPTVDAS
+                     RVVPVFWGTCKMMGPNVVWFGDLEVVTLKKKVKTGWFSSKKIVTGYNYYLGVQLVFGY
+                     GPCDEFIEMRADDKVVDLVKSVFKWKDTWYPGAPASKEFVGDKCEFYMCSPSLLDNGD
+                     PPSGVVGKCVLYQGTFTQGTSNYLSGVWNEPDMSAFRPLLHMVMEKCYLGNSDTPPPI
+                     SIIARRCPNQLGLTGGRHNVNGDSNIACAVYEVMTNNMWGMKIPEDKIDIDSFRACGN
+                     LMAEESLGISMLVQTAMLGRDLMAEMLRHADGVVYADPVTGLYTMTLAREFSQAEKDA
+                     LLVIDDSSIIEDSFDFSRTSWEMTKNTIIVEYTDRLAFETKPVQYQDLANIDVRGGMI
+                     DAETFSYLGFSNDTAAMNTAARVSKMKASPLVSAKMSLKRVGYRLRPGSGFWLRKPDR
+                     GLANVLMRVIEISYGTLDDPAIKITAMEDIFEVNAVAYVPPGPGDWVPPVTALAPFAA
+                     QRVIEAPAFGADDMSRRFLITMGVPASNGVLGYDVWSDPSGASNFQITNVVDGYTPSA
+                     VLVAGLSRTGPEVDTAGFTVGSAIGLSNLDPGTDGSREAGENLLLIGNELMAWKGVVD
+                     NGNGTYTITGVFRAVLDTVPQDHATGARVFFLSEGAGTTNVDGYSGNVTVNTKLAPKN
+                     VSSSLDINLAAAVSVTTNSRSLRPLPPGRIRVNAAPVPAGATFTGDMILTWAHRNRLD
+                     GTIASQADPARTPEEGTAYNIRVYTSSNALLVSALLVSDAATAATIRLAVAGDMRIEI
+                     ESVREGLTSWSKQVAYFSYTPASGTVTNTIVVDEPEYVLDGGGA"
+     regulatory      complement(22937..22941)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_052"
+     gene            complement(25455..26286)
+                     /locus_tag="CPT_Suzuki_054"
+     CDS             complement(25455..26276)
+                     /locus_tag="CPT_Suzuki_054"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85627.1"
+                     /translation="MSLLEYETSKEQSSRVELYLFESDDGRYRWAYTTDSRDKVMGPI
+                     VYKPEVIKRGELKQTAGDANVENLTVTVPFDNPVAAAHVPYLPPRPIKLTIYAYQRND
+                     PGAEIVQAFTGFVTSFSQKGAEANLECSQIIDNLSQTVPWVVFKVGCVWGLYQVGCGV
+                     DKSLWRRDALITTVDGYTLGSPEFASKPTGYYTNGFIVDRATGEQRFITAHDAAAGTI
+                     KVVYPFQSVQGGQTLDVYAGCARTKEVCSNKFHNKINYVGFDHFPTYNVFQQGIT"
+     regulatory      complement(25464..25467)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_053"
+     gene            complement(26278..27985)
+                     /locus_tag="CPT_Suzuki_055"
+     CDS             complement(26278..27969)
+                     /locus_tag="CPT_Suzuki_055"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85628.1"
+                     /translation="MGSRFERGIDNPMLSDELDDLTEVVSKFDSYDGARFLQGRYGSW
+                     HVHVDNHWGVSAQRKMTSFFDDYYNRIFIIPAALDAGNLLSTQVRHIILWNAYVTPQT
+                     LEAAVLGPQAGISMAPPAGVSIPYEMQPLRELDFTVQIELAGPPTINSYARFTVEGVN
+                     YTVPITGRRIVLFPFSPNWGSPVDETITHRSWVLSADDGSEQTGSESGEIPRRTLEFN
+                     INLRTSMQAQRAENLLFAWQARFFGVPHWGEESRTDAAAAAGSDVIAFDTFGLSLEPG
+                     SLVALYLDDEVNEIREVQQVTADGVRVTTGLEHDWPADSRVYPCFVGLLNEEMSGQRE
+                     TSRVGRMAMAFDFEPSVTPGNTAFNPNPLTYRGHELYIKETNWLSAMPFSFSADTKRM
+                     DTGTGKFVAFTTSGFSKMGRRHNWTLFNRADIFEFRQFLGRRQGVARSVYMPSGTEDF
+                     IMAATILDTENSLVVQSNEYAKLVGAHPARRDIIITLKDGRYFCRRITTVSEFDNLTR
+                     LQLDTALGVEVSPQDVRRISFLTLYRFQSPSTTLRYLTDSKATVESMLVTKMTED"
+     regulatory      complement(26283..26286)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_054"
+     regulatory      complement(27982..27985)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_055"
+     gene            complement(27992..28924)
+                     /locus_tag="CPT_Suzuki_056"
+     CDS             complement(27992..28912)
+                     /locus_tag="CPT_Suzuki_056"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85629.1"
+                     /translation="MFYTGNFTSFDTLKTSVETALQNHGWGLNGDGTLEKNGMYVRLV
+                     ASTIYQLAAFAGTGSSLPPAPLPGAPAYGVKIMNFSGSPMNFPATYDLHVFDDIDEVY
+                     LVVNYNGDKYQQLSFGKSRVDQVGGTGMWLTGSFRSDTVQAATHLVYTSAGGSSAGFG
+                     WSGMGCGLFFDAYNAALGCSYIHTGLDTTGWKTAGSNDGNLLGSGDPMAGLLQALPSQ
+                     FNQSTVLLPLYATQRRLSKGQTIVADLQNARLCRNDNHLSGEIVTYGTDRWKIYPFHR
+                     KNAAVRNGVSWSTGADHSGTFAYAIRYTGP"
+     gene            complement(28912..29938)
+                     /locus_tag="CPT_Suzuki_057"
+     CDS             complement(28912..29928)
+                     /locus_tag="CPT_Suzuki_057"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tail assembly protein"
+                     /protein_id="QZI85630.1"
+                     /translation="MGHAIGTVTGGSGDEAYYKVLAAIKTLAEANGWTTLRYIDAGAN
+                     RELILNSKGLSGTEDIYIGFKTYFSTSGDYYNILVGVFTGYVSANSFETQPGGRLSGV
+                     PCHNNAVTYFMTANPQRIAGCFKVGTPVYTHFYAGKMFPYSRPGEFPSPLVCAGMFDG
+                     AAGKRFSDLDYGFPYHGRESGPSSPERPSLLWLRDQVGSWRRLSHFPFYNDTAGSNTS
+                     YGSNALANYNYLSTSENYRSLVPAGTNYQPQPIILYTTSNPSSGVYTGNVFGELDGVY
+                     QISGFNNNVENVVQVGGTPVDGTGMTVAEHVDAVLAAGGRAFVMLQDVGRTDWRSFIG
+                     LEMT"
+     regulatory      complement(28921..28924)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_056"
+     regulatory      complement(29935..29938)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_057"
+     gene            complement(29939..34289)
+                     /locus_tag="CPT_Suzuki_058"
+     CDS             complement(29939..34276)
+                     /locus_tag="CPT_Suzuki_058"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tape measure protein"
+                     /protein_id="QZI85631.1"
+                     /translation="MAANNEVELIVRAKNLSTKTISQLNNELDKIADNQENVAEANQL
+                     AERSFESLKSEQQKLLAIMKSLNDRSRKLEGYAQQEKQVASLREELARARENLNTLAQ
+                     QFYNTDKPTKEFTNQLKAAGGEVTRLDASLRNSERRLQTTGAQLKDMGVDTTRFSQSQ
+                     EQLNGALQNSLALYGRSTQNMERYESAVAEVRNEQARAQQEEREQAQVARDTSAALAQ
+                     AAKQREEQARKEQRLVELTTNVYRTLAREKEKAAAAGASFRATGSQAAQAARATAAPA
+                     VGSGSTLGGAAAGVQAVLDPAKEAVATLGQLEKAVDQLEQEFQALTPDALKAADGIEK
+                     LADQSRRLREAASALKGQASLADDLTRQNAALTASQQRFEEARQEVLRYAEAVERSDR
+                     PNDELAASLQRAQGALRQAQADLGRQTEAFNRVQQRAAAAGITLENLNGIEQRLAQNA
+                     GRVANGQKQVAQTMTQLEQSTAKTSKQLNALNTGQRTALSLYQRTRGQVLSLVSAYVG
+                     VFGAINLVNSAIDSALEKERVMSRLMIANKGDANAAAKEYDYLRKKADDLGLAFGPLA
+                     DSYSRFAVAARDAGMSTEATRYIFEAFTEAATAMRLSGDETAGAFRALEQIFSKGYIQ
+                     AEELRGQLGDRMTGAFNLFAKAIGVTTQELNKMLEKGGEVKAEFVLLAAQTARGIYGP
+                     QAKAASNSLLGDLNRTQNAWGDLKREIMDGGLGTALRSLFVDLTKFLKSDDGQKFAAN
+                     LTKVLVAAAEAGKDLIDVFAEYDGLIETVANTVAFLVRNFKELIAIMLAIQAARIAIV
+                     FTQLATEILKARAATVALNTALGAGTAASAGRAGASLLALIGGPIAALLAIASAGVVI
+                     PIYFQMKGELKSNNEKLDVEKTISNLNRGFAASERNLAVLSRDNTEQLEKRVEAAQRL
+                     LTIYDEQKKNLADQIAQNTTIRKNQVAIRTAQSTREGDANLPSKQFDAIRQVEAEGKA
+                     MEAQLANLERRAAPLRELVASAGRDLGIAKSKAAATENDALAAEFKRIQAEADAAAKR
+                     AGTDTKAAKAAEAARKKKEAEEKRLAALAERRVRLEEDVAEKLRDIDNDIAQARPDTL
+                     EDRLKIIDNKIADRRAELERMIREAEKLNVPDAKAEAQRGLNALPDLEKQQKQLAEQE
+                     FYEARINTLLQQRSTSIDTINTLQEAGLLTASEASAQMEEVNARLLPQLEALRLKAVE
+                     FMATLGDGPQAQAARANLENLNAQIKAMSVEMSATKRQIVDVFTNGFTNAFMESSKVV
+                     SDYLKGIQSASDAWKSFGDIVLNTIADILVQLAQMIIQQAIFNALKQASENASGGWGA
+                     IINAAMSYVKHDGGIVGSASKKRAVPSFVYDNAVKYHSGGVVGFAADEVPAVLKRNEE
+                     VLTENDPRHRFNGGLDGGNGQTPMDVSIINTIDSESVVAAGANTRAGRQAIFNVIKAD
+                     RNTFKKLLS"
+     gene            complement(34280..34981)
+                     /locus_tag="CPT_Suzuki_059"
+     CDS             complement(join(34280..34579,34579..34971))
+                     /locus_tag="CPT_Suzuki_059"
+                     /ribosomal_slippage
+                     /note="tape measure chaperone frameshift product"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tape measure chaperone"
+                     /protein_id="QZI85632.1"
+                     /translation="MSLSTLRLRTITVPYQGADGEHPITLYGLNANDVAGILIVQKDN
+                     LEGLFDIVQGAGVKSAADLAEADMLKIAQTLMVQMPDFIARVIAYASHEPEEWHVALQ
+                     LDLPTQVKCLRAIADLTFKDEAGFREFLGKRGGGTARRKGRGAAKPKSRLERFAEWWN
+                     GIRAAVSFLISEGHPNASEYPLGVLIVETEIARERVNNRLKTEALLIQGAIGSALTKK
+                     GAQAFKEQISEL"
+     regulatory      complement(34286..34289)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_058"
+     gene            complement(34465..34981)
+                     /locus_tag="CPT_Suzuki_060"
+     CDS             complement(34465..34971)
+                     /locus_tag="CPT_Suzuki_060"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="tape measure chaperone"
+                     /protein_id="QZI85633.1"
+                     /translation="MSLSTLRLRTITVPYQGADGEHPITLYGLNANDVAGILIVQKDN
+                     LEGLFDIVQGAGVKSAADLAEADMLKIAQTLMVQMPDFIARVIAYASHEPEEWHVALQ
+                     LDLPTQVKCLRAIADLTFKDEAGFREFLGNVVAALRGVKGVVPQNRNLVSNDSPNGGT
+                     ESEQQSPS"
+     regulatory      complement(34978..34981)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_059"
+     regulatory      complement(34992..35027)
+                     /regulatory_class="terminator"
+     gene            complement(35094..35894)
+                     /locus_tag="CPT_Suzuki_061"
+     CDS             complement(35094..35882)
+                     /locus_tag="CPT_Suzuki_061"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="major tail protein"
+                     /protein_id="QZI85634.1"
+                     /translation="MGSENYTLGRGELRFDKFAPGTRNKTGERYLGNTPELNLTTESE
+                     NLEHFNSDRGIRVKDKSIVLEKTDSGTFIADEISDDNVALWFLGEVSVVAQAALASQV
+                     TVVAANRVKPGTYIQLGESQQNPTGARNVTVTSVTDGAATPVPYVVNEDYTVDAELGQ
+                     LYIVPGGAIDGSAPFTVNWSAAASTRSQVVVGDGTTVEGALRFISFNPTGPRRDYLWP
+                     YVQLRADGDLALKGDEWQQLSFAFDILKLDGYATVYIDGRPQVA"
+     regulatory      complement(35890..35894)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_061"
+     gene            complement(35913..36440)
+                     /locus_tag="CPT_Suzuki_062"
+     CDS             complement(35913..36428)
+                     /locus_tag="CPT_Suzuki_062"
+                     /note="HHPred match to Minor tail protein U, 3FZ2_E, 99.81
+                     probability"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="minor tail protein"
+                     /protein_id="QZI85635.1"
+                     /translation="MADTKRLALVKAICNHLMTEIKKANGYNFDLAMVRRDKRSFGKE
+                     MKLPGIAVLENFNPDRLPEVIGQFNGPRHKYDQVYLLNGWADNSDLADGDDETDAAHL
+                     LMGDVKKALGKLIDRRNQTGLFDGLANTLSIEPGVVRPPDEQSERAYFWMRIRLEVVE
+                     MVGDPYWIRDN"
+     gene            complement(36421..37101)
+                     /locus_tag="CPT_Suzuki_063"
+     CDS             complement(36421..37080)
+                     /locus_tag="CPT_Suzuki_063"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85636.1"
+                     /translation="MGSNGGNAVTIGLTINGLDDVRKMVGGIPETVDRASAVAINEAI
+                     TFGQAESSRRIREQVAFKASYIGNATDPGARLRVAKKARVGDLTGIISGRHRPTSLAQ
+                     FEQGAKLGKGGYVRVKVSATGGSKRIPGAFPIKLRRGNGVYDAENANEGIAVRLNKDG
+                     ELPAGLNKKSAVNVSGSLYLLYGPSVDQVFRDVRFDVQGPVGDALESSFLRNFGRLNR
+                     G"
+     regulatory      complement(36437..36440)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_062"
+     gene            complement(37053..37412)
+                     /locus_tag="CPT_Suzuki_064"
+     CDS             complement(37053..37400)
+                     /locus_tag="CPT_Suzuki_064"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85637.1"
+                     /translation="MGWLEIKQRARDVTHSTFGIPALFRSAGGVSTDTSARLHYKVRT
+                     YGDLDREGFATTVDDVDYVVLDTRDLLAKGVVAEEGNRIFFPQLNRSFKLDVEHPSED
+                     GRYVKWAVTEATP"
+     regulatory      complement(37097..37101)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_063"
+     regulatory      complement(37408..37412)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_064"
+     gene            complement(37428..37737)
+                     /locus_tag="CPT_Suzuki_065"
+     CDS             complement(37428..37724)
+                     /locus_tag="CPT_Suzuki_065"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85638.1"
+                     /translation="MADDKTNAKKTTEKTTASAAGKKLVARVALKGDFDAHDGLGVAM
+                     QEIPAGNTFSTDDAKLAKSLIDQGFAKTLKDAAKDDEVLDASGGSVPPKVETTK"
+     regulatory      complement(37733..37737)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_065"
+     gene            complement(37806..38840)
+                     /locus_tag="CPT_Suzuki_066"
+     CDS             complement(37806..38828)
+                     /locus_tag="CPT_Suzuki_066"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="major capsid protein"
+                     /protein_id="QZI85639.1"
+                     /translation="MDLYSTAELRKVIVDSRPPVQYFLDRLYREQMNFTTEEIMFDEL
+                     RLGRRMAPFVAPNLQGRVLKRSGFYTKMFRPAYVKPKDAVTPGRMLRRLAGEGLTGDQ
+                     TPGQRWQATVAAYQLDQRNQIYRRWEWMGAQAALYGQVTVSGEDYPTVTIDFGRAANH
+                     TVILSGSALWSDASSLPDDDLEDWAARVHDAEGFVVTRVTMGRLAWKAFKRNPSVREL
+                     LETRRGSKSEAETGPGLGESVEYKGQIGSFNIYVYNDVYEDENGAMQPMMDPRDVLLE
+                     AGAGFDGVRAFGAIMDADAGLQALDIFPKMWKNPDPSVVYLMSQSAPLMIPSRPNCTL
+                     RARVVA"
+     regulatory      complement(38836..38840)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_066"
+     gene            complement(38884..39319)
+                     /locus_tag="CPT_Suzuki_067"
+     CDS             complement(38884..39306)
+                     /locus_tag="CPT_Suzuki_067"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="capsid decoration protein"
+                     /protein_id="QZI85640.1"
+                     /translation="MTNFGPIAGASVDNSNANGNVQLFAGESDIVTTQGQLVAAGAPY
+                     VGGQVLGRVTASGLFAKHNPSATDGSEKAIAILGYDVPVVTAGKYEGIYTGGVFNIEA
+                     LTFHADTDTALEKAAVFDGTNIVAQRLYGNPAANSGPV"
+     regulatory      complement(39315..39319)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_067"
+     gene            complement(39371..40719)
+                     /locus_tag="CPT_Suzuki_068"
+     CDS             complement(39371..40708)
+                     /locus_tag="CPT_Suzuki_068"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="capsid maturation protease"
+                     /protein_id="QZI85641.1"
+                     /translation="MNELLAMRMSIMEGFNGRPALIAPQEMENIATMFSSMMLQQTVP
+                     TAEQRATAEEAQTVLMERAFDISFPRERSKPFAFSDGLAFIPMRGTLVHRNGDSWYGT
+                     RGYDDIRREFDAAMADPDVAGIVFDIHSGGGMVYGNFELADHIRSKRAEKPSLSVVNA
+                     GAMSGAYSLGSSASKMVSTPSGDSGSIGVVTMHVDLSKAMEKFGVAISLIHSGEHKVD
+                     GNPYSPLPDNVRADMQVRLDGMWQKFISVVAANRGMSEQAIRDTQARVYGADEAVKVG
+                     LVDAVMSPQEAVASFRAEVFGSSTSENRSPTMSDTKKPDATVEEQKKTDATVEQQQKT
+                     EEKVDHAANERARIESITTCDEAKGREGLASHIAFKTNMSVDDAKAMLDSSPKGAAST
+                     SALDAAMAKTGGGADISNNGGDEEEIDNKEKAGGGLLDAYTNATGNKSILKTS"
+     gene            complement(40701..42373)
+                     /locus_tag="CPT_Suzuki_069"
+     CDS             complement(40701..42359)
+                     /locus_tag="CPT_Suzuki_069"
+                     /note="YP_008058171 Salmonella virus Chi"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="portal protein"
+                     /protein_id="QZI85642.1"
+                     /translation="MSQNLAVVRSPEGDAAFQRTMNDMIFGGAFEGAKNLNRQTALWS
+                     APSLPPDMEITPDKMRMDARTRDLIRNDGYIQGALDTSKDSIVGGQYLLNARPDWRSL
+                     GFDEKWAEEFQLIAERKFMLYAESPMNWIDASRKNGLTGLVRMALAQAFMAGETLATS
+                     EWLTKSGRPYKTAINMIDPDRLSNPNDNSDTAFLRRGVEIDRYGAAQAYHIRDGHPME
+                     AYYDRFASKWTRVPAFKPWGRPQVIHIADILRPGQTRGVSQMVAVLKEMRMTKVYKDI
+                     VLQNAVVNATFAAAIESELPREMVFAQLGSGDLTWLQKYMGALAEYVGSSDNLAIDGV
+                     RIPHLFPGTKLNLQNAGQPGGIGSDFEDSLLRHICAALGLSYEQFSKDYSKTNYSSAR
+                     ASMIETWKFMQSRKKLITDRFATMVYMLWLEEEINRPETDLPLPKGAAHFYEGINREA
+                     YIKCDWIGASRGQIDELKETQAAVLRIASGLSTYEDELGKLGKDYREVFEQHMREQRL
+                     IEQKKLNFTMSTSKPGTQKATDSAANDDAKADAATETETENDDE"
+     regulatory      complement(40716..40719)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_068"
+     regulatory      complement(42371..42373)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_069"
+     gene            complement(42373..42612)
+                     /locus_tag="CPT_Suzuki_070"
+     CDS             complement(42373..42600)
+                     /locus_tag="CPT_Suzuki_070"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="head-tail joining protein"
+                     /protein_id="QZI85643.1"
+                     /translation="MTLEQLQAMLAEAQAAYHTVMLGGGVVVVVDQNGERVEYSRASG
+                     PALLKYIAMLQAQINALLGVAVIGGPLRPLF"
+     gene            complement(42607..44723)
+                     /locus_tag="CPT_Suzuki_071"
+     CDS             complement(42607..44712)
+                     /locus_tag="CPT_Suzuki_071"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="terminase large subunit"
+                     /protein_id="QZI85644.1"
+                     /translation="MNELVSTNQLNNRTFNDLGELLTFYADSVLLPPERLTVSEAAAK
+                     YRYLDNEGSYVGPWLNEETPYLVEPMDVLNSRDFESCIFIGPAQGGKTEIILNWIAYT
+                     ARCDPADFFLIQTARDTARDFSYRRIDKMHRDSKEIGSLLRPGNDNDNIFDKFYSNGM
+                     MLTLGWPTINQLSGKPVPRVALTDYDRMPQDIEKNGPPFPLARKRTTTFGSFGMTLAE
+                     SSPSFDVKDPKWKPPRPDSHMFPPTDGIGGLYNEGDRRCFYWQCPHCGEWFEPKFALL
+                     RWDTKDPDPFSASESTVMACPKNGCVIEPKHKYEMNRRGVWIRDGQTIDRDGNKHGVG
+                     ARSRTASFWLKGPAARFITWQKLVERMLQAQQTFELTAEAKALKATINTDQGEPFWPF
+                     NATDSNRLPEDLQSNAIQWAEKKVPYGARFLLATVDVQKNMFVVTVHGIGPSESGVGY
+                     DVYLVDRFNIQKSKRKDDAGDTLWVKPYAVQEDWDLITEQVVEKEYELEDGSGFMSIK
+                     MTGIDSGGKSGSTTRAYNYWRSMRDNGKGNRVLLIKGEPKFGAPRAEIDYPDSDRKDR
+                     SAGARGEVPVLFLNSNVLKDTLLGMLDAKKDGGSRYFFNKWTPDYVYVEMTVEFRDDK
+                     GKWLNPSKRRNEAWDLGYYCLGLCTILKVEHFDWDNPETWYDEWSNNSLVRPAEQEKR
+                     FASSPTTDYGFGQFGATLG"
+     regulatory      complement(42610..42612)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_070"
+     gene            complement(44712..45310)
+                     /locus_tag="CPT_Suzuki_072"
+     CDS             complement(44712..45296)
+                     /locus_tag="CPT_Suzuki_072"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="terminase small subunit"
+                     /protein_id="QZI85645.1"
+                     /translation="MSAAKIDYEEEFFNGMTIPRLAQLFRLDRRTVTEKLRPLRPTGE
+                     RRGAPTYHVSAAAPYLVEPIVDIEKYLAQIGPGDLPAALQAQYWNAQNSKLKYKENAG
+                     DLWRTQQVGEVFVGAFRSLSQTLRLLADRVEARTDLTPEQRKIIEREISDVALNTLRK
+                     RLIDDFEIYAGFNDKEQLADIKVDSIGLDEDEDE"
+     regulatory      complement(44720..44723)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_071"
+     gene            complement(45283..46701)
+                     /locus_tag="CPT_Suzuki_073"
+     CDS             complement(45283..46692)
+                     /locus_tag="CPT_Suzuki_073"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="helicase"
+                     /protein_id="QZI85646.1"
+                     /translation="MKERLKRSLLDDYQRAAGLFIESVGSCAMWVDMGLGKTVVVLTH
+                     VSDRVFSGEWNRVLVIGPPLVVSDTWPTEVDNWEHTHWLDFQELDGTPEHMRMQLERP
+                     CEIDGISVHKLDRLASLFQNKKQPVPWDAIVFDESSMFRNKGSKRWKHALKLSFRPET
+                     DVIELTGTPSPNGLHQVWAQMALIDGGERLFASYGKFLAHFFNKGFEGRKITPKPFAL
+                     KSITKRVSDIVYTLREEDYVKLPPLVSHTIPIILPKKVLEQYREFERTSVLTWGQEED
+                     PNIRALSEGALYGKLLQFACGRVYTGDDDKTFVDVHDRKIERIKEIVEFSDGSPILIA
+                     RTWQHSKLRLKDVFPHIRSLKSKRDIDAWNARDIEIAEVHPASIGHGVNLQRGGNNLI
+                     WYDHTPDLELYMQLRKRLHRRGQQASHVNMMHLTAIGTIEEDLTRELVRKEVTQDALK
+                     EPMRRRVADVQRELKNVRS"
+     regulatory      complement(45308..45310)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_072"
+     gene            complement(46689..47064)
+                     /locus_tag="CPT_Suzuki_074"
+     CDS             complement(46689..47048)
+                     /locus_tag="CPT_Suzuki_074"
+                     /note="HHPred hit to nuclease, 4QBN_B, 99.85 probability"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="nuclease"
+                     /protein_id="QZI85647.1"
+                     /translation="MLSEMTYTLDYDGGRQGNVPRGDILPTDKHRLEKEVESKWCAVA
+                     KKAGWKAYKFSSPGNSSVPDRMFIRNGFVFFIEFKRPGGKATPNQLEEHKELRKKGMI
+                     VWVIDYFDKEFAEWVFA"
+     regulatory      complement(46699..46701)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_073"
+     gene            complement(47033..49104)
+                     /locus_tag="CPT_Suzuki_075"
+     CDS             complement(47033..49093)
+                     /locus_tag="CPT_Suzuki_075"
+                     /note="YP_009101103 Salmonella virus Chi"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="DNA polymerase I"
+                     /protein_id="QZI85648.1"
+                     /translation="MQKPQYDSTLHHDFETFSECDLKKHGLKRYATHKSTEVLFLWYA
+                     FDDEEPQVWFPKTQMMPKRLRLALKNPRVKKAAHNAQFERAIWLHVLGIDIPVEQFEC
+                     SMAHAFSLALPGNLDELSTVLRLDDQTAKMKEGKALVKFFCTPRKPTKTKLYTRNTKH
+                     TDPVKWQKFLEYGRRDVIAERAAARKMSYYPMSAFEQRLWTIDQHINERGVPFDKEYV
+                     QAALRVISKEKARLTGIMKRITGLQNPTSGTQLLPWLRERGYPFTNLKSASIRKARED
+                     WDWNMTDEANEVLALHSEAARSSVTKLQKMLDIEVDGMLCYTMQFAGAGRTARWAGRA
+                     VQVQNLPRPLREMEEQWQLLLLREAIMDEDMEWVRLLVSSPMGAIASCIRTAIKAPKG
+                     KRFVTCDLASIESVTIAWLSDCEKLIEVFQKNLDVYKVFASRMFGVDYADVEKWMRQQ
+                     AKPGVLGAGFRLSGGGEIGDYPEVIKTGLLGYAESMGIEMTPAEAAAVVAFFRSEYDE
+                     IVQLWYDLERAVEKVMRTKEQQRVGPIVMDVKGPFLRMRLPSGRYLHYLRPQMVWKKI
+                     KVGIDKKTGKPKYKSKKGFTYEGYNTKKKWCRIDSHGGKIVENLVQAIARELLALGIV
+                     TAWDNGLDIRMHVHDEIVGLVKTKLAEIASRDLEEDMTVQPEWWGEEVPIRAKAEVVE
+                     CYQK"
+     regulatory      complement(47062..47064)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_074"
+     regulatory      complement(49102..49104)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_075"
+     regulatory      complement(49105..49142)
+                     /regulatory_class="terminator"
+     gene            complement(49167..49982)
+                     /locus_tag="CPT_Suzuki_076"
+     CDS             complement(49167..49967)
+                     /locus_tag="CPT_Suzuki_076"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85649.1"
+                     /translation="MGKAKQIPKNDLVAKGDGRYLLKGVRLSYAYLHNPDEQENDEGK
+                     KTKSYRVALLLPKETGERTYKKLNKVITDLIAEEYDGGKVPKDRWFLRDGDEGDTEEH
+                     EDHWVISVRESRRPTLVDRDRQPVLEEDEVIYSGAWANVVIRPWAQNGKSSKKKNKYG
+                     KRINCGFDIVQAIMDDEPLGGALRPDVDDVLDELDDDFEQDEDNERSSRRSSKKPSKP
+                     SRRSRDEEDEEEEEEEEERPRRSSSKKPSSSRRRSRDEEEEDEDDIGL"
+     regulatory      complement(49978..49982)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_076"
+     gene            complement(50050..51291)
+                     /locus_tag="CPT_Suzuki_077"
+     CDS             complement(50050..51282)
+                     /locus_tag="CPT_Suzuki_077"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="DNA helicase"
+                     /protein_id="QZI85650.1"
+                     /translation="MKPRRNKLAKAVTEVVRAHARFAPSSAHRIYDCPASLVLNEQEP
+                     DREIFEAAEGTVAHHIGETCLLTGKEPEEFLGMTFDSGDLDADYDEELHSSKGFAITV
+                     DDEMVAGVGQYLDFVMRLPGCHFVEQRVNISPWCPIPDQFGTCDHAAAQHKKLVITDF
+                     KYGRVFVEPEQNMQLIMYALGFINEWDWLYDFDEVVIRIAQPRVDNFSTWVTSKAELL
+                     ALGEKIKKRFALALSKNPPFGPSEKACRFCKVQYKCRANHDFLYHQRVMLLDDDGDFA
+                     EFDLNMMSDEELAAVWLRKSMYDKRMGEIADYLHTKIANDEFVPGLKVVAGKKSRFFT
+                     SELDAEMLLVEAGIKPEKLYSKPEFISPHAAEKLLRGDAKKKLQDFIGSKPGKPCLVS
+                     ADDKRQDLTVQRLSLLDD"
+     regulatory      complement(51288..51291)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_077"
+     regulatory      complement(51295..51319)
+                     /regulatory_class="terminator"
+     gene            complement(51342..51816)
+                     /locus_tag="CPT_Suzuki_078"
+     CDS             complement(51342..51803)
+                     /locus_tag="CPT_Suzuki_078"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85651.1"
+                     /translation="MSKINAKKLAEALTAVILAAVGQDGAANESEDGGDEEEAPKRGR
+                     GRPAGSTKKTDTKTAPKGKGGKGGKADPLEDEEEEEEEEEGDDLGLDDEEEEVTQEEV
+                     VAAFKALKASHGIDKCKEVLAEMDESNVLNIAAKKYPEALKLIKRAASRKK"
+     regulatory      complement(51812..51816)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_078"
+     gene            51826..52224
+                     /locus_tag="CPT_Suzuki_079"
+     regulatory      51826..51829
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_079"
+     CDS             51844..52224
+                     /locus_tag="CPT_Suzuki_079"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85652.1"
+                     /translation="MDCNSCPASAYCARPDAKSIGTQSHLADPFKPTRREDYMRRDPT
+                     LDSLDSAEARVRYLLRRIALILDPPYGRLNVICEKYEWHETTVSRWQRLGGVPRDKAA
+                     ILHKEFNRKIGFNLEDLVGEDIAE"
+     gene            52237..54735
+                     /locus_tag="CPT_Suzuki_080"
+     regulatory      52237..52239
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_080"
+     CDS             52255..54735
+                     /locus_tag="CPT_Suzuki_080"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="DNA primase"
+                     /protein_id="QZI85653.1"
+                     /translation="MLRKYGEQLLENGYSIIPIPKGRKGPIEPKWQTIQATPKMVKKW
+                     ASGDYTQGNIGFLTKHTPAVDIDIYDAEMAELMAEHALEICGKTMTRVGMAPKTMLVY
+                     RTDIPFQKRKMTFVDEEGTEHAIEVLGDGQQFVGIGLHPETKKPYRWTSGKDMNPVVV
+                     PHDMLPEITTEAIDELFSVFKLEAQRRGWTMKRHNAPRDASRDDIDDDNDRALLAHKQ
+                     PLENLTADQLREILQWVPGADDYEMWLKVGMALHHQFDGEEEGLSLWHEWSETSSEYD
+                     ADSLEEKWNTFHDEMGRNITTAASLIKIAKEHRQEVAEEQFEKIKRKVHETDSAMELL
+                     GPLAKKWGRLMEHDYQAELLVGEIQKRVKELTGKSPSIATVRKAVNEGYRNSDFNYKE
+                     LPHWCNDVVYVDTEEEFYLMENRVALSERAFNARNNRHLLSKKDRSNMDAVPEQQAAA
+                     LALNVYQVPVVSGYVYLPGAERIVDWNDQKHVNLFNPDDIVPIPEKMSGKARRAVEAV
+                     KRHFEISYPIKRERELLLSWLAFTIKRMDKKIRWAVVMQGIDGAGKGFVGEMLMAILS
+                     KNNVITVNAQRLEEKYTEFYERNKVVVFEEARIAGTSRYAVMDKLKPYITNDVVDIRK
+                     MHSGGFNVPNVSSTIILTNHSDALPVYDADRRYFVVSTHFQTKAMIEKFRAQHPDHYD
+                     DIFNAIAYHAGALREWLEDYPLHPEFDPDGHAPMTDAKERMIDLARGDDEDELLEIIN
+                     ESTDPEVNNMLLNVGKLRDAAMDASCGVPFGPKLANFLTAKGFVYLGRARGKSGKQAR
+                     YWSKHPEMVKPNLQAWVDDFIELASLKL"
+     gene            54761..55075
+                     /locus_tag="CPT_Suzuki_081"
+     regulatory      54761..54765
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_081"
+     CDS             54773..55075
+                     /locus_tag="CPT_Suzuki_081"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85654.1"
+                     /translation="MTSTVKLSYVSGNKALGVMIEGRSVGELGPGQDVEIMLHSGMQL
+                     TVEETGEFFGRQKPEVQQPQATVDEATTDASAFENRRDLPPGAGEPGSNVPDTRVE"
+     regulatory      complement(55097..55125)
+                     /regulatory_class="terminator"
+     regulatory      complement(55106..55131)
+                     /regulatory_class="terminator"
+     gene            complement(55135..55406)
+                     /locus_tag="CPT_Suzuki_082"
+     CDS             complement(55135..55395)
+                     /locus_tag="CPT_Suzuki_082"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85655.1"
+                     /translation="MSEETDAVERTRGLFEEVVFRKYFVSRVARDLTLKGTVVDKAEL
+                     VKRKKNGQYKRQEIAAMWYGWKLRLEQEAMLRRVDTGNPTSA"
+     regulatory      complement(55404..55406)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_082"
+     gene            complement(55738..56042)
+                     /locus_tag="CPT_Suzuki_083"
+     CDS             complement(55738..56022)
+                     /locus_tag="CPT_Suzuki_083"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="hypothetical protein"
+                     /protein_id="QZI85656.1"
+                     /translation="MKEKKGTSGPGAGVAGGADPGARAFFDFFAISSPMRPRSAEQRA
+                     YPRRELIKSLVTVVTLTICGTVTDRPPAQTPDLQAILVRFATASWALVTL"
+     misc_feature    complement(55966..55977)
+                     /locus_tag="CPT_Suzuki_083"
+                     /note="cos overhang sequence predicted based on similarity
+                     to Phage Sano"
+     regulatory      complement(56039..56042)
+                     /regulatory_class="ribosome_binding_site"
+                     /locus_tag="CPT_Suzuki_083"
+ORIGIN      
+        1 tgtcgccgcc gcaatgcgtg tgtgcggggc gcgcggccat gaggtgatgc gaataaaagg
+       61 gaaataaatg caatgcgcac acgcgcacgc acacgcgctc acaagcccat gcaataaatt
+      121 aaatgcgtgt aattcgtgca atgcccaggt gcaggccatg cgaccccacg cccagggtgc
+      181 agcgcgggct atcggccatg cgcctagggc gcaccaggga atcgcatgca ccagggctgc
+      241 aatgcggaaa tgcgcaaatg cgcggatgca ggcgtgttca ctgcaccggc catagcgtta
+      301 ccagggaaag gcgcgcctaa aggatcggcg gccagggcat gcgcccgcgc gccaggaaga
+      361 cgcgcataaa aaagcccccg cgtgagcgag ggctagagtg gaagacgtgg gggtgtgggg
+      421 gtgcggggtt ttattcgtgg ggcttgtgtc gggcttcgat gtcccgcacc tgcgcggcgt
+      481 agctgcggcc atgcggcttg acgtgccacg cgcaggccac gcccagggcg agcaccacgg
+      541 cggcggcgat tgccccggcc tgccgccacg cctgcaccgc aagcggcacg atgagcgcgc
+      601 ccaggatcgc gaggaacgcc acccactgca caaggcgcag cagactatcg gccagaatgt
+      661 ttgcgcggat gattttgcgc ttttcggttt cggtcagtgg ttccagggtc acgggcgcgc
+      721 ccccgtgtcg acggtgtaga cgtggccgca ggcgttgcag cgcacgtcat attcatcgcg
+      781 cgcggtcggg tcgggcatgc ccaggaactc ggcgcagatg tcttcatagt ggcgcgcggc
+      841 cagcacggcg ttagattggc gcgagtcggc gcagcggggg caacggttta tcagcgtgtc
+      901 cggctcgccc gtgtggtgaa cgatcatcgg ccccagcccg caaggcccga acaccggcag
+      961 ttcagacggg cggaacgtcg cgtgtttgcg ttccagggcg gccagggccg cgcgcacggc
+     1021 tgcgcgttcg gcgcgggtca gcttggcgcg cttggcgtca ttctctagca actggcgcag
+     1081 accatcggcg gcgctcatgg gcgcgtctcc ttaaacagtt cgggcgcggc ttccgcctca
+     1141 tcacccacgc catgcgcgta agcgcgcagg cgagacacgg ccacgcggtc ggcctcgcgc
+     1201 agtcgctcat acagcccggc ccgcacttgc gcatcatcgt tgcgcaggat gtcggcgcag
+     1261 cggtcggcca gggtgtgaca catgaccgca aacggcatcg gcgcgaacgt ggcgctatcc
+     1321 agggcggcgg cagtctccac cgcaaaggcg aacgattcca gttcctttgc gcggttgtgc
+     1381 ctgccgcgct cgcggtgaat gagggcctgc gcacgcatgg caagggcgag acgttccagg
+     1441 gtgtcggcca tgcgcgtcac tccttttcgc agcgcaacgg cgcgtgcggg ttgtcggcca
+     1501 gggcttgcac gcaatcgcct gcggtcaagc cggtatccat gacgaacgtg tgtcgctcgc
+     1561 cgcccaggat gagcaccagc accagggaga aagtaatcac ggcttagcct ccacgcgacg
+     1621 gcaggtgtag gacgcgacga ccgcccaggg gcgcgagctg tcagtcgtcc acacttcgcg
+     1681 gtaatcgcct tcgccgacct ccaccacaac gccggtaacg tcggcgtcat ccatgcccag
+     1741 cgcgtcacac acggcggcga cttcctgcga atcatcgaag aagtgcagcg actcgcgttg
+     1801 caggtagtcc gcgcccaggt tgagcacgtc gccgaccttc gggccgggct gcaactcggc
+     1861 gagcagttca tcgtcggaca tctcgcgagg atcgcgccag gaggtgaccg gctggcccgg
+     1921 cacgaacacc gcgcctagcc acttgccatg cggccacgtc tgccaattgc taacgcaatg
+     1981 gtctgcggcg tagcaattgg cttcaccggg aaacgcggtg ttttcgtacc actcggcgtc
+     2041 gctcgcatac tgcggcgcgt agaaccgccc cagggaaaga ggctctttcg cccaggcggg
+     2101 cacgtgttcg gcggtgtagc ggtgcggata ctgcgcctta gcggcggcca gggaaatgcg
+     2161 gcgggtgttg ttcgcgttgc tcatcggtgc gccccttaca gtgcgaaaaa ctcagtatcg
+     2221 gaaaggatcg gcgaatagct cccatcgcgg cgcgcaacgt gcggcacgcc gtcacgatgg
+     2281 caggggccga acgattgcgc cgcgtcgccc agggcgcgag ccaccaggga aaggcgggag
+     2341 cgcgtgatac gcgtatccca gcccgccagc gtgccggacg cgttgcacgg cttgccgctg
+     2401 tcgtcatacc cgaccgtagc aatgtggttg ccgtgcagca gcacgcgcaa cagtggcttt
+     2461 ccgtcttccc gttcaacgcg acacgttgcg gtgttgccga tgatcgcatc ggagcgcgtc
+     2521 acgatagcgg cggtgatagc ttgctcaatc ttacgcatgg cttaggctcc gatcagtgcg
+     2581 agggtttcgg cgggcgtctt gcgcacgtcg ccataaatgc cgagctggta tttctgaatc
+     2641 acggcgctgg cttctttctt ccagcggggg cgctgcgcat ccgtccatgc gttgaactcg
+     2701 tgccgtgcgg attcaatacc gctcgccttg cgcgtcttat tgatctggcc cgcgagcttg
+     2761 attgcatcgg cttcgctgat tcgcgcatgc tcggccagga tgcgggcgca ttccatcggg
+     2821 cttttaccgt agtcgcccga accaccgtgg tattgctggc ccatgtcgac gataccggcc
+     2881 agccaataga agccgttcga tgccgcgtgc atcggtgcgc cgtccatgtc ggaaaggtgc
+     2941 agggcgatca cgtcgcgcag ctcggggaac cgctcggcga tgatgtcgtg acagcaaccg
+     3001 ccgaacgact cgcggccgtt ttcgtaaccg tctgcggtga tgctgaagtg cggcgcagag
+     3061 ttgccgcgaa tatggtgcag gccgaacttc acgaccaggg acacgcggag cggacgcggg
+     3121 ccgatgcaat cgggttcgcg ctcgacagtc cagccagtgc ggaccacgtg cggcgcgaaa
+     3181 tcgcgcgttt cgattttcag gccgtgtaac tctttcgttt cgatatagga catgtgtgcg
+     3241 actccttaga cgggggtgac ggtgataaag cggggcgggc gcacggtgta gccgtgcaag
+     3301 cccagggcgt agttgcgggc ggtcagtcgg tcagtcgcgt gaacggtgaa cacgggaacg
+     3361 ccagggagcg agataagaaa cgcgcgcata tcagggcctc acatgtgggt tacggcgatg
+     3421 acgatcacgg cggcgatgct ggccgcgatc acgaaaaggc ggggcaggcg gcgcacgatg
+     3481 tcgcccaggg tttgcacgtt gcgcgcggtg cgctgctggc gtgcatgctg atcggtgcgg
+     3541 gctgcggaaa gggcggcgtt agcggcccac tccgaacgcg gcgcgcggcg gctcatgcct
+     3601 tcacctgcgc ggccaggatg cgaccggcgt cattgaggca tgccgacacc agcatttccg
+     3661 tttcgatatt cgtcgtgatg ctagtggtgt tttgttggat gatcgcgaga taggcccagc
+     3721 cgcagatgcg agccattgcg ccgtccgcaa tgcccgactt ttcagcagcg gcgaacacgc
+     3781 ccaggaacgg agcgcgaccg gccagggttt cgcgggccat ttccatagcc cggtccccgg
+     3841 ctgcgcgaag ctccgtatcg gtgacaggcg tagcggtgtt gttgattgcg tggaactgcg
+     3901 cggccagctt gaaagcggcg gcgctgtcgt cggccatgcg ctgataaggc gaacgggtgc
+     3961 gcgcggtgcg gttcggttcg tcgtcgcgct tgccgccctg atcccagcct ttcgccagcc
+     4021 gttcgcgctg gtcaatgatc gaatcagcca gggcggcgac ttcgcgaata gcggcgttgc
+     4081 gtgcggtgtt gttcatggtg gcgtccctct attggttgcc gggggcggtg ttgccgtgcc
+     4141 ggtaggtgaa tcatggggcc taccgcgcag tagcgcaact acttttttca attatttttc
+     4201 tgaacggcgt tcagcgcttc ccaggatgac cggcgcggcc aggggaacga accgcgcgcg
+     4261 gcgcgcgttc attgacacgc gcccccaggt gaggcgcgtg acccgtgcag gggcgcgtgc
+     4321 gtgtgtgcgt gcgggtgcgt gcgcgcgtcc gcgtacacgt atgccatcgg tacagaaaaa
+     4381 gcccccgctt cggaaaccca gcccgttcca aatttttacg gcagttcgtt ttcggcctcg
+     4441 aaagccagcg cgctttcgct ttggcaaccc agccggaccc aatttttctc ccgcttcgga
+     4501 aacccagccg gacctttgtg cggcaaggcg gccagcgcca agccggtcac gacccgctgc
+     4561 cgatcgcttg acacgcaccc cgggtcgcgc agtagtatct ctcctgcccc attactccaa
+     4621 ccaaggcaca ggagacacgc cacatggcat ccgccagcac caccagcagc acgaccgcac
+     4681 cgaagaagcc gcgcaagatg ccgaccgccg tcaagaagga acttgcggcc aagcggaagc
+     4741 gcgcgaccaa accgaaggtc gccaagccgc gcgtgctgtt cctccctggc tcactcaacg
+     4801 accagatcag caagctcgac attggtgagt cgatggctca tgtgcgtcga ttcgcagtag
+     4861 agaacggccc cacgctctcg gccaaggcgc aatcgttctt caaggcgaag aactcggtgc
+     4921 tgtccggcgg catcgccaag gtgcgcagcg cacccgagca caaggacaag cgcttcacga
+     4981 tggaacgcgg ctcgtacatg accgccagca acgacgccat gttcgcgttc ctgaccatca
+     5041 cccgcaccga gtagccgcca tgcgcaagta caccgtgatg gaattggaga agggcagaat
+     5101 gttggcccaa agggtttcgg cttttcagaa agcgcgaata ccccctttgt ctcgcgcgcg
+     5161 taccggcacc accctgttgt tcgctgcaat ccgtatggcc gcatggcagc gcatgcgact
+     5221 gttgtcccgg tggctccgcg acaagcaggt gtgccccacg tgccaggggg ccacgcagct
+     5281 ccgcgacggc tacatccgca tctgcatgct ctgccacggt aaaggcgaag tcggctggcg
+     5341 cgaggtcgaa gcgcagaagt ggggcgcagc actcaaccgt tacatcgagc agaacaaact
+     5401 ggacccgagc tacttctggc ctcggctcct gcacaacgac atccactggc acgtcaacgg
+     5461 ctggacgccg ctcgacgatt gggacgaaga gttgcggcac atggccggcc tgcaactcga
+     5521 ccgcgaagcc gcaggccacg taagcactac ctaacccaac caaggaaacg ccgatatgtt
+     5581 cagcaagaag ttcaccaaca acgcagcgca gccgatggag attgaagtca tcgcggccgt
+     5641 caaccacgag ggcatcatca cccgcatcct cgccagcggc ggcatcgcag gctcgaccga
+     5701 cgaccagcgc gccgaggcca tgcgcatgtt ctcctgggcc aaggcgacgt tcgtaggcca
+     5761 ggacatcgtg atgctccaat cgcacaacgg cgtcgtgccg tcgccgatcc acgtgccgca
+     5821 tctcatgccc ggctcgccgc gtctcgaaga cctcgccttc ggcagcgatg cgtacgcgcg
+     5881 catggccgag tttttcaacg tgccgttcaa gtcgattcgc gagacggcga tgccggaaat
+     5941 cctcggtgcc gcgttcaggc cgtccagggc caacttctat catgcctccg gcgacgcgga
+     6001 cttcagaatt gacggcgtgc gcttcgtggt gctcgacgac atcaacccgg aagccatcgc
+     6061 cgaggcgctg ctgaccacgc cgggcgcgct cgatgcgatc atgtccgggc tgaaggaaga
+     6121 agagctgacc ggcaagccgc aggaggtcaa catcgagctg cgcgtcgaca ctgacggcgc
+     6181 gaccgaaacg ctcgacgcgc tcgtcaaggc cctgcgctcg ccgccgaagt gggccgaagg
+     6241 catccagccg aagggcgtca actcgctcgt gtacagcaag aactacgacg tgccgaagat
+     6301 cgacacctac tggcagagcc gcatcgagcc gaccaagttc taccgcgtcc atgacgtgca
+     6361 tccgtgcatc ggccaccacc acctcgaact gcactgcttg caggacggct cgtacgacag
+     6421 tcaaacctgg gccagcgctt cgcagtgggc cgacctgttc acccaggtcg accgcgacac
+     6481 cgcgcacgcc ccgctgtcgc cgcagagcag tgtcggcccg catgcgcgcc cggtgggccg
+     6541 cctgacgttc ccgaacctgc tgaagccgga atacgaagcc gaagctaagt tcgtcgccga
+     6601 agccgatctg caccctcatc aagccgacgc tgtgcagcgc gtgcttgacg gcgttgaatt
+     6661 caccggcaaa gagctgcctc cgaaggaagg cgagcagtac cagcgggtag accgcgacga
+     6721 cgtgttcact gtgcggtcgg tcgttctcga agacttcggg ctgcacaagg tactcatgga
+     6781 gaacgaggat ggctcgatgc gtgtcaaggt tgcctaccgc aaccatgcgc agtggctcac
+     6841 ccactggcgg ccggtcgaca gtaacggcga agtgaagccg gttacgttcg tcgacatcga
+     6901 gaatgacgac aaggaagtgc tcgctgaagt gcgcgagggc atgatcgaag agaacgccga
+     6961 gcgctggatt cgcgtcatcg gccgcgagct ggaccgccgc gtcccgggct ggcgcgacta
+     7021 tgacccgccg ggcgtgctgt acgacgactg tgcgctcatc ctgcgcgcca tccgcacgct
+     7081 caaccgccac atgctcaact accagacgct cggcaaggaa ctgagcgaac gcacgaacgg
+     7141 cctggttgcg gacgcgcagc gcgaccagaa gcggctgacc gaattgacga cgtggatcaa
+     7201 cgagatgacc cgcgacgcgt cggtggcgtt caagaacacc ttcggcatcg aaaagacgaa
+     7261 ggagctgctg aaggagttcg gctacgccaa cgtcatgtcg atcccgctct ctgatcgcgt
+     7321 gagctgggtg cgcaagctgc gcgagtacgc aggaagggcg ggcgtgctgt gaagttgcag
+     7381 tacgaagaaa tcggcgatcc gactgaaacg ggggtctacg ccgtgcgcgt agatcacccc
+     7441 aaggtcgaca cgctcaccgt cgatgcgttc ctgctatggc acgaggggaa gtggttctac
+     7501 ctcaacagcg accagcagca tcgcggcgaa gtccacggct ggatcggccc gttgccccgc
+     7561 attcgtccac tccgcaccaa cgtggaagcg ccgaaatgat cgaactcgaa tcacttgaag
+     7621 acgtgtctgt cgaaggcttc tacttcgtgc aggtgtgcga ctacccgacc atcgctccga
+     7681 aggcacgcgc caaccacgtg ttccgcttca atccgggcct gggcgagcag ttcgggcaga
+     7741 cggaagggtg gttcgagaag ctgcacggct cgcgtgcgca cacccaggtg tacggctggt
+     7801 acggcccgct gcgcctgcgc gacatggaag tgctcgacga cccgagcgag atgggctact
+     7861 acgcggtgct gctgcaaccg tggccgaatc agtcgccgaa gttcaaggag ttccgcgtgt
+     7921 gcgtgtggcg gcgtggcgcg tggttcgacc aatacggttg ggccaagcag tacggcaacg
+     7981 tgctcggatg gatcgggccg ttccccatgc tgccggaagc gccgccgtgg ttgaagcaac
+     8041 acgagaagga agaagcggag gacatcgggc tgtgagtttc gagaccgacc aactgcgcaa
+     8101 aatcgtcgct gaaatccggt tcaacgccga gcgtgactac gctgagggcg aagaggcgtt
+     8161 cgtctactgg atcggcaccg agctggactt ggcgaagcgc atcgaacgtc tcgtcgacct
+     8221 gctcgaagcc agggagattg ggctgtgatc gttgatcctg aaatcaagaa ggcgcgtcgc
+     8281 cgctacgccg caggtcgacg catcgtattg ccggtgatcg tgcgcacggt gcgagacatg
+     8341 atccggcacc acctgtacgc cgaaggcaag acccaaggtt cgctcgccgg gccgtggaac
+     8401 tgcaagccgg agacggtcaa gaccatcatg tcgcggcgta gcggccgacc gatgtcatcg
+     8461 caatacatcg acgcggttgt cgagtatctg aagctcgacg acttcgacgc caccaaactc
+     8521 cacaagcagg ccgctcgcga ggcgggctac aagatcgacg ggccagaact gtgaagtaca
+     8581 agcgaatcca accataccgt gacgtgttca tcgccgagct gcacagcgag caggtgcgca
+     8641 gcgacggcgg cccgctgatc gtgatcgacg gagtgggcgt gcatgtcgcc tactacatcg
+     8701 tcgacgagtt cggcgaagtg ctgcacccga tccagggcta cttcgtctcg ccccaggtcg
+     8761 ccatcggtgc cgccgacatc ctgctcgaca cgccgaaaaa gttcggcccc aaggtttcgg
+     8821 ctctcatccg ggccgagaaa gatttccaca aggagtattg acgtgcagac ctgcatcatc
+     8881 tggttccgcg acgggaccac gctgacgttc aaccactaca agcactgtgc gcggtcggaa
+     8941 ggctgggtcg cagttaccga cgaatacgac aagacgcact cgtatccggc cgacacgatc
+     9001 aagtcggttg aagaaacccc cgcccgccgc tggtaaagga gacacacgat ggacaccctc
+     9061 gctctcgcca acaagatcac caaggcgctg tacccggaca cttacggcaa gcccggcatc
+     9121 actcttcagc aaggcgttgt tctgatcggc acgcgcgaca tcatcgaaag cgtgttgaag
+     9181 gaggaactgt gccccgacgc tgaggctgag ccggtcacgc tggtgcagga cggcggcggc
+     9241 gcatgagcga ccgcagctac atcgcgatgc gcgcggcagc acgcgatccg ccccaggcgt
+     9301 gcatgcacgc agccgccacc tccgacccgt acttcaacga gagtttcccg atgcccctcc
+     9361 cgccgcccga gaagcgccgc tacgcacaca tggcctccta ccggggctac accattgcga
+     9421 cgtacaagga catgctcgac gagccggtct accacgttga cggcgtgccg atcttcgtcg
+     9481 tgtacttcgc gctcgacgac ctgggcgatt ccatcacgcc ggtcgacacg tgcttctggt
+     9541 cgccgttcct ggcccgcgcg atgatcgaca tctacgtcgg catgaccgag ggcgagcgca
+     9601 aggcgtggtg gaagcggcag ggtacgtggc cgatgatcca ccagaactac agctcgcagc
+     9661 accacctgcc gatgttgctg gacgtgatgc gtggcatcgc ggcagagtgc gacgatcctg
+     9721 acctcgactt gctgttcggc gacgccagtg agttcggtca gcacatccag aagcgcatca
+     9781 aacggggcct cgacaccctg cacatttcac ccaaaccgga gtaagacaat ggctaagtac
+     9841 cgcatcatga aagacggccg tcacatgggc gacatcaccg ctgacgacgc acgtcaggct
+     9901 ggcccgaagg cggtcgagca gtggggcgag ggcatgtacg acatctcgct cgtgcgcgaa
+     9961 atcgaagacg acgaagaggc cgagtgatgg acgtgtcgac cgcgctctgg attctctcga
+    10021 acctcacgtt gttcgcagcg ctggtagcgg agaagcgacg caaccggaag taccgcgagg
+    10081 acgtgcatgc gttgctcgcc gacgaaggct atgtcgagga cgaaccgcag gcgtacatcg
+    10141 acgaaacgct gcgcatgacg gcgcacatcg gcaaccccga gccgtctgct cgcgacttcg
+    10201 cgcacgccct ggtgaagcag cgcgggttcc gcaaggccat cgcccacgaa gagctgcacc
+    10261 agacgtacgt cgacgcgtac gggaaaggtc agcatgggtg agctgccgcg cgtggggacc
+    10321 gtcaggctgt accgcattga cggcgttgaa atgaccttcg agcgcatcca gcagaattgc
+    10381 ccgcacgtca cggaaaagat gctgcgggac cggctgttcc gaggggagcg caagatggcc
+    10441 cggctgagcc gcccgccgga taagcgccgg ggtgttgaca agccccgaag ctggcgatag
+    10501 agtggccccg cagtagcgat tttacttcgg actccccacc gggtaggatc gaactgcaac
+    10561 gaggcggccc aggcggggcg tcctccggtc aagcaacagc gcgccccctc gtgctgaagc
+    10621 gtcaacccgg cgtctggtgc cacgatacgg caccccacaa ttctcacgcc gagagacaac
+    10681 atgaaaatcg aactgtccga gctgccgacc ctgcgcgacc tgtttgaaga attgcaacgc
+    10741 aacgactgga tgtgcgaaca gctcaacgcg acgcatccga ccgccgagtt ccgcgtcgaa
+    10801 gaccgcgaga agaacgagac ctacaccgtc tctcgcgaag agctgctgag catcttccag
+    10861 gcgcgcgtcg aagcgacgac caagcacctg cgccagcgct accagatcga cttcgttccc
+    10921 tcgaccacgc tcgcggcggt tcgcgccgac gccaagcccg ccgtcaccct ggctgaagtc
+    10981 gacgaagacg atctgaccca atgaactacc ccgtcatccc gaggatcgca cccatgtccg
+    11041 caccgaaagt ctcgcgtcgt ttctacggcg tgctgcgcca gctcggcttg tggttcctgt
+    11101 tcgtcgccgc gttcaagcaa tacgcgcgct tcatcaagcc gagccgcgtc atcaccctgg
+    11161 acggcatcga cggcggcgag cgccgcccgt atctgacccg ctggcacctg atcccgcgca
+    11221 atcgctggtt caacctgtac ctgcacaagt tcgtccacgg tgacgacgag cgcgccctgc
+    11281 acgaccaccc gtggcccagc gcttcgctca tcctcgaagg ccggtacatc gagcacacga
+    11341 gcgagtggtt cccggtgatc gagaacaagc agatgggcgc gtacgtgatg gcgatcagcg
+    11401 acctcttctc gccgcaggac ggtcgcaagt acgtggacgg cagcgtcacc gtcaacagca
+    11461 gcttgcgcga aggcatgaac cgcttcgact acacgcagga gttccacgcg ggcgacttcc
+    11521 gcaagctgcc tgcaacgcac atgcacatga tcgagctgtt cggcaacaac accgagccgt
+    11581 gctggacgct cttcatgacc ggctcgattg tccgccgctg gggcttcgac tgcaaaagcg
+    11641 gctggcgtga tttccgtgag tacctgcaag acaacccctc gcgccccggc accacgctgg
+    11701 gctgcgaata acccaggaga agcaccatgc accgcatcat gatcgccgca gctctcgtcg
+    11761 tctcgctcgc cgcctgcacc gacaccaccc gggccaagct gggcgcgtac ggcgaagagg
+    11821 ccaccatcaa gtgctacagc ggcggccagc tcatctacga aggccgctcc accggccgcg
+    11881 tgcagaagga agagtccggc gctgacggct acgccttcaa ggacgcggcc accggcaagc
+    11941 tgaaagaagt cagcggcgac tgcaacgtca cctacggcgc tgactaacct cacggggagc
+    12001 tgagcgaatc ctccgggctt tgaatgtgtg gcacccggca gctccccacc tcatcccgca
+    12061 agggaacccc gctcgcatcc cgcgagttgt cgacaacaac gcaacaggag atacccgatg
+    12121 agcgctaccg ccgaagctgt gaccgaggcc accaagaagg ccgcgaaaaa ggcagtgaag
+    12181 aagacccccg cgaagaaggc cgcaccgaag aaggtcgctg ccaagaaggc aaccaagacc
+    12241 gcgccgaaga aggtcgcaaa aaagtccgct gcatcgacca ctgcacgctc tgcggcggcc
+    12301 ggtgcaaagg ccacccgcgc ccctggtaag cgcggccgtc cggcaggcaa gaagaccggc
+    12361 gtgcgccggg gcaagaaggg cgcgaagcag tacgcctacc tgctgctgac cgcgcaggaa
+    12421 gatggcacgc agaaggccag cgccatgaac ggcccgttcg cgagcgagaa cgacgccctg
+    12481 gacgacgcca gcctcatgag cgacgagaag gccgacatca ccgtggtcgt gttccgcgaa
+    12541 agcaagcgcg gccgggtgca gcgccagacc aagttcgtcg ctggtcgctg agtcggcctt
+    12601 gaccgagtag tacaacgagc ggccctgtcg actaccggcc gggccgcttt ttcatatccg
+    12661 cagcaaggac acccatgaaa gccgagacca atctcaaccg cagcctgcgt cgcgtgttcc
+    12721 gcacgtacga caaagagaag cagctcgaag cggcaggcaa ggaactcagc ccgtggcgca
+    12781 agaagcagct cgcgatggac gaacgccgtc tgttcgagct tcagcagcgc gacaacgaga
+    12841 ccgacaaccg cgccgacaag cgggcagcgc cgggcaagcc gggcaccggc atcttcgcca
+    12901 cgcgcgacaa gggcagcgtc gaagagaagc tgcgcaagtc gttcggcggc aaggtcgcca
+    12961 agcgcatctt gcagcgcgag cgactggccg cacgcgagcg ccccgaccac gttcgtatct
+    13021 tcgtgctgaa ggacggcgag cgttcggagc tgacgcgcgg cgtcgacttc gcggttgtcc
+    13081 cgccgccgca cggcgaaccc accctggtgc tgcacgacga cgcgaaaacg ttcgaggtcg
+    13141 agtacgccac cgacttccct cacaccctgg cctgagagac cgaaatgact ctttccctga
+    13201 agcgcgaaaa caagctggcc ttcgtcaacg ccgcccacgc tgcggccgca ggctacgccg
+    13261 agttcaccga gaccaccgcc aagtacccga ccacgctcag caccgtggcg gtcaccgctg
+    13321 gcgtgctgta cgtcgccctg ggcatcggca acgaagtcgg cgagctgtcc gaactgttcg
+    13381 acgaagaagc cgtcaagccc gactaccgct ccgagcgcta cgcgaaggcg tggaaggagc
+    13441 tgggcgacgt gcagtggtac atcgctcgca tgtgcgaaga gcagaagggc ctgccgccgt
+    13501 tcgccatcat ggtgcgcaac gccgccactc gcctcgccga cgcgcactac cgcgaagccc
+    13561 ggatcagcgg cttcgacctg caatcggcgc tctgcaccca tgcgggcatc gtccagggtg
+    13621 tcgtcaagaa ggcgatgcgc gacggcatgc agtgggacga ggccaaggcc gccgcgaaac
+    13681 tggaagagat gcggcaggcg ttgcagagca tggtcaacgt gtcgttcgag ttcgccgagc
+    13741 gcaccgcccc cctggtcgat tgcgacggcg gctacgtggc gctgctgaag ggcaaccgtg
+    13801 acaagctggc cgaccgcaag gagcgcggcg tgctgcacgg ggacggaggc gagcgatgag
+    13861 cgcgcgggcg tatttcatcg gcggcccgct ggacggccag cgcctcctgt tcccgacctc
+    13921 gccgccgaac ctctactcgc atgaagtgaa gcaggaagag ctgccggtcg gtgagcctac
+    13981 gccgacgcat cggttcgagt acgagaagca cttcttcatg gacgcgatgg acagcaccac
+    14041 cgtccacttc tatgtgccgc tgggcaagag tgcgtcggcg atgcgcgccc tgctcgaagc
+    14101 ccgctggaag gagagcgccg atggcgtatg aacacctgac tatcatgctc agcctgccgc
+    14161 gcagccgcag cgcgtggatg gctgagttcc tgcgcgtccc gggcgtcgtc gacacgctgc
+    14221 acaatccgtt gcagcagtgc gggtctatcg acgagctggg gggcaagatc gacgcgttga
+    14281 cggcaggccg cgtgttcgtc tcggacgtgg ccgcgctgtt cttcttcgac cagctcgtcg
+    14341 tgcggttccc gggggcgaag ttcctgatcg tccaccggcc tgcgcgcgag gtggcgcaca
+    14401 gcatggagaa gttgggcatc gtgccgccgc tcgatctgcg caaggccgag aagcagctcg
+    14461 tcgacatcgc cagcggcatc cgccacaacg attgggttct cgccggtagc tacttcgagc
+    14521 tgcacaatcc gacgctgctc tcggccatct tcaagttcgt gtccggccaa gtcgtctcgc
+    14581 cacgccacct gcacaccatg atggcgcgca acgtgcaggt tccgctgcaa gaacagatcg
+    14641 cccgcaccga catccagaag caacgtctgc tgttcggcaa ggcgaaaatc atccactagg
+    14701 gggcaccatg aaaaccatcg gcagctttgc aggcccgtac cgcttcctct cgaacttctg
+    14761 gtcgtgcgct gtcgttttcg acggccactc ctaccggacg gtcgaacacg cgttccaggc
+    14821 cgcaaagacc gacgacatgg acgaacgtcg acgcatccgt aacgagccgg acgccgcagg
+    14881 cgcgaagcgg cgcggtaagc gcgtagtgct gcgcgacgga tgggaagaga acaagatcaa
+    14941 cgtcatgaga aagctgctcc gccagaagtt cggcactgag ccgctgaagt cgaagctgct
+    15001 gaagaccggc aatgcgaccc tcatcgaagg caattggtgg ggcgatagat attggggcgt
+    15061 gtgcgacggg aagggtgaga accatctcgg caaactgctc atggaaatcc gcgaagaact
+    15121 tcgcatcgag aaggagcaac acaatggcta agcgtatcct cgtctgcggc ctgccgggtt
+    15181 ccggcaagac caagttcgca atcgaactgg ccgcacgtct taacgcagct cacgtcaacg
+    15241 gcgacgccgt gcgtgaggcc gcgaacaatt gggacttcac cctggaaggc cgcatcgagc
+    15301 aggcgcaccg catgcgggca gtcgccgaca ccaacaccgg cttggtcgtg tctgacttcg
+    15361 ttgcgccaac gccggaggtc cgtgcgatct tcgacgcgga cttgaccgtc ttcatgaaca
+    15421 cccgcgccga gagtcagtac gcggacacca acgaaatgtt cgtgccgccg gagaacgcgg
+    15481 actacgtgac cgagcgctgg gtcgagaacg aggaaatgga tcacgtcgcc gaggcgatcc
+    15541 gctttatgat cccgcagggc ctcatgatcg gccgcttcca gccctggcac gcaggccacg
+    15601 aggcgctgtt cgacaagatt ctcgaaaagg agggctacgt cggcatcggc gtgcgcttca
+    15661 tgccgaacgg gccggacaac ccgctggacg gcacggcggt cacgcgccgg atcgaggaag
+    15721 cgcttcagaa ccgccggggc acctaccacg tgttcccgat gcccaacgtc tccggcgtgt
+    15781 actacggccg cgatgtcggc tacaacgtcg agcagattcg cctcactgaa gaaatcgagt
+    15841 cgatcagcgc gaccgcgatc cgcaagcgag gcggtgtatg aagtacgtca tcctgaaggc
+    15901 cacgttcgcc gacatggacg tgagcaaggc gttccccttc atcttctccg agcacctgac
+    15961 ccactcggaa atcgccaagg cgatgaagcg gcacgtcacc atcgagcttc gcccggccaa
+    16021 cgtcgaggtc gaagtccaca gcgccgggtt ctgcaacgtc acgaaggacg gcttcgtgtg
+    16081 cgtgcggggc agcgaaacgc tgaacatcaa gaaggaagag aagcgctgtg ccgatgacga
+    16141 gcgcacgatc accttcaacg attccatgag catcatgctg tgatgcgctg gcgatgcctc
+    16201 gaagaagcgt gcaagtggcc cgagtggagc tggtacgtct tcgtcgtgct cgccgtcgtc
+    16261 atcgcctact tgctgcaacc caaaccgccg aagaaatagg agccgagtgc catgcgcgag
+    16321 atgtacaagg aaatcacctt caagaagaag agcctcgaaa tgattgatcg catcaacgcg
+    16381 atcatcgagg tttatcagga cgaaggctac acgctgacag tgcgccagct ttactatcag
+    16441 ctcgttgccc gcgacatcat tccgaacaac gagaagtcct acaagcagat caccagcctc
+    16501 gtcaacgacg cgcgcatcgg cggcctgatt gattgggacg ccatcgaaga ccgcacgcgc
+    16561 tcgttcgagg cgcgcggccg ctggaacgac ccgaaggaca tcctgacggc cagcgccaag
+    16621 caattccaca ccgacccgtg ggaaacgcag gaccgccgca tcttcctcgt ggtcgagaag
+    16681 gaggccctgg tcggcgtgtt ccagaacgtt tgctggcagt tcgacgtgcc gctgctcgcg
+    16741 gcgcgcggct acccgagcgc atcggtggtc cgcgacttcg ccaagcggga aatcgaagag
+    16801 ggcgacgaca agagcgtgct catcctgcac ttcggcgatc acgacccgag cggcatcgac
+    16861 atgacgcgcg atctgattga ccgcttcgac atgttcggcc tgggtggcga cttcgagctg
+    16921 cgccgcatgg cgttgaacta cgatcagatc gaagagctga agccgccgcc gaacccggcc
+    16981 aagatgaccg actcgcgctt cgtgaactac cgcaagcgct tcggtgcatc gagttgggag
+    17041 ctggacgcgc tgccgcccac ggtgttgagc aacatggccc gcgacgaaat caggagccac
+    17101 atcgacctcg ccgcctggaa cgtgtgggaa aaggagctgc gagaaacgcg cgagcgtatg
+    17161 ctgaagcacg tcgagaagtt caaggggtaa gccatgatct acatcatcgc cggagacgat
+    17221 caacaggccg aacgctgcgc cgccatcaag ggcgcagagc gaggcgagtg gaagcgcgtt
+    17281 gcgagcctgg gcgacattcg cggccgccgc tgggacggca tcacggtgta cgcgttcggc
+    17341 acgttccgca cgcggcacat gttcgagtgg cgcgagatgg tggaggcgct gcaacacctg
+    17401 ggcggccgca tggagcaggt catcgacggg cgcttgacag gctgatacgc gcggcgatat
+    17461 ggtcgagtcg tcgaagcgat attgcccttc cagccggacc agcgcatagc gaaaaccgga
+    17521 atcagcagaa ccacgccatc gacgcccagc ccgacgcgag tcgcgcaacc cccgaaaggc
+    17581 cccgtctcag caacggggcc tttctttttt ccggtcttga ccaactcggt cttgcccgtc
+    17641 atggtcttga cggcaaaaga aaaccccggg tgtttagtcc ggggttctca gttgcaggtt
+    17701 gagcgccgat tctcgtccct gctgtgcttc cgagtgccga tgcaacgcga agtgcgacca
+    17761 gcgaccctaa gctatctccg gcggccggag ctgtcaacta ccggcggatc gtgcccgcct
+    17821 tctcgtatcc gtccaggcaa cgctcctgca cggccgccag ggagcgttcg cgctctaccg
+    17881 ctaccagcgt accggagacc cactcggcgg cccgtgcgga cagccgggcg aggccgttgg
+    17941 gccgttcggc cgtgggcggc aaccactcca cccactcgtc agccgccggg agcgggtcca
+    18001 gaggccccga ggcggcctgt cggcagtcca cggtaggcgg tgccgggcga acggcctgcg
+    18061 tgcagccagt gagcgccacc agggcgaccg cgagcacgag ggcgcgggcg gtcatggcgc
+    18121 acctccgttg gcggccttcc agcgcgcttc cagctcggcc tggaccgccg ggtcgaccgg
+    18181 gtgaacgcag ctaccgggtg cgaccggctt ggtgacgatc cggtcgcggt agacggttcg
+    18241 gataacctcg accgtctcga ccttcgtctg cccggctttc tgctcgaccg cctggacctc
+    18301 cttgtcggct tgctgggcca cttcgcggcc cttcgcctcg gccttgatgt actgcgtgtt
+    18361 gcctgctgcc ttgcatgcgt cgcgcccctt ctgttcgtag tgcgaggcga agccccacca
+    18421 gcagagcaga accaccacgg ccaggatcaa gccctggccc aaccgcgtgt tcaacaacca
+    18481 gctcatagaa ccccctccgg ccactcgggc agcggaatgt tgtgctctgc cagttttgct
+    18541 cgcagcacgt ggatgtacgc gagccgcttg gccgagatgt tgtcggctgt ttctgccagt
+    18601 cgttgtgcgt gatcggccgc ttccgatgcg cgccgtgctg cgtcgttggc ccgatccgct
+    18661 tcaatgcgcg cctgtcctgc ggcacgctgc gcttcgttga tttcgctgta gcctgcaacc
+    18721 gacttggcga gcatctcgcc gagctgttct tccagctcac gattccgctt ctgcaatcgc
+    18781 tcgatcaaat cggtcttggt ggcgttctcg gtatcgtcga gaatgttgcc ggatcgctgt
+    18841 cgtttgatga gcactcccag cccacccgtc accagcgttc ctagcagcgc cgccacccac
+    18901 ttccaggcat tcgcctcatc cactgtgaac tcccctgtca tgttgttatc gacagcagct
+    18961 tccagttcaa cgtccatcac gctgtctcta gatcgctgcg cgtcgcttca gtccgaagca
+    19021 cgcagaacac ggccatgaga agcgccagga tatgcgtgcc aaccaagccc cgccaaccct
+    19081 cgaaggccgt ataggacagg cagatgataa accaagtgaa cagggtgaag acgttcgaga
+    19141 cccaggccag ccacggcaag ggcttcacgg acaagacccg ccatagcatc acggccccgc
+    19201 tgagccacag catcgccgtc caggcgtaga ccggcagggt ggcgaatagc gcccagcggg
+    19261 tcggggcggg catgggccgg accagcaagc tcgcgccgaa gatcaggctt tgcagcgcga
+    19321 gaatgaaacg cactttcaac gtcgtgcctc gggtgatggc gtgccacaga tcggcaccga
+    19381 ttcgcggttt gatttccatc tcagtttcct ccgaattttc tatgggctgc tgcgagtttt
+    19441 acgtcgtatt ggttcttgcg gtactgcgag ccgttgtact ttctcgcgac ggtggcccaa
+    19501 tcgccgcgct tcaaagcatt ccacagctcg gcgtcactct ggatgaacgc caccatgagg
+    19561 tcgagttgcg caccctcgct gcggtgcatg cggttgatga aatcctgcaa cgaagccgcg
+    19621 ccgaccttct tccagttgtt gccgagcacc tgcggaatgc cccagctcgt tgcgcgaagg
+    19681 gcggcgtcgc ggtccaaggc gacggcctgt tgcagcttgc cgtgctggct ggcgtagctg
+    19741 ccgtacggaa ccgcgcccca caccggattg ctcaggtgcg ggtggctcct gtcgaagcga
+    19801 ccgttggtgt actccgagaa cttgtgcggc tcgaacagga tcgtgacctg cccgtcgtcc
+    19861 tgaaacccgc cgcgcggcgc ttcgacatcg aggatggcgc gcaccttcgc ctgggataca
+    19921 acgagagcct tggctgcgcg tgcgatgtca gcgtcggtga gctttttcga gtcggtcatg
+    19981 atcgtttcct gatttgttag gggccgggtt cggacgacag ccgatcccac agcaccgagt
+    20041 tgtgcagagg cgtgccgtcc ttgtcgaagg cgatgccgta gtacgcctgc acgcccggca
+    20101 tgaggttgtc gaactgcacg tacccgttcg catcggagag ctggatgtcg atgagcgtat
+    20161 gcaggcgacg gaagaacagt gcaacgcgga tattcggcag cggcgtgtcc tcgccggtca
+    20221 cctcatcgcg gatcattacg cggccgcgaa tcttgtacgt cggcaactgc gtagtcgaac
+    20281 cagcagcccc ccaccacggc ggtacgccgc gcgtgagtct gaactgacgc ggcaccatga
+    20341 ttcgcgcctc gggatggcgg tacagctccc attcctttac ggtcggaact ttcttcgtgt
+    20401 tgtcccaacc gacgtagctg cggcgaatcc acgggctgtg cgtgagcggc gaagccgggt
+    20461 ccggttgcgt gatcttcagg ttacgcatcg agccgacgaa ctgcgtcgac gcgctccctt
+    20521 cggtgccgag cgtcaagtac ggggcgctgg cgtcaccctg agtcgacgtg cctgaagcct
+    20581 ctagcacgtc gtccacgtac aacttctttg acgttcctgc gacttccatt cgcagtttgt
+    20641 gccagttgcc gtcaaggata ttggtcgtgc cggtcaagta ccggccgttc gacgagttgt
+    20701 agttgtggaa tttgccgccg taaatactca actgccatcg taggccggtg cctgacgaat
+    20761 agtagtcgac taggatttgc tcgctcgccg ttgtgttcgt ggtccgaact tcaaactcaa
+    20821 tagaggtgaa gccggaatag agattttcca ggccgccgcc gggcgtacgg atgttgtcac
+    20881 cgcttgcctg aagcagcagc gcgttgccgg aaattcgagc gttgccctgc gcggtccacg
+    20941 tgcgtccggt gttatccgtg aacacgttgg acccgtcagg gccactcatc ggtagatcga
+    21001 cgaggatcgc catcttttat cggtcccagg tgtccgaaat ttccagcatc accgcctggt
+    21061 tatagtgacg gcggtacatg aacgttttgc cagccaactc gccctgcccc gctacggtct
+    21121 ggtgctgccc caggatgccg atagcatggc aaggaaccca caggcccggc atgattcctc
+    21181 gaaccgagaa ggggcttacc tgcgggttgt gtacccacac cggagacagg tacagaccgc
+    21241 cgtcaggacc gtgcggatac tgaagcgatc cgatgcccca attcgcgttg cccttctggt
+    21301 gatcggcgtg ccaaccatgc gtcgtcgggc caccgaggtt ggtgtaatcg cgagcgaacg
+    21361 aaaggcgata gcgcgacaac gagctgttta cgtcgctgcc gtaccacggg tagctttcgg
+    21421 tgctgttcgg gttgttatcc tgatcgcagc tcagcaagca ggtgtgggtg gtgtcaccgg
+    21481 gcttgaatgg gatgatgtcg ccgaatgcgt agcactcgtt gtaggaagta gagagcgtac
+    21541 cgttctccgg gtaggtgttg agcatgaacc agaagaactt ctcgtccgca ataatcatcc
+    21601 acgggcgcgg agtcgcaacc gagccgctgc tgtagtgcgt gtaccacgta ccgccggtcg
+    21661 gcttttgccc ggtagtcggg aacggctgcg gcgaacccgt gttgacatcg gtcatggtct
+    21721 cgtagccgac aaccactgcg cgacgatact gcgtggcggt gctggtgtca tcaactcgaa
+    21781 ggtacatgcc gttggagcca gcgccttgct tgaacgcggc cacgttggtg ccggtgaacg
+    21841 gcttcgtcca gcccgcaccc ggcttcgagc cgtagccgtc gacgaggcac ttcgtcagca
+    21901 aattgataac gtcgcccgga gtgttgcctc ggagagccgg agcgcctgcg tcggaagaag
+    21961 agtagaagcg aacggtcatt gtctgtgcct cacatagtca ggattagcat gtaggaggat
+    22021 ttgcggaact gattgccgtc agtgtcgtcg tcagcgccga aaatccattc gatgttaggt
+    22081 gagaggggcg gcgtgtagtc gttcggcttg aagacccaca cgatgttcgg agaaagcggc
+    22141 ggggtgtaat cgtctgccat gtttaaattc catcgaccac tgcctgcacg tcatagaagt
+    22201 cgtcatcgtc gtcgtacacg aaaccaattc tgtccgcttt accgggcgtc ggcgtggcgg
+    22261 catacgtttt gatgaggttg ttgaagcgaa cgttgttgct gaaagtcact gcatgcgagc
+    22321 caaccgcgtc ttgcttcagc aacagcacgc agccctgccc ggggagcgcg ccggtcatgt
+    22381 tgatctgcgt gttggtggtg agggtgacgc ggatttcgtc gtacgcattc cagtcgcaag
+    22441 tcaccgagcc gctggtggta tcggcaatgc gctggatgcg gcgctgcgaa ggaatgccgg
+    22501 gcggaccttg gacgccctgg tcccctttcg cacctttcaa cgaggccagc cactcggcct
+    22561 gcgtaccggc gaacccgttc gccactgcca cctgatacgc gctgaggccg ttcgcgcccg
+    22621 tggcacccgt ggagccagcc gggccgcgca gagattccag cgacacgagg ttcgtccacg
+    22681 tggcgtcacc gacgtaccgc caccggatgt agccgccgcc cgtgcccagc tcgatgagcc
+    22741 gaccctcgaa gaacttgacg ctgttccagg gggtgacgcc atcgccgatc ttgaacttgg
+    22801 tctcgtccga gttggcaccg agctgcacgc cgatttcccc ggccgcgagg accgggttct
+    22861 tcgactgcca gttcgccgca gtgtcgcggc gctgccacat gcgttgggca acaactacct
+    22921 gggccattac gcgccgcctc cgtcaagaac gtactccggc tcgtcgacca cgatggtgtt
+    22981 cgtgaccgtg ccgctggccg gagtgtagct gaagtaggcc acctgcttcg accacgaggt
+    23041 caggccctcc cgcaccgact caatctcgat gcgcatgtct cctgctactg cgaggcggat
+    23101 agtcgccgcc gtggccgcgt ccgataccag cagggccgac accagcaggg cgttcgagct
+    23161 ggtgtagacc cggatgttgt aggccgtgcc ttcctcggga gtgcgcgccg ggtccgcctg
+    23221 cgaggcgatg gtcccgtcca ggcggttgcg gtgcgcccag gtcaggatca tgtcgcccgt
+    23281 gaaggtagcg cctgcgggca ccggggcggc gttcacgcga atgcggcccg gaggcagcgg
+    23341 ccgcaaagag cgcgagttgg tcgtgaccga cacggcggcc gcgaggttga tgtcgagcga
+    23401 cgacgacacg ttcttcgggg ccagcttcgt gttgaccgtg acgttgccgg agtagccgtc
+    23461 gacgttggtc gtgcctgcgc cttccgacag gaagaacacg cgcgctcccg tggcgtgatc
+    23521 ctgcggcacc gtgtcgagca ctgcgcggaa cacgcccgtg atcgtgtacg tgccattgcc
+    23581 gttgtcgacc acgcccttcc atgccatgag ttcattgccg atcagcagca ggttctcgcc
+    23641 agcctcgcgc gatccatcgg tgcccgggtc gaggttggac aagccgattg ccgagccgac
+    23701 agtgaagccc gcagtgtcga cttccgggcc agtgcgcgac agaccggcca cgaggacggc
+    23761 cgaaggcgtg tatccgtcga ccacgttcgt gatctggaaa ttggacgctc cgctcggatc
+    23821 gctccacacg tcgtagccga gcacgccgtt gctggcgggc acgcccatcg tgatgagaaa
+    23881 gcgacggctc atatcgtcag caccgaatgc cggggcttcg atcacgcgct gcgcagcgaa
+    23941 cggagcgagc gcggtgaccg gcggaaccca atcgcccgga cccggcggca catacgccac
+    24001 ggcgttgacc tcgaagatgt cctccatcgc ggtgatcttg atcgccggat cgtccagggt
+    24061 gccgtagctg atttcgatca cgcgcatgag cacgttcgcc agaccgcgat ccggcttgcg
+    24121 cagccagaag cccgaacccg gacgcagacg gtagccgaca cgcttcagcg acatcttcgc
+    24181 cgagaccagc ggcgacgcct tcatcttcga cacgcgagca gcggtgttca tcgcggcggt
+    24241 gtcgttgctg aagccgaggt agctgaaagt ctcggcgtcg atcatgccgc cgcgcacgtc
+    24301 gatgttggcg aggtcttggt actgcaccgg cttcgtctcg aaggcaaggc ggtcggtgta
+    24361 ttcaacgatg atcgtgttct tcgtcatctc ccaggacgtg cgcgagaagt cgaagctgtc
+    24421 ttcgatgatg ctgctgtcgt cgatgaccag cagcgcgtcc ttctcggcct gcgagaactc
+    24481 gcgagccagc gtcatcgtgt acaggccggt gaccggatcg gcgtaaacca cgccgtcagc
+    24541 gtggcgcagc atttccgcca tgaggtcgcg ccccagcatc gccgtctgga caagcatcga
+    24601 aatgcccagc gattcttccg ccatgaggtt gccgcacgcg cggaaggagt cgatgtcgat
+    24661 cttgtcttcg gggattttca tgccccacat gttgttggtc atgacctcgt acaccgcgca
+    24721 tgcaatgttc gagtcgccgt tgacgttgtg gcggccgccg gtcaggccga gctggttagg
+    24781 gcaacggcga gcgatgatcg agatgggcgg cggcgtgtcg ctgttgccga ggtagcactt
+    24841 ctccatgacc atgtgcagca ggggacggaa cgccgacata tcgggttcgt tccacacgcc
+    24901 ggacaggtag ttgctcgtgc cctgggtgaa ggtgccctgg tacagcacgc acttgccgac
+    24961 cacgccgctc ggcggatcgc cgttgtccag cagcgagggc gagcacatgt agaactcgca
+    25021 cttatcgccg acgaactcct tgctggccgg agcgccggga taccacgtgt ccttccactt
+    25081 gaagaccgac ttcacgaggt cgaccacctt gtcgtcggcg cgcatctcga tgaactcgtc
+    25141 gcaagggccg tagccaaaca cgagctgcac gcccaggtag tagttgtacc cggtgacgat
+    25201 cttcttcgac gagaaccagc cggtcttgac cttcttcttc agcgtcacga cttcgaggtc
+    25261 gccgaaccac acgacgttcg gccccatcat cttgcaggtg ccccaaaaca ccggcactac
+    25321 gcgcgaagcg tccacggtcg ggaacttgaa gtcgcccacg gcggacggct tcgggtcgtt
+    25381 gaacttcggc ttaggccgca gcagctcacc gacgatggcg accacgattg cgacaatgat
+    25441 tgctacccat gccattaggt aatcccctgc tggaagacgt tgtaggtcgg gaagtgatcg
+    25501 aacccgacgt aattgatctt gttgtggaac ttgttcgagc acacttcctt cgtgcgcgca
+    25561 cagcctgcgt acacgtcaag cgtctggccg ccctgcaccg actggaacgg gtacacgacc
+    25621 ttgatcgtgc ccgcagcagc atcgtgtgcg gtgatgaagc gttgctcccc ggtggcgcgg
+    25681 tcgacgatga agccgttggt gtagtagccg gttggcttgc tggcgaactc tggcgagccg
+    25741 agcgtgtacc cgtccacggt ggtgatgagc gcgtctcgac gccacagcga cttgtccacg
+    25801 ccacagccga cttggtacag cccccatacg cagccgacct tgaacaccac ccacggcacc
+    25861 gtctgcgaga ggttgtcgat gatctgcgaa cattcgaggt tcgcctccgc gcccttctgg
+    25921 ctgaagctcg tcacgaagcc agtgaacgcc tgcacgattt ctgcgccggg atcgttgcgc
+    25981 tggtaggcgt agatcgtcaa cttgatcggg cgcggcggaa ggtacggtac gtgcgctgct
+    26041 gccacggggt tgtcgaacgg caccgtgacc gtcaggttct ccacgttcgc atcgcctgcg
+    26101 gtctgcttca gctcgccgcg cttgatgact tccggcttgt agacgattgg acccatcacc
+    26161 ttgtcgcgcg agtcggtggt gtacgcccag cggtagcggc cgtcgtcgct ctcaaacagg
+    26221 taaagctcca cgcgggagct ttgttctttg ctggtttcgt attcgagcag cgacatatca
+    26281 gtcctcggtc atcttggtga ccagcatcga ctcgacggtg gccttggagt cagtcaggta
+    26341 tcgcagcgtc gtcgagggag actggaagcg gtacagggtc aagaagctga tccgtcgaac
+    26401 gtcctgcgga ctcacctcaa caccgagcgc agtgtcgagc tgcaaccggg tgaggttgtc
+    26461 gaactcgctc accgtcgtga tgcgacggca gaagtaccgg ccgtctttca acgtgatgat
+    26521 gatgtcgcga cgtgcagggt gagcgcccac cagcttcgcg tactcgttcg actgcaccac
+    26581 cagcgagttc tcggtgtcga ggatcgtcgc tgccatgatg aagtcttccg tgccgctcgg
+    26641 catgtagacc gaacgcgcca cgccttgacg acggccgagg aactggcgga actcgaaaat
+    26701 gtccgcgcgg ttgaacaacg tccagttgtg acggcggccc atcttcgaga agcccgacgt
+    26761 ggtgaacgcg acgaacttgc cggtgccggt atccatgcgc ttcgtgtcgg ccgagaacga
+    26821 gaacggcatg gccgacagcc agttggtctc cttgatgtac agctcgtggc cgcgatacgt
+    26881 gagcgggttc gggttgaacg cggtgttgcc gggggtgacg ctcggctcga agtcgaacgc
+    26941 catcgccatg cgcccgacgc gagacgtttc ccgctggccg gacatctctt cgttcagcag
+    27001 cccaacgaag cacggataca cgcgagagtc ggcaggccag tcgtgctcca acccggtcgt
+    27061 gacccgaacg ccgtcagcag tgacctgctg cacctcgcga atctcgttca cctcgtcgtc
+    27121 gaggtagagc gccaccaggg agccgggttc gagcgagagg ccgaaggtgt cgaaggcgat
+    27181 cacgtcggag cctgctgcgg ccgccgcgtc ggttcgagac tcttcgcccc aatgcggaac
+    27241 gccgaagaag cgagcctgcc atgcgaacag caggttctcg gcgcgctggg cctgcatcga
+    27301 cgtgcgcagg ttgatgttga actccaacgt gcgacgcgga atctcgcccg actcgctgcc
+    27361 ggtttgctcg ctgccgtcgt cagcagaaag cacccacgag cgatgcgtga tcgtctcgtc
+    27421 gaccggcgaa ccccaattcg gggagaacgg gaacagcacg atgcggcggc cggtgatcgg
+    27481 cacggtgtag ttgacgccct ccaccgtgaa gcgggcatag ctgttgatcg tcggcggacc
+    27541 tgccagttcg atctgcacgg tgaagtccag ttcgcgaagc ggctgcattt cgtacgggat
+    27601 gctgacgcca gcgggcggtg ccatcgagat accggcctgc gggccgagca cagccgcctc
+    27661 caacgtctgc ggcgtcacgt acgcattcca caggatgatg tgccggacct gcgtcgacag
+    27721 caggttgccc gcgtccaggg cggccgggat gatgaagatg cggttgtagt agtcgtcgaa
+    27781 gaagctcgtc atcttgcgct gcgccgacac accccaatgg ttgtcgacat gcacgtgcca
+    27841 actaccgtag cgcccctgca aaaagcgagc gccgtcgtag ctgtcgaact tcgacacgac
+    27901 ttccgtcagg tcatcaagct cgtcgctgag catcggattg tcgatgccgc gctcgaacct
+    27961 gctccccatt tgtccgatgc gtcctgccat gtcacggccc cgtgtagcgg atggcgtaag
+    28021 cgaaggtgcc ggagtggtcc gcgccggtcg accacgagac gccgttgcgc accgccgcgt
+    28081 tcttgcggtg gaacgggtaa atcttccagc ggtcggttcc gtacgtcacg atttcgccgg
+    28141 acaggtggtt gtcgttgcgg cacaggcgag cgttctgcaa gtcggcaacg atggtctggc
+    28201 ccttcgacaa gcggcgctgc gtggcgtaga gcggcagcag tacggtactc tggttgaact
+    28261 gcgagggcag cgcttgcaga agcccggcca tcgggtcgcc gctgccgagc aaattgccgt
+    28321 cgttactgcc agcggtcttc cagccggtcg tgtccaggcc ggtgtggatg tacgagcagc
+    28381 ccagcgcggc gttgtaggcg tcgaagaaca ggccgcagcc catcccgctc catccgaacc
+    28441 cggcagagct gccgcccgcg ctggtgtaga ccagatgcgt agcagcctgc acggtgtcgc
+    28501 tgcggaacga gccggtaagc cacatgccgg tgccgccgac ctgatcgaca cgcgatttgc
+    28561 cgaacgacaa ctgctggtac ttgtcgccgt tgtagttgac aacgagatac acctcgtcga
+    28621 tgtcgtcgaa cacatgcagg tcgtaagtcg ccgggaagtt cataggcgag ccgctgaagt
+    28681 tcatgatctt gacgccatac gcaggtgcgc ccggcagcgg tgccggagga agggagcttc
+    28741 cggttccggc gaacgctgcg agctgataga tcgtgctcgc cacgaggcgc acgtacatgc
+    28801 cgttcttttc cagggtgccg tcgccattga ggccccagcc gtgattctga agcgccgtct
+    28861 cgacagaggt cttcagggtg tcgaacgaag tgaaattgcc ggtgtagaac attaggtcat
+    28921 ctccaagccg atgaagctgc gccagtcggt acggcccacg tcttgcagca tcacgaacgc
+    28981 gcggccaccc gccgcaagga ctgcatcgac gtgctcggcc acggtcatgc cggtgccatc
+    29041 cacgggggtg ccgccgacct gcacgacatt ctccacgttg ttgttgaagc cggaaatctg
+    29101 gtacacgccg tccagctcgc cgaacacgtt gccggtgtac acgccgctgc tcggattgct
+    29161 ggtggtgtac aggatgatcg gctgcggctg atagttcgta ccggccggga ccagcgagcg
+    29221 atagttctca ctggtcgaca ggtagttgta gttcgccagt gcgttcgacc cgtagctcgt
+    29281 gttgctacct gcggtgtcgt tgtagaacgg gaaatgcgac agccgacgcc acgagcctac
+    29341 ctgatcgcgc agccacagca gcgacgggcg ctccggcgac gacgggccgc tctcacgacc
+    29401 gtggtacggg aaaccgtagt cgaggtcaga gaatcgcttg cctgctgcgc cgtcaaacat
+    29461 gcctgcgcac accagcggag acgggaactc gcccggccgc gagtacggga acatcttgcc
+    29521 tgcgtagaag tgcgtgtaga ccggcgtgcc caccttgaag cagcccgcga tgcgctgcgg
+    29581 gttcgccgtc atgaagtagg tcacggcgtt gttgtggcac ggcacgccgg agaggcggcc
+    29641 gcccggctgg gtttcaaacg agttcgccga cacgtagccg gtgaaaacgc cgacgaggat
+    29701 gttgtagtag tcgccgctgg tgctgaagta ggtcttgaat ccgatgtaga tgtcttcagt
+    29761 gccagacagg cccttcgagt tcaagatcag ctcgcggtta gcgcctgcgt cgatataacg
+    29821 cagagtcgtc caaccgttcg cttcagccag cgtcttgatc gcagcgagaa ccttgtagta
+    29881 agcctcgtcg ccgctgccgc cggttaccgt tccgattgcg tgtcccatgt tgattccttt
+    29941 agctcaggag tttcttgaag gtgtttcgat cagccttgat gacgttgaag atcgcctgtc
+    30001 ggcctgcgcg ggtgttggca ccggccgcga ccacgctctc gctgtcgatg gtgttgatga
+    30061 tagacacgtc catcggagtc tgcccgttgc cgccgtccag gccaccgttg aagcgatgac
+    30121 gcgggtcgtt ctcggtcaag acctcttcgt tgcgcttcag cactgcgggc acttcgtcag
+    30181 cagcgaaccc aaccacaccg ccggaatggt acttcaccgc gttgtcgtac acgaaggatg
+    30241 ggacggcgcg cttcttcgac gcactgccga cgatgccgcc gtcgtgcttc acgtagctca
+    30301 tcgccgcgtt gatgatcgcg ccccagccgc cgctggcgtt ctccgatgcc tgcttcagtg
+    30361 cgttgaagat ggcctgctgg ataatcatct gcgcgagctg cacgaggatg tcggcgatgg
+    30421 tgttgagcac gatgtcgccg aagctcttcc aggcgtcgct tgcgctctgg atgcccttca
+    30481 ggtaatcgga caccaccttc gagctttcca tgaaggcgtt cgtgaagccg ttggtgaaca
+    30541 cgtcgacgat ctgccgcttg gtcgctgaca tctcgaccga catcgccttg atctgcgcgt
+    30601 tgagattttc gaggttcgcg cgtgcggcct gggcctgcgg gccgtcgccc agggttgcca
+    30661 tgaactcgac cgccttcagg cgcagcgctt cgagctgcgg cagcagacgt gcgttgacct
+    30721 cttccatctg cgcggacgct tcgctcgcgg tcagcagccc ggcttcctgc aacgtgttga
+    30781 tcgtgtcgat ggacgtgctg cgctgctgca acagggtgtt gatgcgagcc tcgtagaact
+    30841 cctgctcggc caactgcttc tgctgctttt cgaggtccgg cagcgcattg aggccgcgct
+    30901 gcgcttccgc cttcgcgtcc ggcacgttga gcttttcagc ctcacgaatc atccgctcca
+    30961 actcggcgcg acgatcagcg atcttgttgt cgatgatctt caggcggtct tccagcgtat
+    31021 cgggtcgtgc ctgggcgatg tcgttgtcga tgtcgcgcag cttctcggcc acgtcttctt
+    31081 ccaggcgcac gcggcgctcg gccagggcgg caagacgctt ctcttcggcc tccttcttct
+    31141 tgcgcgcagc ttcagccgcc ttcgccgcct tggtgtcggt gcctgcacgc ttagccgcag
+    31201 catcggcctc ggcctggatg cgcttgaact cggccgccag ggcgtcgttc tcggtcgcgg
+    31261 cggccttcga cttggcgatg cccaggtcac gaccggccga cgccaccagc tcgcggagcg
+    31321 gggcggcacg acgttcgagg ttcgcgagct gcgcctccat agccttgcct tccgcctcga
+    31381 cctgccggat ggcgtcgaac tgcttcgacg gcaggttggc gtcgccttcg cgcgtgctct
+    31441 gcgcggtgcg gatcgccacc tgattcttgc ggatcgtggt gttctgcgcg atctggtcgg
+    31501 cgaggttctt cttctgctcg tcgtagatcg tcagcaaccg ctgcgccgct tcaacgcgct
+    31561 tctccaactg ctcggtgttg tcgcgagaca gcacggcgag gtttcgctcg gacgcagcaa
+    31621 agccacggtt gaggttgctg atcgtcttct cgacatcgag cttttcgttg ttcgacttca
+    31681 gctcgccctt catctggaag tagatcggga tcaccacgcc tgcggacgca atcgccagca
+    31741 gcgccgcgat ggggccgccg atcagcgcca gcagcgaagc gcctgcgcga ccggcagacg
+    31801 cggccgtgcc tgcaccgagc gcggtgttga gcgcgaccgt ggctgcacgg gccttcagga
+    31861 tttcagtggc gagctgggtg aacacgatag cgatacgtgc ggcctggatc gccagcatga
+    31921 tcgcgatcag ctccttgaag ttccgcacga ggaacgcgac ggtgttcgcc acggtctcga
+    31981 tcaggccgtc gtactcggcg aacacgtcga tcaagtcctt gccagcttca gcagccgcga
+    32041 cgagaacctt cgtcagattc gcagcgaact tctgaccgtc atcgctcttc aagaacttcg
+    32101 tcaggtcgac gaacagcgaa cggagcgcgg tgcccaggcc gccgtccatg atttcgcgct
+    32161 tcaggtcgcc ccacgcgttc tgcgtgcggt tgaggtcgcc gagcaggctg ttcgatgcag
+    32221 ccttcgcctg cgggccgtaa atgccgcgtg cggtctgcgc cgccagcagc acgaactcag
+    32281 ctttcacctc gccgcccttt tcgagcatct tgttcagctc ttgggtcgtg acgccgatgg
+    32341 ccttcgcgaa cagattgaac gcgccggtca tgcggtcgcc gagctggccg cgaagctctt
+    32401 ctgcctggat gtagcccttc gagaaaatct gttccagcgc acggaacgca ccggccgttt
+    32461 cgtcgccgct caaccgcatc gcggtcgcag cctcggtgaa cgcctcgaaa atgtagcgag
+    32521 tagcctccgt gctcatgcct gcgtcgcgtg cagccacggc gaagcgggaa tacgaatctg
+    32581 ccagcgggcc gaatgcgaga cccaggtcgt cggccttctt gcgcaggtaa tcgtattcct
+    32641 tcgccgctgc gttggcgtcg cccttgttcg cgatcatgag tcgcgacatc acgcgctctt
+    32701 tttccagcgc cgaatcaatc gcgctgttca ccagattgat cgcgccgaac acgcccacgt
+    32761 aggcggatac cagcgagagc acctgaccgc gcgtgcgctg atacagcgag agcgcagtgc
+    32821 gctgcccggt gttgagcgcg ttgagctgct tgctcgtctt cgcggtcgac tgctccaact
+    32881 gcgtcatcgt ctgcgcgacc tgcttctggc cgttggcgac gcgaccggca ttctgagcga
+    32941 gacgctgctc gataccgttg aggttttcca gggtgatgcc tgcggcggcc gcacgctgct
+    33001 gcacgcggtt gaacgcctcg gtctgtcgac ccaggtcggc ctgcgcctgc cgtagtgcgc
+    33061 cctgcgcgcg ttgcagcgac gccgccagct cgtcgttcgg ccggtcggac ctctccacgg
+    33121 cttcggcgta gcgcagcacc tcctgccgcg cttcctcgaa tcgctgctgg ctggcggtca
+    33181 aggccgcgtt ctggcgagta aggtcgtcgg cgaggctggc ctgccccttc agcgcggacg
+    33241 cggcctcgcg aagacggcgg ctctggtccg ccagcttctc gatgccgtca gcggccttca
+    33301 gggcgtccgg cgtgagggcc tggaactcct gttcaagctg atcgaccgcc ttttcgagct
+    33361 ggccgagggt ggcgaccgct tccttggccg ggtccagcac cgcctgtacg cccgctgccg
+    33421 cgccgccgag ggtcgacccg ctacccacgg caggggcagc ggtagcgcgg gccgcctgcg
+    33481 cagcctggga gccggtagcg cggaagctcg ccccggcggc cgccgccttc tccttctccc
+    33541 gggccagggt gcggtagacg ttggtcgtca gctcgacgag gcgctgctcc ttgcgagcct
+    33601 gctcttcgcg ctgcttcgcg gcctgggcaa gcgcggccga ggtgtcgcgt gcgacctggg
+    33661 cctgctcccg ctcttcctgc tgcgcgcggg cctgttcgtt gcgcacctcg gcgacggcgc
+    33721 tttcgtagcg ctccatgttc tgcgtcgacc ggccgtacag cgcgagcgag ttttgcagcg
+    33781 caccgttgag ctgttcctgc gactggctga agcgcgtcgt atccacgccc atgtctttca
+    33841 actgcgcgcc ggtcgtctgc aaacgacgct ctgaattacg cagcgacgca tccaggcggg
+    33901 ttacttcacc gcctgccgcc ttcagttgat tggtgaactc cttggtcggc ttgtccgtgt
+    33961 tgtagaactg ctgcgccaag gtgttgaggt tttcgcgagc acgcgccagc tcttcgcgga
+    34021 gactggcgac ctgcttttcc tgctgcgcat aaccttccag cttgcgcgag cggtcgttga
+    34081 gcgacttcat gatcgcgagc aacttctgct gctcggactt caggctctcg aacgaacgtt
+    34141 cggcaagctg gttggcttct gctacgttct cttggttatc ggcgattttg tccagctcgt
+    34201 tgttgagctg agaaatagtt ttcgtgctga ggttcttcgc acgtacgatc agctcaactt
+    34261 cgttgttagc ggccatcgcc tatagctccg agatttgttc cttgaatgcc tgtgcgccct
+    34321 tctttgtgag cgcggacccg attgcacctt gaatcaacag cgcttccgtc ttcagccgat
+    34381 tgttgacacg ttcgcgagcg atttccgttt caacgatcag aacgccgagc ggatactcgc
+    34441 ttgcgttcgg gtgtccttcc gaaatcagga aggagactgc tgctcggatt ccgttccacc
+    34501 attcggcgaa tcgttcgaga cgagatttcg gttttgcggc accacgccct ttacgccgcg
+    34561 cagtgccgcc accacgtttc ccaggaactc acggaaaccg gcctcgtcct tgaaggtgag
+    34621 gtcggcgata gcgcgcaggc acttcacctg cgtcggcaga tcgagctgca acgcgacgtg
+    34681 ccactcttcc ggctcgtgcg aggcgtaggc gatgacgcgt gcgatgaagt ccggcatctg
+    34741 caccatgagg gtctgcgcga tcttcagcat gtcggcttcg gcgaggtcgg ccgcgctctt
+    34801 gacgcccgcg ccctgcacga tgtcgaacag accttcgagg ttgtccttct ggacgatcag
+    34861 gattccggcc acgtcgttcg cgttgaggcc gtagagggtg atggggtgct cgccgtccgc
+    34921 gccctggtac gggacggtga tggtgcgcag gcgaagggta gaaagggaca taggcttcct
+    34981 cggttgctgg caagaaaaca ggccgccccc tttcggagag cggcctgtcg aagttggtct
+    35041 tggccttctt ggtcttgact aagttggcct tgaccgcgtt tgacgcgccc ctgttacgcc
+    35101 acctggggac ggccgtcgat gtagacggta gcgtagccgt ccagcttcag gatgtcgaac
+    35161 gcgaagctga gctgctgcca ttcgtcgccc ttcagggcca gatcgccgtc agcgcggagc
+    35221 tgcacgtagg gccacaggta gtcgcggcgc gggccggtcg ggttgaacga gatgaagcgc
+    35281 agcgcgccct ccacggtggt gccgtcgccc acgaccacct gcgaacgggt cgaggcggcc
+    35341 gccgaccagt tgacggtgaa cggcgcggag ccgtcgatgg caccgcccgg cacgatgtag
+    35401 agctggccca gctcggcgtc gacggtgtag tcctcgttga ccacgtacgg caccggggtg
+    35461 gcggcaccat cggtcaccga ggtcacggtc acgttgcgag cgccggtcgg gttctgctgc
+    35521 gactcgccga gctggatgta ggtgcccggc ttgacgcgat tggccgcgac cacggtgacc
+    35581 tgggaagcca gggccgcctg cgccacgacg ctgacttcgc ccaggaacca cagagccacg
+    35641 ttgtcgtcgc tgatttcatc ggcgatgaac gtgccgctgt cggtcttttc cagaacgatg
+    35701 ctcttgtcct tgacgcggat gccgcgatca ctgttgaagt gttcgaggtt ttcgctctcg
+    35761 gtggtgaggt tcagttccgg ggtgttgccc aggtaacgct cgccggtctt gttgcgggtg
+    35821 cccggtgcga acttgtcgaa acgcagttcg ccacggccca gggtgtagtt ctcgctgccc
+    35881 attgctggtc tccttcggtg gtgttgcagg gtttagttgt cacgaatcca atacgggtct
+    35941 cccaccatct cgacgacttc cagacggatt cgcatccaga agtacgccct ttcggattgc
+    36001 tcgtcgggag gccgaacaac cccgggttcg atggacagcg tgttggcgag accatcgaaa
+    36061 agcccggttt ggttgcgccg gtcaatcagt ttgcccagcg ccttctttac atcgcccatg
+    36121 agcagatgcg ccgcatccgt ctcgtcgtcg ccatcggcca gatcggagtt atccgcccag
+    36181 ccgttgagca ggtacacctg atcgtacttg tgcctcgggc cgttgaactg gccgatgact
+    36241 tccggcagtc gatccgggtt gaagttttcc agtaccgcga tgcccggcag cttcatctcc
+    36301 ttgccgaagc tgcgcttgtc acgacgaacc atcgcgaggt cgaagttgta gccgttcgcc
+    36361 ttcttgattt cggtcatgag gtgattgcag atcgctttga ccagcgcgag gcgcttcgta
+    36421 tcagccacgg ttcaatctcc cgaagttgcg gaggaagctc gattcgagcg cgtcgcccac
+    36481 cgggccttgc acatcgaatc gaacgtcacg gaatacttga tcgacggacg gaccatacaa
+    36541 caggtacagg cttccgctca cgttgaccgc cgacttcttg ttcaagcccg caggcagctc
+    36601 gccgtccttg ttgagccgca ccgcgatgcc ttcgttcgcg ttctcggcgt catacacgcc
+    36661 gttgccgcgc cgcagcttga tcgggaacgc accagggatg cgcttcgatc cgccggtcgc
+    36721 ggacaccttg acccggacat agccgccctt gccgagcttc gcgccctgct cgaactgcgc
+    36781 cagggaggtc gggcgatggc ggcccgagat gatgccggtg aggtcaccga cgcgggcctt
+    36841 cttcgctaca cgcagcctcg cgcccgggtc ggtcgcgtta ccgatgtagc tcgccttgaa
+    36901 cgcaacctgc tcgcgaatgc ggcggctgct ctcagcctga ccgaacgtga tcgcttcgtt
+    36961 gatcgcaaca gcagatgcgc ggtcaaccgt ttccggtatg ccgccaacca tcttgcgcac
+    37021 gtcgtcgagt ccgttgatgg tcaggccgat ggtcacggcg ttgcctccgt tactgcccac
+    37081 ttgacgtagc ggccatcctc cgagggatgc tccacgtcga gcttgaaaga tcggttgagc
+    37141 tgcgggaaga aaatgcggtt gccttcttcg gcaacgacgc ccttcgccag caggtcgcga
+    37201 gtgtcgagta caacgtagtc cacatcgtcg acggtcgtcg cgaagccttc gcggtcgagg
+    37261 tcgccgtacg tgcgcacctt gtagtgcaaa cgagcggacg tgtccgtaga cacgccgccc
+    37321 gccgagcgga acagggctgg gatgccgaac gtcgagtgcg tgacatcacg cgcgcgttgt
+    37381 ttgatttcaa gccagcccat gttccttctc ctatcgccca ggtgcgatta cttggtggtc
+    37441 tcgaccttcg gcggcacgga gccaccggag gcgtccagca cctcgtcgtc cttcgcggcg
+    37501 tccttcaggg tcttggcgaa gccctggtcg atcagcgact tcgccagctt ggcgtcgtcg
+    37561 gtgctgaagg tgttgcctgc cgggatttcc tgcatcgcga cgcccaggcc gtcgtgcgca
+    37621 tcgaagtcgc ccttcagggc cacgcgggcg accagtttct tgccagcggc ggaagcggtg
+    37681 gtcttctcgg tggtcttctt ggcgttggtc ttgtcgtcag ccattgctgc ttctcctgtt
+    37741 gctcggttgg gtaggtttgc tgaaacagcg cggcccggcg aaccgggcgt tgctggtctt
+    37801 gcggtttacg cgacgacgcg ggcgcgcagc gtgcagttcg gacggctcgg gatcatgagc
+    37861 ggagccgact gcgacatcag gtagaccacg gacgggtccg ggttcttcca catcttcggg
+    37921 aagatgtcga gcgcctgcaa accggcgtcg gcatccatga tggcaccgaa ggcacgaacg
+    37981 ccatcgaagc cagcgcccgc ttccagcagc acgtcgcgcg ggtccatcat cggctgcatc
+    38041 gcgccgttct catcttcgta cacgtcgttg tacacgtaga tgttgaacga gccgatctgg
+    38101 cccttgtact cgacgctctc gcccaggccg gggccggtct cggcttcgga cttcgagccg
+    38161 cgacgggttt ccagcagctc gcggacggac gggttgcgct tgaacgcctt ccacgccaga
+    38221 cgacccatcg tgacgcgagt gacgacgaaa ccttcggcgt catgcacgcg tgcggcccaa
+    38281 tcttccaggt cgtcgtccgg caggctcgac gcatcgctcc acagcgccga acccgacagg
+    38341 atgacggtgt ggttggcggc gcggccgaag tcgatggtga cggtcgggta gtcttcgccc
+    38401 gacacggtga cctgaccgta cagcgcggcc tgcgcaccca tccattccca gcggcggtaa
+    38461 atctggttgc gctggtcgag ctggtacgcg gccacggttg cctgccagcg ctggcccggg
+    38521 gtctggtcgc cggtcagacc ttcaccggcc agacggcgca gcatgcggcc cggggtcacc
+    38581 gcgtccttcg gcttgacgta ggccggacgg aacatcttgg tgtagaagcc cgagcgcttc
+    38641 agcacacggc cctgcaagtt cggggccacg aagggagcca tgcgacggcc gagacgcagc
+    38701 tcgtcgaaca tgatttcttc ggtggtgaag ttcatctgct cgcggtacag acggtcgagg
+    38761 aaatactgca cgggcggccg gctgtcgacg atcaccttgc gcagttccgc agtgctatac
+    38821 aaatccatct tgcttctcct gtttcagttg agggttgcga aacgtgttgc gggtgaaggc
+    38881 cggttagacc gggccggagt tcgccgccgg gttgccgtag aggcgctggg cgacgatgtt
+    38941 ggtgccgtcg aacacggcgg ccttttcgag cgcggtgtcg gtgtcggcgt ggaaggtgag
+    39001 cgcttcgatg ttgaaaacgc cgccggtgta gatgccctcg tacttgccag cggtcaccac
+    39061 cggcacgtcg tagccgagga tcgcgatggc cttctccgag ccatcggtgg ccgaggggtt
+    39121 gtgcttggcg aacaggccgg atgcggtcac acgaccgagc acctgaccgc cgacatacgg
+    39181 agcgccagcc gcgacgagct ggccctgcgt ggtaacgatg tcggactcgc ctgcgaagag
+    39241 ctggacgttg ccgttggcgt tgctgttgtc gaccgacgcg ccagcgatgg ggccaaagtt
+    39301 ggtcatttcg ataactcctg tgattggacg gatagccgat ttttgccgtc taggctggcg
+    39361 acggttcgga ttacgaggtc ttcaggatgc tcttgttgcc ggtcgcgttg gtgtacgcgt
+    39421 ccagcaggcc gccaccggcc ttttccttgt tgtcgatttc ttcttcgtcg ccgccgttgt
+    39481 tcgagatgtc ggcaccgccg ccggtcttcg ccatcgcggc gtccagggcg gaggtcgagg
+    39541 cagcgccctt cggcgacgag tcgagcatgg ccttggcatc gtccacgctc atgttggtct
+    39601 tgaacgcgat gtggctcgcc agaccttcgc ggcccttggc ttcgtcgcag gtggtgatgc
+    39661 tctcgatgcg agcacgctcg ttggcagcgt ggtcgacctt ctcttcagtc ttctgctgct
+    39721 gctcgacggt cgcgtcggtc ttcttctgct cttcgacggt ggcgtcgggc ttcttggtat
+    39781 cgctcatggt gggactcctg ttttcgctgg tggaagagcc gaagacttcg gcccggaagg
+    39841 aagcgactgc ctcttgcgga gacatgaccg catcgaccaa gccgaccttg accgcttcgt
+    39901 ccgcgccata gacgcgagct tgcgtgtcac gaatcgcttg ttcggacatc ccgcgattgg
+    39961 ctgcaaccac ggagatgaac ttctgccaca tcccgtccag gcgcacctgc atgtcggcgc
+    40021 ggacgttatc gggaagcgga ctataggggt ttccgtcgac cttgtgttcg ccggagtgaa
+    40081 tcagcgagat ggcgacgccg aacttctcca tcgccttgct cagatcgacg tgcatggtga
+    40141 cgacgccaat gctgccggaa tcgccggagg gagtcgacac catcttcgac gcagagctgc
+    40201 ccagcgaata cgcgccggac atcgcacctg cgttgacgac cgacagcgac ggcttctcgg
+    40261 cgcgcttgct gcgaatgtga tcggccagct cgaagttgcc gtacaccatg ccgccgccgg
+    40321 aatggatgtc gaacacgatg cctgccacgt cagggtcggc catcgcggcg tcgaactcgc
+    40381 ggcggatgtc atcgtagccg cgcgtgccgt accacgagtc gccgttgcga tgcaccaggg
+    40441 tgccgcgcat cgggatgaag gcaaggccgt cactgaaggc gaacggcttg gagcgctcac
+    40501 gcgggaacga gatgtcgaag gcgcgctcca tgagcacggt ctgcgcttcc tcggccgtgg
+    40561 cgcgctgctc ggcagtcggc acggtctgct gaagcatcat cgacgaaaac atcgtcgcga
+    40621 tattctccat ctcctgtggc gcgatcagtg ccgggcggcc gttgaagccc tccatgatcg
+    40681 acatgcgcat cgccagcaat tcattcatcg tcgttctccg tttcggtttc ggtagccgcg
+    40741 tccgccttgg cgtcatcgtt cgcggcgctg tcagtggcct tctgcgtgcc cggcttgctg
+    40801 gtcgacatcg tgaagttgag cttcttctgt tcgatgaggc gctgctcgcg catgtgctgc
+    40861 tcgaacactt cgcggtagtc cttgcccagc ttgcccagct cgtcttcgta cgtcgacagg
+    40921 cccgatgcga tgcgcagcac ggcggcctgg gtttccttca gctcgtcgat ctggccgcgc
+    40981 gaggcaccga tccagtcgca cttgatgtac gcctcgcggt tgatgccttc gtagaaatgc
+    41041 gcagcgccct tcggcagcgg caggtcggtc tccggccggt tgatttcctc ttccagccac
+    41101 agcatgtaga ccatcgtcgc gaagcggtcg gtgatgagct tcttgcgcga ctgcatgaac
+    41161 ttccacgtct cgatcatcga ggcgcgggcc gacgagtagt tggtcttcga gtagtccttc
+    41221 gagaactgct cgtagctcag gcccagcgca gcgcagatgt gccgcagcag cgagtcctcg
+    41281 aagtcgctgc cgatgccgcc cggctgaccg gcgttttgca ggttgagctt cgtgcccggg
+    41341 aacaggtgcg gaatgcgcac gccgtcgata gcgaggttgt cggacgagcc aacgtactca
+    41401 gccagcgcgc ccatgtactt ctgcaaccac gtcaggtcgc cggagccgag ctgcgcaaac
+    41461 accatctcac gcggcagctc cgactcgata gcggcggcga aggtcgcgtt gaccacggcg
+    41521 ttttgcagaa cgatgtcctt gtagaccttc gtcatgcgca tttctttcag caccgcgacc
+    41581 atctgcgaca cgccgcgcgt ctggcccgga cgcaggatgt cggcgatgtg gatcacctgc
+    41641 ggacggcccc acggcttgaa cgcaggcacg cgcgtccact tcgaggcgaa gcggtcgtag
+    41701 tacgcctcca ttgggtgacc atcgcggatg tggtacgcct gggccgcgcc gtaacgatca
+    41761 atctccacgc cacggcgcag gaacgcggtg tcgctgttgt cgttcgggtt gctcagccga
+    41821 tccgggtcga tcatgttgat ggcggtcttg tacggacggc cgctcttggt cagccactcc
+    41881 gaggtcgcca gcgtctcgcc cgccatgaac gcctgggcca gcgccatgcg aacgaggccg
+    41941 gtcagtccgt tcttgcgcga ggcgtcgatc cagttcatcg gcgactcggc gtacagcatg
+    42001 aacttgcgct cggcgatgag ctggaactct tcggcccact tctcgtcgaa gccgagcgag
+    42061 cgccagtccg gccgcgcgtt caagaggtac tggccgccga cgatagagtc cttgctcgta
+    42121 tcgagcgcgc cctggatgta gccgtcgttg cgaatcaggt cgcgggtgcg cgcatccatg
+    42181 cgcatcttgt ccggcgtgat ttccatgtcc ggcggcagcg acggagcgga ccacagcgcg
+    42241 gtctgccggt tgagattctt cgcgccctcg aaagcgccgc cgaagatcat gtcgttcatc
+    42301 gtccgctgga aggcggcatc gccctccggc gaacgtacca ctgcgaggtt ctggctcatg
+    42361 gtctaggccg ccttagaaga gagggcgaag ggggccgccg attactgcga cccccagcag
+    42421 ggcgttgatc tgcgcctgga gcatggcgat gtatttcagc agggcggggc cgctggcccg
+    42481 gctgtactca acccgctccc cgttctggtc gaccacgacc accacgccac cccccaacat
+    42541 gacggtgtga taggcggctt gtgcctccgc aagcatcgct tgcaactgtt cgagggtcat
+    42601 cgtatgtcat cccagggtgg ctccgaattg accgaaacca taatccgtag tggggcttga
+    42661 cgcaaacctc ttttcctgct cagcaggtcg cacaagagaa ttgttactcc actcgtcgta
+    42721 ccacgtctcc gggttgtccc aatcgaagtg ctcgaccttc aagatggtgc agaggcccag
+    42781 gcagtagtag cccaaatccc acgcttcgtt gcgtcgcttc gacgggttca accacttgcc
+    42841 cttgtcgtcg cggaactcga cagtcatctc gacgtacaca tagtccggcg tccacttgtt
+    42901 gaagaagtat cgagagccgc cgtccttctt cgcatcgagc atgccgagca gcgtgtcctt
+    42961 caacacgttc gagttcaaga acagcaccgg cacttcaccg cgcgcaccgg ccgagcgatc
+    43021 cttgcggtca gagtcggggt agtcaatctc cgcacgaggc gcaccgaact tcggctcacc
+    43081 cttgatgagc agcacgcggt tgcccttgcc gttgtcgcgc atcgagcgcc agtagttgta
+    43141 ggcgcgcgtc gtcgaacctg acttaccgcc ggagtcgatg ccggtcatct tgatcgacat
+    43201 gaagccgctg ccgtcttcca gttcgtactc cttctcgacg acctgctcgg taatcaagtc
+    43261 ccaatcttcc tgcaccgcgt agggcttgac ccacaacgta tcgcctgcgt cgtccttgcg
+    43321 cttggacttc tggatgttga agcggtcgac cagatacacg tcatagccga caccgctctc
+    43381 gctcgggcca atgccgtgga ccgtcacgac gaacatgttc ttctgcacgt cgaccgtcgc
+    43441 aagcaggaag cgcgcaccat acggcacctt cttctcggcc cactggatcg cgttcgattg
+    43501 caggtcttcc ggcaggcggt tcgagtcggt ggcgttgaac ggccagaacg gctcgccctg
+    43561 gtcggtgttg atcgtcgcct tcagcgcctt cgcctcggcc gtcagctcga acgtctgctg
+    43621 agcctgcaac atgcgctcca cgagcttctg ccacgtgatg aagcgcgcgg ccggtccctt
+    43681 caaccagaac gacgcagtgc gcgagcgtgc gccgacgccg tgcttgtttc cgtcgcggtc
+    43741 gatggtctgc ccatcgcgaa tccagacgcc gcgacggttc atctcgtact tgtgcttcgg
+    43801 ctcgatcacg cagccgttct tcgggcacgc catgaccgtc gattcggacg cgctgaacgg
+    43861 atcggggtct ttcgtatccc agcgcagcag ggcgaacttc ggctcgaacc attcgccgca
+    43921 gtgagggcac tgccagtaga agcaacgacg gtcaccttcg ttgtacaggc cgccgatgcc
+    43981 gtcagtcggc gggaacatgt gcgagtccgg gcgcggcggc ttccacttcg ggtctttcac
+    44041 gtcgaacgac ggcgacgact cggccaaggt catgccgaac gaaccgaacg tcgtggtgcg
+    44101 cttacgggcc agcgggaacg gcgggccgtt cttctcgatg tcctgcggca tgcggtcgta
+    44161 gtcggtgagc gccacgcgcg gcaccggctt gcccgagagc tggttgatcg tcggccagcc
+    44221 gagcgtcagc atcatgccgt tgctgtagaa cttgtcgaag atgttgtcgt tgtcgttgcc
+    44281 agggcgtagc aacgagccaa tctccttgct gtcgcggtgc atcttgtcga tgcggcggta
+    44341 ggagaagtcg cgcgctgtat cgcgggcggt ctggatcaag aagaagtcgg ccgggtcgca
+    44401 gcgcgccgtg tatgcgatcc agttcaagat gatttcggtc ttgccgccct gcgccgggcc
+    44461 gatgaagatg cacgactcga aatcgcgact gttgagcacg tccatcggct cgacgaggta
+    44521 cggcgtctct tcgttgagcc acgggccgac gtacgagcct tcattgtcga ggtagcggta
+    44581 cttcgccgca gcctcagata cggtcaagcg ctcaggcggc agcagcaccg agtcagcgta
+    44641 gaacgtcagc agctcgccca ggtcgttgaa cgtgcggtta ttcaactgat tcgtagatac
+    44701 cagctcgttc atcactcgtc ctcgtcttcg tccaggccaa tcgagtcgac cttgatgtcg
+    44761 gcaagctgct ccttgtcgtt gaagcccgcg taaatctcga agtcgtcgat caagcgcttg
+    44821 cgcagcgtgt tgagcgccac gtcggagatt tcgcgctcga tgatcttgcg ctgctcaggc
+    44881 gtgaggtcgg tgcgtgcctc aacacggtca gccagcaggc gaagcgtctg cgagagcgag
+    44941 cggaacgcgc ccacgaagac ctcaccaacc tgctgcgtgc gccacaagtc gccagcgttc
+    45001 tccttgtact tcaacttgct gttctgcgcg ttccagtatt gcgcctgcaa cgcggcaggc
+    45061 aggtcaccgg ggccgatctg cgcaaggtac ttctcgatgt cgacgatagg ctccacgagg
+    45121 tacggcgcgg cggccgacac atggtacgtc ggagcgcccc ggcgctcgcc ggtcgggcgc
+    45181 agcgggcgca gcttttcggt aaccgtacgg cgatccaggc ggaacaactg cgccagacgc
+    45241 gggatggtca tgccgttgaa gaactcttct tcgtagtcga tcttagctgc ggacattttt
+    45301 cagttctctc tgtacgtcgg cgacacgtcg ccgcatgggt tctttaagcg catcctgcgt
+    45361 tacttccttg cgcaccagct cgcgggtcag gtcttcttca atcgtcccta tcgcggtcag
+    45421 gtgcatcatg ttcacgtgcg aggcttgctg gcctcggcgg tgcagtcgtt ttcgcaactg
+    45481 catgtatagc tccaagtccg gcgtgtggtc ataccagatc aagttgttgc cgccgcgctg
+    45541 aaggttgacg ccgtgcccga tgctcgccgg atgcacctcg gcaatctcga tgtcgcgtgc
+    45601 gttccaggcg tcgatgtctc tctttgactt cagtgagcgg atgtgcggga acacgtcttt
+    45661 caatcgcagc ttcgagtgct gccacgtgcg cgcgatgaga atcggcgagc cgtcgctgaa
+    45721 ctcgacgatt tccttgatgc gctcgatctt gcggtcatgc acgtcgacga aggtcttgtc
+    45781 gtcgtccccg gtgtagaccc ggccgcacgc gaactgaagc agcttgccgt acagcgcgcc
+    45841 ttccgagagc gcgcggatat tcgggtcttc ctcctggccc caggtcagca ccgaggtgcg
+    45901 ctcgaactcc cgatactgtt cgagaacctt cttcggcagg ataatcggaa tcgtgtgcga
+    45961 gacgagcggc ggcagtttga cgtaatcctc ttcccgcaac gtgtacacga tgtcggaaac
+    46021 gcgtttagtg atcgacttca acgcgaacgg cttcggcgtg atcttgcgac cctcaaatcc
+    46081 cttgttgaag aagtgagcca ggaacttgcc gtatgacgcg aacaagcgct cgccgccgtc
+    46141 aatcaaagcc atctgcgccc acacttgatg taggccattc gggctaggcg tgccggtaag
+    46201 ttcaatcaca tccgtctcag ggcggaacga cagcttcaac gcgtgcttcc atcgcttcga
+    46261 ccccttgttg cgaaacatgc tcgactcgtc gaacacaatt gcgtcccacg ggaccggctg
+    46321 cttcttgttc tgaaatagtg atgcgaggcg gtccagctta tgcaccgaga tgccgtcaat
+    46381 ctcgcatggg cgctccaact gcatgcgcat gtgctccggc gtgccgtcaa gttcctgaaa
+    46441 atcgagccag tgtgtgtgct cccaattgtc gacctcggtc ggccatgtgt cggacaccac
+    46501 cagcggcggg ccgatgacca gaactcgatt ccactcaccg gagaacactc tgtccgacac
+    46561 atgcgtgagc acgaccacgg tcttacccag gcccatgtcg acccacatag cacaactgcc
+    46621 gacactctcg ataaagagtc cggcagcgcg ttgatagtcg tctagcagcg agcgcttcag
+    46681 tcgttccttc atgcgaacac ccactcggcg aactctttgt cgaagtagtc gatcacccac
+    46741 acgatcatgc ctttcttacg cagctccttg tgctcttcga gctggttcgg cgtcgccttg
+    46801 ccgccgggcc gcttgaactc gatgaagaac acgaagccgt tgcgaatgaa catgcggtcg
+    46861 gggacgctgc tgttaccggg agacgaaaac ttgtacgcct tccatccggc cttcttcgca
+    46921 accgcacacc acttcgactc gacctccttt tcgagccggt gcttgtcggt cggtaaaatg
+    46981 tcgccgcgag gaacgttgcc ttgtcgaccg ccgtcatagt ccagtgtgta ggtcatttct
+    47041 gatagcactc cactacttcg gccttggcgc ggatcgggac ttcttcaccc caccactccg
+    47101 gctgtaccgt catgtcttct tcgaggtcac gcgatgcaat ctcggccagc ttcgtcttga
+    47161 cgaggccgac gatttcgtca tgcacgtgca tgcggatgtc gaggccgttg tcccaggcgg
+    47221 taacgatgcc cagggccagc agctcgcgcg cgattgcctg caccagattc tcgacgatct
+    47281 tgccgccgtg cgagtcgatg cggcaccact tcttcttcgt gttgtagcct tcgtacgtga
+    47341 agcccttctt cgacttgtac ttcggcttgc cggtcttctt gtcgatgccg accttgatct
+    47401 tcttccacac catctgcggc cgcaggtagt gcaggtagcg gccggagggc aagcgcatgc
+    47461 gcaggaacgg ccccttgaca tccatgacga ttgggccgac gcgctgctgt tccttcgtgc
+    47521 gcatgacctt ttcaactgcg cgttcgaggt cgtaccagag ctgcacaatt tcgtcgtact
+    47581 cgctacggaa gaaggccact acggcggcgg cctcggcagg cgtcatttcg atgcccatgc
+    47641 tctccgcgta gccgagcagg ccggtcttga tgacctccgg gtagtcacca atctcgccgc
+    47701 cgccggacag acggaagccc gcgcccagga cgcccggctt tgcctgctga cgcatccact
+    47761 tctcaacgtc tgcgtagtcg acgccgaaca tgcgcgaggc gaacaccttg tacacgtcca
+    47821 ggttcttctg aaatacctcg atcagctttt cgcagtcgga cagccacgca atcgtgactg
+    47881 actcgataga cgccagatcg cacgtcacaa aacgcttgcc cttcggggcc ttgatcgcgg
+    47941 tgcggatgca cgatgcaatc gcgcccatcg gcgacgacac gagcaggcgc acccactcca
+    48001 tgtcctcgtc catgatcgct tctcgcaaaa gaaggagctg ccattgctct tccatctctc
+    48061 ggagggggcg gggcaaattt tgcacctgca ccgcgcggcc tgcccagcgt gcagtgcggc
+    48121 ctgcgcctgc gaactgcatc gtgtagcaga gcatcccgtc gacttcgatg tcgagcatct
+    48181 tctgcaactt ggtgacggac gaacgcgcgg cctcggagtg cagggccagc acttcattcg
+    48241 cctcatcggt catgttccag tcccaatcct ctcgggcctt gcggatcgag gccgatttga
+    48301 ggttggtgaa cggatagccg cgttcccgca gccacggtag gagctgcgtg ccgctggtag
+    48361 ggttttgcag gccggtgatg cgcttcatga tgccggtcag gcgcgccttc tccttcgaga
+    48421 tgacgcgtag cgcggcctgc acgtattcct tgtcgaacgg cacgcctcgt tcgttgatgt
+    48481 gctggtcaat agtccacagg cgttgctcga acgcgctcat ggggtagtac gacatcttgc
+    48541 gtgcggctgc gcgctctgcg atcacgtcgc gacggccgta ttcgaggaac ttctgccact
+    48601 tcaccggatc agtgtgcttg gtgttccggg tgtacaactt ggtcttggtc ggcttgcgcg
+    48661 gggtgcagaa gaacttcacc agggccttgc cttccttcat cttcgccgtc tgatcgtcca
+    48721 ggcgcagaac ggtggaaagc tcgtcgaggt tgccgggcag cgccagcgag aacgcgtgtg
+    48781 ccatcgagca ctcgaactgc tcaacgggga tgtcgatgcc gagcacgtgc agccatatcg
+    48841 cacgctcgaa ctgcgcgttg tgcgcagcct tcttgacgcg cgggttcttc aacgcgaggc
+    48901 gcaggcgctt cggcatcatc tgcgtcttcg ggaaccacac ctgcggctct tcgtcgtcga
+    48961 aggcgtacca gaggaatagc acttcggtcg acttgtgcgt ggcgtagcgt ttgagaccgt
+    49021 gctttttcag gtcgcattcg ctgaaggtct cgaagtcgtg gtgcagcgtc gagtcgtatt
+    49081 gaggcttttg catgcgctgg tctcagaaaa acggaagccc ggggacgtgc cccgggcgac
+    49141 cgaagtaccg ctgtcaaccc gaggaattac aggccgatgt cgtcttcgtc ttcctcttcc
+    49201 tcgtcgcgcg aacggcggcg ggagctggaa ggcttcttcg acgaggaacg gcgcggacgc
+    49261 tcttcctctt cttcctcttc ttcctcgtcc tcttcgtcgc gagaacgacg gctcggcttc
+    49321 gacggcttct tgctcgaccg gcgcgaggaa cgctcgttgt cctcgtcctg ctcgaaatcg
+    49381 tcgtccagtt catccagcac gtcgtccacg tcgggacgca gagcgccgcc caacggttcg
+    49441 tcgtccatga tggcctgcac gatgtcgaag ccgcagttga tgcgcttgcc gtacttgttc
+    49501 ttcttcttcg aggacttgcc gttctgcgcc caggggcgga tcacgacgtt ggcccaggca
+    49561 ccggagtaga tgacctcatc ttcttccagt accggctgac gatcacggtc aaccagagtc
+    49621 ggacggcggc tctcgcgaac cgaaatcacc caatggtctt catgctcttc cgtgtcaccc
+    49681 tcgtcaccgt cccgcaggaa ccaacggtcc ttcggcacct tgccgccgtc gtactcttcg
+    49741 gcgatcaggt cggtgatgac cttgttcaac ttcttgtagg tgcgttcgcc ggtttccttc
+    49801 ggcagcagca gcgccacgcg gtacgacttg gttttcttgc cttcgtcgtt ttcctgctca
+    49861 tcggggttgt gcaggtacgc gtagctcagg cggacgccct tcagcagata gcggccgtca
+    49921 cccttggcaa cgaggtcgtt cttcggaatt tgctttgcct tacccatgtt gcttttactc
+    49981 ctgtcgtgga ttcgagactt tcgtctgtcg gtggtttcgc gatttcgcat tgtcgaacta
+    50041 ctacgtgcgt cagtcgtcga gaagagacaa ccgctgcacg gtcaggtctt gccgcttgtc
+    50101 gtctgcggag accaaacacg gtttgccggg cttcgatccg atgaagtcct gcaacttctt
+    50161 cttcgcgtca ccgcgcagca acttctctgc ggcgtgaggc gaaataaatt caggcttaga
+    50221 gtacagcttt tccggcttga tgccagcttc gacgagcagc atttccgcgt cgagttcgct
+    50281 ggtgaagaag cgcgacttct tgcccgcaac taccttcagg cccggcacaa actcgtcgtt
+    50341 ggcgatcttg gtgtgcaggt agtcggcgat ttcgcccatg cgcttgtcgt acatgctctt
+    50401 gcgcaaccac accgcagcca gctcttcgtc gctcatcatg ttgaggtcga actcggcgaa
+    50461 atcgccgtcg tcgtccagta gcatcacgcg ctggtggtac aggaagtcgt ggttggcgcg
+    50521 gcacttgtac tgcaccttgc agaaccggca tgccttctcg ctcgggccga acggcgggtt
+    50581 cttgctcagc gccagggcga agcgcttctt gatcttctcg ccaagcgcca gcagctcggc
+    50641 cttgctggta acccacgtgc tgaagttgtc gacgcgcggc tgcgcgatgc ggataaccac
+    50701 ttcgtcgaag tcgtacagcc agtcccactc gttgatgaaa cccagcgcgt acatgatgag
+    50761 ctgcatgttc tgctcaggct cgacgaacac gcggccgtac ttgaagtcgg tgatgaccag
+    50821 cttcttgtgc tgcgcggctg cgtgatcgca cgtgccgaac tgatcgggga tcgggcacca
+    50881 gggggagatg ttgacgcgct gctcgacgaa gtgacacccg ggcaggcgca tcacgaaatc
+    50941 gaggtactgg ccgacgcctg cgaccatctc gtcgtcgacg gtgattgcga agcctttcga
+    51001 ggaatgaagc tcttcgtcgt agtcggcgtc aaggtcgccg ctgtcgaagg tcattcctag
+    51061 aaactcttcc ggctccttgc ccgtgagcag gcaggtctcg ccgatgtggt gcgccacggt
+    51121 gccctcggcc gcctcgaaaa tctcgcggtc gggttcctgt tcgttgagca ccaagctcgc
+    51181 cgggcaatcg tagatgcgat gcgcggagga aggcgcgaag cgagcgtgcg cacgcacgac
+    51241 ttcggtgacg gccttggcga gtttgttgcg acgtggcttc atggtttcct ctcgaaagaa
+    51301 cgcccggcag tgccgggcgt ccgtgttgca tgcaggccga attacttctt gcggctggca
+    51361 gcgcgcttga tgagcttcag cgcttcgggg tacttcttgg cggcgatgtt caggacgttg
+    51421 ctctcgtcca tttcggccag gacttccttg cacttgtcga tgccgtggct ggccttcagc
+    51481 gccttgaagg cagcgaccac ttcttcctgg gtcacttctt cttcttcatc gtccaggccg
+    51541 aggtcatcgc cctcttcctc ttcttcctct tcctcttcgt cttccagagg atcggccttg
+    51601 ccgcccttgc cgcccttgcc cttcggcgcg gtcttggtgt cggtcttctt ggtgctgccg
+    51661 gccgggcggc cgcgaccgcg cttcggcgct tcttcttcgt caccgccatc ttcggattcg
+    51721 ttggcggcac cgtcctggcc cacggcggcg aggatgacgg cggtcagggc ttcggcgagc
+    51781 ttcttcgcgt tgatcttgga catcggatgt gacctctagc tagttaggtt tagggagtgt
+    51841 cgggtggatt gcaattcctg cccggcgagc gcatattgcg cccgtcccga tgctaagtca
+    51901 ataggcacgc aaagccactt agcagacccc ttcaaaccca cacgccgcga ggattacatg
+    51961 cgccgagacc ctacccttga ttcactggac agcgcggaag cgcgggtccg ctacctactc
+    52021 cggcgcatcg ccctcatcct cgatcctccg tacggccgat tgaacgtgat ctgcgagaag
+    52081 tatgagtggc acgagaccac tgtctcgcgt tggcagcggc tcggcggtgt gccgcgcgac
+    52141 aaggctgcga tcttgcacaa ggagttcaac cggaagatcg gattcaatct cgaagacctc
+    52201 gttggcgaag acatcgcgga gtgacctatg gctgctggac gaccaattag cagcgtgctc
+    52261 cgcaagtacg gcgagcagtt gcttgaaaac gggtactcca tcatcccgat tccgaaggga
+    52321 cggaaaggcc cgattgaacc gaagtggcaa accatccagg cgacgccgaa gatggtcaag
+    52381 aaatgggcga gcggggacta cacgcagggc aacatcggct tcctgacgaa gcacacgcct
+    52441 gccgtggaca tcgacatcta cgacgccgaa atggcggagt tgatggccga gcacgcactg
+    52501 gaaatctgcg gcaagacgat gacgcgtgtc ggcatggcac cgaagaccat gctcgtctac
+    52561 cgcacggaca tcccgttcca gaagcgcaag atgaccttcg tcgacgagga aggcaccgag
+    52621 cacgcaatcg aagtgctggg cgacggccag cagttcgtcg gcatcggcct gcacccggaa
+    52681 acgaagaagc cgtaccgctg gacttccggc aaggacatga acccggttgt cgtgccgcac
+    52741 gacatgctgc cggaaatcac gaccgaggcc atcgacgagc tgttctccgt cttcaagctc
+    52801 gaagcgcagc gtcgcggctg gacgatgaag cgccacaacg caccgcgaga tgcgagccgc
+    52861 gacgacatcg acgatgacaa cgaccgcgcg ttgctggccc acaagcagcc gcttgaaaac
+    52921 ctgaccgctg accagctccg tgagattctg caatgggtgc cgggcgctga cgactacgag
+    52981 atgtggttga aggtcggcat ggcgttgcac caccaattcg acggcgagga agagggcctg
+    53041 tcgctttggc acgagtggtc cgaaacgtcg agtgagtacg acgccgactc gctggaagag
+    53101 aagtggaaca cgttccacga tgagatgggc cggaacatca ccacggccgc gtcgctcatc
+    53161 aagatcgcga aggagcaccg gcaggaagtc gccgaggaac agttcgagaa gatcaagcgc
+    53221 aaggttcacg agaccgacag cgcgatggag ctgcttggcc cgctggcgaa gaagtggggc
+    53281 cgcctcatgg agcacgacta ccaagccgag ctgctggtgg gcgaaatcca gaagcgcgtc
+    53341 aaggagctga ccggcaagtc gccgagcatc gcgaccgttc gcaaggcagt gaacgagggc
+    53401 taccgcaact ccgacttcaa ctacaaggaa ctgccgcatt ggtgcaacga cgtggtgtac
+    53461 gtcgacaccg aggaagagtt ctacttgatg gagaaccgcg tcgcgctgag cgagcgtgcg
+    53521 ttcaatgcgc gcaacaaccg ccacctgttg tcgaagaagg accgctcgaa catggacgcg
+    53581 gtgccggagc agcaggccgc cgccctggcg ctcaacgtgt atcaggtgcc ggtcgtgagc
+    53641 ggatacgtgt acctgccggg cgcggagcgc atcgtcgact ggaatgacca gaagcacgtc
+    53701 aacctgttca accccgacga catcgtgccg atccccgaga agatgagcgg caaggcgcgg
+    53761 cgcgcggtcg aggcggtgaa gcgccacttc gagatttcgt acccgatcaa gcgcgagcgc
+    53821 gagctgctgc tgtcctggct ggcgttcacc atcaagcgca tggacaagaa gattcgctgg
+    53881 gccgtggtga tgcagggtat cgacggtgcc ggtaaaggct tcgtcggcga aatgctcatg
+    53941 gcgatcctgt cgaagaacaa cgtcatcacc gtcaacgcgc aacgcctgga agagaagtac
+    54001 accgagttct acgagcgcaa caaggtcgtc gtgttcgagg aagcgcgcat tgccggtacg
+    54061 tcgcgctacg ccgtgatgga caagctgaag ccctacatca cgaacgacgt ggtggacatc
+    54121 cgcaagatgc acagcggcgg cttcaacgtt ccgaacgtca gctccacgat catcctgacc
+    54181 aatcacagtg acgcgctgcc ggtgtacgac gccgaccgcc ggtacttcgt ggtctcgacc
+    54241 cacttccaga cgaaggcgat gatcgagaag ttccgcgcgc agcaccccga ccactacgac
+    54301 gacatcttca acgccatcgc ctatcacgcg ggcgcgctgc gcgagtggct ggaagactac
+    54361 ccgctgcatc ccgagttcga cccggacggc cacgctccga tgaccgacgc gaaggaacgc
+    54421 atgatcgacc tcgctcgcgg cgacgacgaa gacgagctgc tggaaatcat caacgagagc
+    54481 accgacccgg aagtcaacaa catgctgctc aacgtcggca agctgcgcga cgcggcgatg
+    54541 gacgcatcgt gcggcgtacc gttcgggccg aagctggcga acttcctgac ggccaagggc
+    54601 ttcgtttacc tgggtcgtgc gcgcggcaag tcgggaaagc aggcgcgcta ttggtcgaag
+    54661 caccccgaga tggtgaagcc gaacctgcaa gcgtgggtcg acgacttcat cgagcttgca
+    54721 tccctgaagc tgtaacctac aaccgcccaa tcctgggcac aggagaatcg caatgaccag
+    54781 caccgtcaaa ctctcgtacg tcagcggcaa caaggcgctc ggcgtgatga tcgaaggccg
+    54841 cagcgtcgga gaactcggcc ccggccagga tgtcgaaatc atgctgcact cgggcatgca
+    54901 actcaccgtg gaagagaccg gcgagttctt cggccgccag aagccggaag tgcagcagcc
+    54961 ccaggccacg gtcgacgagg cgaccaccga cgcatctgcg ttcgagaacc gtcgtgacct
+    55021 gccgccgggc gctggcgaac ccggctcgaa cgtgccggac acccgcgtcg aataaaccgc
+    55081 accaccggca gtaggcaaaa agaaaccccc ggggcgaccc gggggttttt tcgttcaggc
+    55141 cgatgtcgga tttccggtgt cgaccctccg cagcatcgct tcttgttcga gccgcagctt
+    55201 ccatccgtac cacatcgctg caatttcctg gcgcttgtac tggccgttct tcttgcgctt
+    55261 caccagctcg gccttgtcga ccactgttcc tttcagggtc aagtccctag caactcgcga
+    55321 cacgaaatat ttcctgaaaa ccacttcctc gaacagccct cgggttctct cgacggcatc
+    55381 agtctcttcg ctcatcggcg tttctcggtg cgccgggcaa tttccggcga attaattgtg
+    55441 acactgaccg gccccgggcg caaggtactg tcacagcgcg cgaattaatt ccactgtgac
+    55501 actgacgaat taatttgggc cgatctggcg aaaaaagcgt cactgtcaca aggtactgtc
+    55561 acaagccgaa acccttgtcc tacctacctt tcctcttatt ttgtgacagt agtgacagta
+    55621 gtgacagtac caattgctac acgcaggaaa aagaattcat gccgaaatat tagcaatggt
+    55681 actaattatt ggccgtttta cgcgttttct ttcccggtaa gggagaagat ctcagtgtca
+    55741 cagtgtcact agcgcccaac tcgcagtagc aaatcgcacc aaaatcgctt gcaaatcagg
+    55801 cgtttgcgcg gggggccgat ctgtgacagt accgcaaatc gtcagtgtca ctactgtcac
+    55861 aagcgattta attaattccc ggcgcggata tgcgcgctgc tcagcggatc ggggcctcat
+    55921 cggagacgaa atcgcgaaaa aatcgaaaaa tgcgcgagca ccggggtcag cgccccccgc
+    55981 gacgcccgcg ccagggccgg aagtaccttt tttctctttc atcgggtatc ccttttagcc
+    56041 cc
+//
+

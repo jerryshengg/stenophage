@@ -1,0 +1,22 @@
+
+tRNAscan-SE v.2.0.13 (Jul 2026) - scan sequences for transfer RNAs
+Copyright (C) 2026 Patricia Chan and Todd Lowe
+                   University of California Santa Cruz
+Freely distributed under the GNU General Public License (GPLv3)
+
+------------------------------------------------------------
+Sequence file(s) to search:        cog_phages.fasta
+Search Mode:                       General
+Results written to:                Standard output
+Output format:                     Tabular
+Searching with:                    Infernal single-pass scan
+                                   Fast mode
+Covariance model:                  /usr/local/lib/tRNAscan-SE/models/TRNAinf.cm
+
+Temporary directory:               /tmp
+tRNA secondary structure
+    predictions saved to:          output_pharokka/trnascan_out.sec
+tRNA predictions saved to:         output_pharokka/trnascan_out.gff
+------------------------------------------------------------
+
+Command line: tRNAscan-SE --thread 4 -G -f output_pharokka/trnascan_out.sec -Q -j output_pharokka/trnascan_out.gff cog_phages.fasta

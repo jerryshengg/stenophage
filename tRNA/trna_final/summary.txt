@@ -1,0 +1,24 @@
+bacteria only rerun merge
+
+rerun file: bacteria_only_rerun/bacteria_only_hit_table.csv
+rerun rows: 903
+unique rerun queries: 152
+rows that are actually Bacteria (ncbi taxonomy): 29
+viral/other rows removed: 874
+queries w/ a bacterial hit: 14
+
+real phage tRNAs: 455
+w/ bacterial hit before merge: 203
+rows filled from rerun: 18
+unique seqs filled from rerun: 14
+w/ bacterial hit after merge: 221
+still no bacterial hit: 234
+
+closest hit = bit score > query coverage > % identity > evalue > alignment length > accession
+no identity/coverage cutoff
+rerun hits are checked against ncbi taxonomy so phage/self hits get dropped
+COG phages (combined fasta) is left out
+
+outputs: closest_bacterial_hit_per_trna.tsv, phage_origin_summary.tsv, aatrna_origin_summary.tsv,
+phage_by_aatrna_closest_genus.tsv, rerun_taxonomy_audit.tsv, rerun_bacterial_hits_only.tsv,
+rerun_nonbacterial_hits_removed.tsv, visuals/

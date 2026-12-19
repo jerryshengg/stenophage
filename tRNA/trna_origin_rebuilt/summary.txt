@@ -1,0 +1,49 @@
+REBUILT tRNA BACTERIAL-ORIGIN ANALYSIS
+=======================================
+
+Parsed BLAST alignment rows: 37594
+Taxonomy-verified bacterial rows: 35802
+Taxonomy-verified viral rows: 1792
+Other/unresolved-taxonomy rows: 0
+
+Original tRNA FASTA records: 455
+Deduplicated representative sequences: 263
+Metadata rows: 910
+Composite COG-phages metadata rows excluded biologically: 455
+Biological tRNA occurrences analyzed: 455
+Biological phages analyzed: 43
+
+Resolved genus-level bacterial associations: 63
+Ambiguous tied-best genus associations: 43
+No resolved genus-level assignment: 349
+
+ANALYSIS DEFINITIONS
+--------------------
+Qualifying bacterial homolog: >= 80% query coverage and >= 80% identity.
+Close bacterial homolog: qualifying bacterial accession with bit score >= 95% of the best qualifying bacterial hit.
+Origin genus: genus represented by the strictly best taxonomy-verified bacterial hit set.
+If tied best hits span >1 genus, origin is marked ambiguous.
+If no qualifying genus-resolved bacterial hit exists, origin is unresolved.
+
+IMPORTANT
+---------
+The old BLAST-parser hit_type classification was NOT used.
+Bacterial status and genus are determined from NCBI Taxonomy using TaxID.
+"COG phages" is excluded as a composite/non-biological observation.
+A COG-phages-named deduplicated sequence may still serve as the technical BLAST representative for an identical tRNA carried by a real phage.
+External bacteriophage hits are not used for bacterial-origin inference.
+Counts of close bacterial homologs refer only to hits retrieved in the existing BLAST result; they are not an exhaustive count of all NCBI homologs.
+Closest bacterial homolog does not prove direct horizontal transfer from that exact modern organism.
+
+MAIN OUTPUTS
+------------
+ncbi_taxonomy_cache.tsv
+hit_taxonomy_audit.tsv
+bacterial_hits_taxonomy_verified.tsv
+trna_origin_master.tsv
+phage_origin_summary.tsv
+aatrna_origin_summary.tsv
+phage_by_trna_origin_matrix.tsv
+excluded_composite_queries.tsv
+unresolved_or_ambiguous_trnas.tsv
+visuals/

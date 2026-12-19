@@ -1,0 +1,10 @@
+bacteria only blast rerun
+
+tRNAs with no bacterial hit: 252
+unique seqs to rerun: 152
+fasta: bacteria_only_rerun/missing_unique_trnas.fasta
+map: bacteria_only_rerun/missing_query_map.tsv
+
+blast settings: blastn, core_nt, organism = Bacteria (taxid 2), max target seqs 100
+download the hit table and save it in bacteria_only_rerun/ (bacteria_only_hit_table.csv)
+no identity/coverage cutoff for the closest hit

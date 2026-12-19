@@ -1,0 +1,26 @@
+RSCU multivariate analysis
+===========================
+
+Comparison: tRNA-positive vs tRNA-negative phages
+Host reference genomes K279a and D457 were excluded from hypothesis tests.
+
+Number of phages: 103
+tRNA-positive: 43
+tRNA-negative: 60
+
+Permutations: 9999
+Random seed: 123
+
+PERMANOVA
+---------
+Pseudo-F = 8.165414
+R2 = 0.074799
+P = 0.000200
+df = 1, 101
+
+PERMDISP
+--------
+F = 0.209123
+P = 0.703500
+Mean distance to centroid (tRNA+) = 5.928666
+Mean distance to centroid (tRNA-) = 6.306533

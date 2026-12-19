@@ -1,0 +1,11 @@
+Parsed alignment records: 37594
+Unique queries parsed: 263
+Metadata rows loaded: 500
+Parsed queries matched to metadata: 263
+Parsed queries missing metadata: 0
+Self-hits flagged: 266
+Self-hit rule: exact query contig accession match when metadata is available; title fallback only when accession is unavailable
+Top bacterial rows written: 814
+Top bacteriophage rows written: 1165
+Queries with a bacterial match: 118
+Queries with fewer than 10 hits in at least one category: 233

@@ -1,0 +1,41 @@
+trna visuals
+
+input: trna_final/closest_bacterial_hit_per_trna.tsv
+tRNAs plotted: 455
+w/ a bacterial hit: 221
+no bacterial hit: 234
+w/ a closest genus: 146
+best hits tied across >1 genus: 45
+
+01_phage_by_aatrna_closest_genus
+rows = phages, columns = aa-tRNA, color = closest genus
+split square = tied genera, black = other genus, X = no hit, blank = no tRNA
+inset = counts of unambiguous genus calls
+
+genera shown: Mesoplasma, Bdellovibrio, Bacillus, Buchnera, Rubrivirga, Gephyromycinifex, Nocardioides, Arenicella, Hydrogenophilus, Planctomyces, Sphingomonas, Leptospira, Holophaga, Zavarzinia, Kueselia
+other genera list: trna_final/visuals_updated/01_other_bacterial_genera_list.txt
+  Stenotrophomonas: 1
+  Advenella: 1
+  Desulfolutivibrio: 1
+  Vitreoscilla: 1
+  Pannonibacter: 1
+  Rossellomorea: 1
+  Desulfobacter: 1
+  Parachlamydia: 1
+  Collinsella: 1
+  Marinobacter: 1
+  Trueperella: 1
+  Hyphomicrobium: 1
+  Mycoplasma: 1
+  Caulobacter: 1
+  Phoenicibacter: 1
+  Hoeflea: 1
+  Paenibacillus: 1
+  Pseudomonas: 1
+  Kribbella: 1
+  Gloeobacter: 1
+  Psychromonas: 1
+  Methyloradius: 1
+  Syntrophotalea: 1
+  Marinomonas: 1
+  Microvirga: 1

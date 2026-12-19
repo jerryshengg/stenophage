@@ -1,0 +1,71 @@
+2026-12-06 20:34:55.398 +00:00 | INFO     | __main__:main:95 - Starting Pharokka v1.9.1
+2026-12-06 20:34:55.398 +00:00 | INFO     | __main__:main:96 - Command executed: Namespace(infile='cog_phages.fasta', outdir='output_pharokka', database='pharokka_db', threads='4', force=True, prefix='pharokka', locustag='Default', gene_predictor='phanotate', meta=False, split=False, coding_table='11', evalue='1E-05', fast=True, mmseqs2_only=False, meta_hmm=False, dnaapler=False, custom_hmm='', genbank=False, terminase=False, terminase_strand='nothing', terminase_start='nothing', skip_extra_annotations=False, skip_mash=False, minced_args='', mash_distance=0.2, trna_scan_model='general', keep_raw_prodigal=False, reverse_mmseqs2=False, sensitivity=8.5, citation=False)
+2026-12-06 20:34:55.398 +00:00 | INFO     | __main__:main:97 - Repository homepage is https://github.com/gbouras13/pharokka
+2026-12-06 20:34:55.398 +00:00 | INFO     | __main__:main:98 - Written by George Bouras: george.bouras@adelaide.edu.au
+2026-12-06 20:34:55.398 +00:00 | INFO     | __main__:main:100 - Checking database installation in pharokka_db.
+2026-12-06 20:34:55.399 +00:00 | INFO     | __main__:main:103 - All databases have been successfully checked.
+2026-12-06 20:34:55.399 +00:00 | INFO     | __main__:main:119 - Checking dependencies.
+2026-12-06 20:34:55.520 +00:00 | INFO     | input_commands:check_dependencies:422 - Phanotate version found is v1.6.7
+2026-12-06 20:34:55.520 +00:00 | INFO     | input_commands:check_dependencies:431 - Phanotate version is ok.
+2026-12-06 20:34:55.554 +00:00 | INFO     | input_commands:check_dependencies:489 - MMseqs2 version found is v18.8cc5c
+2026-12-06 20:34:55.554 +00:00 | INFO     | input_commands:check_dependencies:492 - MMseqs2 version is ok.
+2026-12-06 20:34:55.691 +00:00 | INFO     | input_commands:check_dependencies:516 - tRNAscan-SE version found is v2.0.13
+2026-12-06 20:34:55.692 +00:00 | INFO     | input_commands:check_dependencies:527 - tRNAscan-SE version is ok.
+2026-12-06 20:34:55.920 +00:00 | INFO     | input_commands:check_dependencies:551 - MinCED version found is v0.4.2
+2026-12-06 20:34:55.921 +00:00 | INFO     | input_commands:check_dependencies:562 - MinCED version is ok.
+2026-12-06 20:34:55.927 +00:00 | INFO     | input_commands:check_dependencies:588 - ARAGORN version found is v1.2.41
+2026-12-06 20:34:55.927 +00:00 | INFO     | input_commands:check_dependencies:599 - ARAGORN version is ok.
+2026-12-06 20:34:55.949 +00:00 | INFO     | input_commands:check_dependencies:616 - mash version found is v2.3
+2026-12-06 20:34:55.949 +00:00 | INFO     | input_commands:check_dependencies:623 - mash version is ok.
+2026-12-06 20:34:56.705 +00:00 | INFO     | input_commands:check_dependencies:642 - Dnaapler version found is v1.4.0
+2026-12-06 20:34:56.705 +00:00 | INFO     | input_commands:check_dependencies:651 - Dnaapler version is ok.
+2026-12-06 20:34:56.705 +00:00 | INFO     | input_commands:check_dependencies:663 - Pyrodigal version is v3.7.1
+2026-12-06 20:34:56.705 +00:00 | INFO     | input_commands:check_dependencies:664 - Pyrodigal version is ok.
+2026-12-06 20:34:56.705 +00:00 | INFO     | input_commands:check_dependencies:676 - Pyrodigal_gv version is v0.3.2
+2026-12-06 20:34:56.706 +00:00 | INFO     | input_commands:check_dependencies:677 - Pyrodigal_gv version is ok.
+2026-12-06 20:34:56.706 +00:00 | INFO     | input_commands:check_dependencies:689 - Pyrodigal_rv version is v0.1.0
+2026-12-06 20:34:56.706 +00:00 | INFO     | input_commands:check_dependencies:690 - Pyrodigal_rv version is ok.
+2026-12-06 20:34:56.706 +00:00 | INFO     | input_commands:validate_fasta:254 - Checking input cog_phages.fasta.
+2026-12-06 20:34:56.707 +00:00 | INFO     | input_commands:validate_fasta:256 - Input cog_phages.fasta is in FASTA format.
+2026-12-06 20:34:56.707 +00:00 | INFO     | input_commands:validate_fasta:261 - Checking input cog_phages.fasta for duplicate FASTA headers.
+2026-12-06 20:34:56.741 +00:00 | INFO     | input_commands:validate_fasta:263 - All headers in cog_phages.fasta are unique.
+2026-12-06 20:34:56.741 +00:00 | INFO     | input_commands:validate_gene_predictor:292 - Phanotate will be used for gene prediction.
+2026-12-06 20:34:56.741 +00:00 | INFO     | __main__:main:256 - You have specified --fast or --hmm_only. MMseqs2 will not be run.
+2026-12-06 20:34:56.760 +00:00 | INFO     | input_commands:validate_meta:333 - More than one contig detected in the input file. Re-running pharokka with -m meta mode is recommended unless this is a fragmented isolate genome. Continuing.
+2026-12-06 20:34:56.760 +00:00 | INFO     | __main__:main:281 - Running Phanotate.
+2026-12-06 20:34:56.761 +00:00 | INFO     | external_tools:run:50 - Started running phanotate.py -f fasta -o output_pharokka/phanotate_out_tmp.fasta cog_phages.fasta ...
+2026-12-06 21:28:10.009 +00:00 | INFO     | external_tools:run:52 - Done running phanotate.py -f fasta -o output_pharokka/phanotate_out_tmp.fasta cog_phages.fasta
+2026-12-06 21:28:10.011 +00:00 | INFO     | external_tools:run:50 - Started running phanotate.py -f tabular -o output_pharokka/phanotate_out.txt cog_phages.fasta ...
+2026-12-06 22:20:47.057 +00:00 | INFO     | external_tools:run:52 - Done running phanotate.py -f tabular -o output_pharokka/phanotate_out.txt cog_phages.fasta
+2026-12-06 22:20:49.949 +00:00 | INFO     | __main__:main:316 - Starting tRNA-scanSE.
+2026-12-06 22:20:49.950 +00:00 | INFO     | external_tools:run:50 - Started running tRNAscan-SE --thread 4 -G -f output_pharokka/trnascan_out.sec -Q -j output_pharokka/trnascan_out.gff cog_phages.fasta ...
+2026-12-06 22:21:54.156 +00:00 | INFO     | external_tools:run:52 - Done running tRNAscan-SE --thread 4 -G -f output_pharokka/trnascan_out.sec -Q -j output_pharokka/trnascan_out.gff cog_phages.fasta
+2026-12-06 22:21:54.156 +00:00 | INFO     | processes:run_minced:975 - Running MinCED.
+2026-12-06 22:21:54.157 +00:00 | INFO     | external_tools:run:50 - Started running minced cog_phages.fasta output_pharokka/pharokka_minced_spacers.txt output_pharokka/pharokka_minced.gff ...
+2026-12-06 22:21:56.323 +00:00 | INFO     | external_tools:run:52 - Done running minced cog_phages.fasta output_pharokka/pharokka_minced_spacers.txt output_pharokka/pharokka_minced.gff
+2026-12-06 22:21:56.323 +00:00 | INFO     | processes:run_aragorn:1007 - Running Aragorn.
+2026-12-06 22:21:56.324 +00:00 | INFO     | external_tools:run:50 - Started running aragorn -l -gcbact -w -m -o output_pharokka/pharokka_aragorn.txt cog_phages.fasta ...
+2026-12-06 22:21:59.490 +00:00 | INFO     | external_tools:run:52 - Done running aragorn -l -gcbact -w -m -o output_pharokka/pharokka_aragorn.txt cog_phages.fasta
+2026-12-06 22:21:59.491 +00:00 | INFO     | __main__:main:363 - Running PyHMMER on PHROGs.
+2026-12-06 22:51:46.736 +00:00 | INFO     | __main__:main:379 - Post Processing Output.
+2026-12-06 22:51:50.960 +00:00 | INFO     | post_processing:process_vfdb_results:2651 - Processing VFDB output.
+2026-12-06 22:51:50.974 +00:00 | INFO     | post_processing:process_vfdb_results:2837 - 0 VFDB virulence factors identified.
+2026-12-06 22:51:50.976 +00:00 | INFO     | post_processing:process_card_results:2855 - Processing CARD output.
+2026-12-06 22:51:50.984 +00:00 | INFO     | post_processing:process_card_results:2999 - 0 CARD AMR genes identified.
+2026-12-06 22:51:57.959 +00:00 | INFO     | __main__:main:452 - Converting gff to genbank.
+2026-12-06 22:52:01.237 +00:00 | INFO     | post_processing:extract_terl:2220 - Terminase large subunit found.
+2026-12-06 22:52:01.259 +00:00 | INFO     | post_processing:extract_terl:2223 - More than one CDS annotated as terminase large subunit found. 
+Saving all.
+2026-12-06 22:52:03.290 +00:00 | INFO     | __main__:main:470 - Finding the closest match for each contig in INPHARED using mash.
+2026-12-06 22:52:03.291 +00:00 | INFO     | external_tools:run:50 - Started running mash sketch cog_phages.fasta -o output_pharokka/input_mash_sketch.msh -i ...
+2026-12-06 22:52:03.641 +00:00 | INFO     | external_tools:run:52 - Done running mash sketch cog_phages.fasta -o output_pharokka/input_mash_sketch.msh -i
+2026-12-06 22:52:03.642 +00:00 | INFO     | external_tools:run_to_stdout:59 - Started running mash dist output_pharokka/input_mash_sketch.msh pharokka_db/9Aug2025_genomes.fa.msh -d 0.2 -i ...
+2026-12-06 22:53:04.934 +00:00 | INFO     | external_tools:run_to_stdout:61 - Done running mash dist output_pharokka/input_mash_sketch.msh pharokka_db/9Aug2025_genomes.fa.msh -d 0.2 -i
+2026-12-06 22:53:05.389 +00:00 | INFO     | __main__:main:492 - Pharokka has finished.
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:493 - Elapsed time: 8290.0 seconds
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:495 - If you use Pharokka in your research, please cite:
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:496 - George Bouras, Roshan Nepal, Ghais Houtak, Alkis James Psaltis, Peter-John Wormald, Sarah Vreugde.
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:499 - Pharokka: a fast scalable bacteriophage annotation tool.
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:500 - Bioinformatics, Volume 39, Issue 1, January 2023, btac776.
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:501 - https://doi.org/10.1093/bioinformatics/btac776.
+2026-12-06 22:53:05.390 +00:00 | INFO     | __main__:main:502 - You should also cite the full list of tools Pharokka uses, which can be found at https://github.com/gbouras13/pharokka#citation.

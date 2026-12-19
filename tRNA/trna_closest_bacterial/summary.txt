@@ -1,0 +1,20 @@
+closest bacterial hit
+
+blast rows: 37594
+bacterial rows (ncbi taxonomy): 35802
+viral rows: 1792
+
+tRNAs in all_trnas.fasta: 455
+deduped queries: 263
+metadata rows: 910
+COG phages rows dropped: 455
+tRNAs used: 455
+phages: 43
+
+w/ a bacterial hit: 203
+no bacterial hit: 252
+best hits tied across >1 genus: 45
+
+no identity/coverage cutoff
+ranking: bit score > query coverage > % identity > evalue > alignment length > accession
+best_bacterial_* = the closest hit, exact_best_tied_* = other hits tied w/ it

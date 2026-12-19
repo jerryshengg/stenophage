@@ -1,0 +1,66 @@
+Genomes: 103
+Predicted CDSs: 11665
+Informative COG proteins: 810
+Informative COG assignments: 853
+Informative COG categories: 19
+PHROG unknown function: 7833
+PHROG other than unknown: 3832
+X proteins: 120
+
+COG  count                                                         label  proportion_of_cds  proportion_of_informative_assignments
+  L    145                         Replication, recombination and repair           0.012430                               0.169988
+  X    120                                                      Mobilome           0.010287                               0.140680
+  M    107                        Cell wall/membrane/envelope biogenesis           0.009173                               0.125440
+  F     89                                         Nucleotide metabolism           0.007630                               0.104338
+  H     70                                           Coenzyme metabolism           0.006001                               0.082063
+  O     58 Post-translational modification, protein turnover, chaperones           0.004972                               0.067995
+  K     49                                                 Transcription           0.004201                               0.057444
+  G     42                                       Carbohydrate metabolism           0.003601                               0.049238
+  T     34                                           Signal transduction           0.002915                               0.039859
+  N     32                                                 Cell motility           0.002743                               0.037515
+  D     20                                            Cell cycle control           0.001715                               0.023447
+  I     15                                              Lipid metabolism           0.001286                               0.017585
+  P     13                                      Inorganic ion metabolism           0.001114                               0.015240
+  V     12                                            Defense mechanisms           0.001029                               0.014068
+  E     11                                         Amino acid metabolism           0.000943                               0.012896
+  U     11                                     Intracellular trafficking           0.000943                               0.012896
+  C      9                                             Energy production           0.000772                               0.010551
+  J      9                                                   Translation           0.000772                               0.010551
+  Q      7                                          Secondary metabolism           0.000600                               0.008206
+
+PHROG pooled counts:
+                                         category  CDS_count  percentage_of_all_CDS
+               DNA, RNA and nucleotide metabolism       1201              10.295757
+                                             tail        836               7.166738
+                               head and packaging        688               5.897985
+                                            other        382               3.274754
+                                            lysis        304               2.606087
+                                        connector        208               1.783112
+moron, auxiliary metabolic gene and host takeover        117               1.003000
+                         transcription regulation         79               0.677240
+                         integration and excision         17               0.145735
+                                 unknown function       7833              67.149593
+
+PHROG per-phage proportions:
+                                                   count      mean       std       min       25%       50%       75%       max
+category                                                                                                                      
+DNA, RNA and nucleotide metabolism                 103.0  0.111108  0.033482  0.017544  0.089501  0.111111  0.135758  0.181818
+tail                                               103.0  0.083221  0.038098  0.000000  0.054889  0.092308  0.110501  0.189655
+head and packaging                                 103.0  0.081773  0.042673  0.015152  0.052178  0.076923  0.121105  0.180328
+other                                              103.0  0.025094  0.020608  0.000000  0.000000  0.028571  0.040956  0.090566
+lysis                                              103.0  0.035296  0.025781  0.000000  0.012988  0.029412  0.051197  0.086207
+connector                                          103.0  0.022144  0.017192  0.000000  0.010239  0.016393  0.034683  0.070175
+moron, auxiliary metabolic gene and host takeover  103.0  0.010333  0.020416  0.000000  0.000000  0.000000  0.013629  0.092593
+transcription regulation                           103.0  0.007967  0.016513  0.000000  0.000000  0.000000  0.010221  0.090909
+integration and excision                           103.0  0.002044  0.007113  0.000000  0.000000  0.000000  0.000000  0.035714
+unknown function                                   103.0  0.621020  0.103794  0.344828  0.544466  0.621212  0.712337  0.866029
+
+PHROG categories among COG X proteins:
+category
+tail                                  47
+head and packaging                    41
+connector                             16
+DNA, RNA and nucleotide metabolism     5
+unknown function                       5
+transcription regulation               5
+lysis                                  1
