@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Rebuild Figure 3: corrected COG frequencies and per-genome PHROG categories.
+"""makes fig 3: A = cog category frequencies (w/ the X fixes), B = PHROG categories per phage
 
-Dependencies: pandas, numpy, matplotlib.
-Run from Stenophage/COGs:
+needs pandas, numpy, matplotlib. run from Stenophage/COGs:
     python make_cog_phrog_figure.py
 
-Reads cog_protein_master.csv (or cog_final/cog_protein_master.csv).
-Optionally supply --pharokka and --cohort to independently validate the
-PHROG annotations and exact genome set. All outputs use new filenames.
+reads cog_protein_master.csv (or cog_final/cog_protein_master.csv) from rebuild_cog.py
+--pharokka and --cohort are optional, just double checks the phrog categories + phage list match
+outputs all have "revised" in the name so the old fig 3 files dont get overwritten
 """
 import argparse
 from collections import Counter
@@ -21,6 +20,8 @@ import matplotlib.pyplot as plt
 from matplotlib.ticker import MultipleLocator
 
 HERE = Path(__file__).resolve().parent
+
+# short names for each cog letter
 COG_LABELS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", [
     "RNA processing", "Chromatin structure", "Energy production",
     "Cell cycle control", "Amino acid metabolism", "Nucleotide metabolism",
@@ -33,12 +34,14 @@ COG_LABELS = dict(zip("ABCDEFGHIJKLMNOPQRSTUVWXYZ", [
     "Intracellular trafficking", "Defense mechanisms", "Extracellular structures",
     "Mobilome", "Nuclear structure", "Cytoskeleton"
 ]))
+# phrog categories in the order theyre plotted (biggest first, unknown at the end)
 PHROG_ORDER = [
     "DNA, RNA and nucleotide metabolism",
     "tail", "head and packaging", "other", "lysis", "connector",
     "moron, auxiliary metabolic gene and host takeover",
     "transcription regulation", "integration and excision", "unknown function"
 ]
+# same thing but w/ line breaks so the labels fit
 PHROG_LABELS = [
     "DNA, RNA and nucleotide\nmetabolism",
     "Tail", "Head and packaging", "Other", "Lysis", "Connector",
@@ -46,6 +49,7 @@ PHROG_LABELS = [
     "Transcription regulation", "Integration and excision", "Unknown function"
 ]
 
+# like assert but w/ a real error message
 def require(condition, message):
     if not condition:
         raise ValueError(message)
@@ -59,10 +63,13 @@ def main():
     p.add_argument("--expected-genomes", type=int, default=103)
     p.add_argument("--expected-cds", type=int, default=11665)
     args = p.parse_args()
+
+    # find the master table
     master = args.master or HERE / "cog_protein_master.csv"
     if not master.exists() and args.master is None:
         master = HERE / "cog_final" / "cog_protein_master.csv"
     df = pd.read_csv(master, dtype=str, keep_default_na=False)
+    # sanity checks: 103 phages, 11,665 cds, no weird cog codes or phrog categories
     require({"gene","contig","category","final_COG"} <= set(df.columns),
             "Missing gene, contig, category or final_COG column")
     require(df.gene.is_unique and df.gene.ne("").all() and df.contig.ne("").all(),
@@ -73,7 +80,8 @@ def main():
             "Unexpected final_COG code; inspect source rather than silently dropping it")
     require(set(df.category) <= set(PHROG_ORDER), "Unexpected or missing PHROG category")
 
-    # Optional independent checks: same CDS/contig pairs and category labels.
+    # optional: compare against the original pharokka output (same genes/contigs/categories)
+    # if --pharokka isnt given it checks for the tsv next to the master table
     raw_path = args.pharokka
     if raw_path is None:
         candidate = master.parent / "pharokka_cds_final_merged_output.tsv"
@@ -87,14 +95,15 @@ def main():
             raw[cols].sort_values("gene").reset_index(drop=True)),
             "Master and original Pharokka categories/IDs differ")
         print("Original Pharokka CDS IDs, contigs and categories: verified")
+    # optional: make sure its the same 103 phages as the reconciled summary
     if args.cohort is not None:
         cohort = pd.read_csv(args.cohort, dtype=str, keep_default_na=False)
         require(cohort.phage.is_unique and set(cohort.phage) == set(df.contig),
                 "Annotation genomes do not match reconciled cohort")
         print("Exact reconciled cohort: verified")
 
-    # A: preserve final COG assignments, including X corrections. Count a
-    # protein once per distinct informative COG letter; denominator = all CDS.
+    # panel A: keep the final cog calls (incl the X relabels). a protein counts once for each
+    # letter it has (no S), and everything is divided by total cds
     codes = df.final_COG.map(lambda s: sorted(set(s) & (set(COG_LABELS) - {"S"})))
     counts = Counter(c for seq in codes for c in seq)
     a = pd.DataFrame({"COG": sorted(counts)})
@@ -103,19 +112,20 @@ def main():
     a["proportion_of_cds"] = a["count"] / len(df)
     a["proportion_of_informative_assignments"] = a["count"] / a["count"].sum()
 
-    # B: use the original Pharokka PHROG category column, with exactly one
-    # category per CDS. Each phage has one proportion per category, even zero.
+    # panel B: phrog category straight from pharokka, every cds has exactly 1.
+    # proportion of each phages cds in each category (zeros included)
     b = pd.crosstab(df.contig, df.category).reindex(columns=PHROG_ORDER, fill_value=0)
     per_phage = b.div(b.sum(axis=1), axis=0)
     require(b.shape == (args.expected_genomes, len(PHROG_ORDER)), "Wrong PHROG table shape")
     require(b.to_numpy().sum() == len(df), "PHROG counts do not sum to all CDS")
     require(np.allclose(per_phage.sum(axis=1), 1), "PHROG proportions do not sum to 1")
+    # totals across all phages (the % numbers in section 3.2)
     pooled = pd.DataFrame({"category": PHROG_ORDER,
                            "CDS_count": b.sum(axis=0).reindex(PHROG_ORDER).to_numpy()})
     pooled["percentage_of_all_CDS"] = pooled.CDS_count / len(df) * 100
     stats = per_phage.describe().T
     stats.index.name = "category"
-    # Export all underlying tables and the descriptive statistics.
+    # save all the tables behind the figure
     out = args.outdir
     out.mkdir(parents=True, exist_ok=True)
     a.to_csv(out / "figure3_revised_panelA_cog_counts.csv", index=False)
@@ -124,7 +134,7 @@ def main():
     pooled.to_csv(out / "figure3_revised_phrog_pooled_counts.csv", index=False)
     stats.to_csv(out / "figure3_revised_phrog_per_phage_summary.csv")
 
-    # Reproduce the prior panel A style and replace only panel B's grouping.
+    # panel A looks the same as before, only panel B changed
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10,
                          "axes.labelsize": 11, "axes.linewidth": 0.9,
                          "pdf.fonttype": 42, "ps.fonttype": 42})
@@ -138,8 +148,8 @@ def main():
     ax.set_title("A", loc="left", fontsize=22, fontweight="bold", pad=8)
     ax.spines[["top","right"]].set_visible(False)
 
-    # Horizontal boxplots keep long PHROG labels legible. Shared linear
-    # 0–1 scale; zeros and outliers are retained. No statistical tests implied.
+    # horizontal boxplots so the long phrog names fit. 0-1 scale, zeros + outliers kept,
+    # just showing the spread, no stats
     box = bx.boxplot([per_phage[c].to_numpy() for c in PHROG_ORDER],
                      vert=False, patch_artist=True, widths=.6, showfliers=True,
                      whis=1.5,
@@ -149,12 +159,13 @@ def main():
                      flierprops={"marker":"o", "markersize":2.6,
                                  "markerfacecolor":"#386A82",
                                  "markeredgecolor":"none", "alpha":.6})
+    # unknown function in grey, everything else blue
     for cat, patch in zip(PHROG_ORDER, box["boxes"]):
         patch.set(facecolor="#D5E7EE" if cat != "unknown function" else "#DCDCDC",
                   edgecolor="#386A82" if cat != "unknown function" else "#666666",
                   linewidth=1.1)
     bx.set_yticks(range(1,len(PHROG_LABELS)+1), PHROG_LABELS)
-    bx.invert_yaxis()
+    bx.invert_yaxis()  # so the first category is at the top
     bx.set(xlabel="Proportion of CDSs per phage", xlim=(-.015,1.015))
     bx.set_xticks(np.arange(0,1.01,.2))
     bx.set_title("B", loc="left", fontsize=22, fontweight="bold", pad=8)
@@ -165,6 +176,7 @@ def main():
         fig.savefig(out / f"figure3_cog_phrog_revised.{ext}", dpi=300)
     plt.close(fig)
 
+    # summary txt w/ all the numbers for the results section
     unknown = int(b["unknown function"].sum())
     xrows = df.loc[codes.map(lambda c: "X" in c)]
     summary = (
